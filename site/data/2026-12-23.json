@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-23",
+ "built": "2026-12-23T16:05+00:00",
+ "ai": false,
+ "news": [
+  {
+   "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the European Union’s new Machinery Regulation. The decision was adopted on December…"
+  },
+  {
+   "title": "Munters to sell foodtech business to farm automation specialist Big Dutchman for SEK 2.7 billion",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/munters-to-sell-foodtech-business-to-farm-automation-specialist-big-dutchman-for-sek-2-7-billion/109370/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "Swedish climate control technology company Munters has signed a binding agreement to sell its foodtech business, operating under the Speria brand, to German farm automation specialist Big Dutchman at an enterprise value of SEK 2.7 billion…"
+  },
+  {
+   "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "What was once a distant dream of fully automated operations through lights-out manufacturing is fast becoming a viable option. But connected systems, autonomous decision-making and trusted data are pivotal to turning out the factory…"
+  },
+  {
+   "title": "The Top 5 Robotics Stories of 2026",
+   "url": "https://spectrum.ieee.org/top-robots-stories-2026",
+   "source": "IEEE Spectrum",
+   "date": "2026-12-23",
+   "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving…"
+  },
+  {
+   "title": "Happy holidays robot videos",
+   "url": "https://robohub.org/happy-holidays-robot-videos/",
+   "source": "Robohub",
+   "date": "2026-12-23",
+   "summary": "Thank you to everyone who sent in, or suggested, robot videos to celebrate the holidays. From a mini gingerbread to a dancing humanoid, share in the spirit of the season."
+  },
+  {
+   "title": "Robots in society, business and culture: December 2026",
+   "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
+   "source": "Robohub",
+   "date": "2026-12-22",
+   "summary": "Image taken from π₁: Expanding the Horizon of Physical Autonomy. By Emmet Cole In our monthly series, we showcase a selection of robotics stories from society, business, research and culture, as we track the field’s ongoing journey from…"
+  }
+ ],
+ "papers": [
+  {
+   "id": "2503.06669",
+   "title": "AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
+   "url": "https://arxiv.org/abs/2503.06669",
+   "authors": [
+    "AgiBot World Contributors",
+    "Qingwen Bu",
+    "Ji-Song Cai",
+    "Li Chen",
+    "Xi Cui",
+    "Yan Ding",
+    "Si-Yuan Feng",
+    "Shen-Yuan Gao",
+    "Xin-Dong He",
+    "Xuan Hu",
+    "Xu Huang",
+    "Shu Jiang"
+   ],
+   "date": "2025-03-09",
+   "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
+   "why": "674 citations since 2025-03",
+   "bullets": [
+    {
+     "label": "",
+     "text": "We explore how scalable robot data can address real-world challenges for generalized robotic manipulation."
+    },
+    {
+     "label": "",
+     "text": "Building on top of data, we introduce Genie Operator-1 (GO-1), a novel generalist policy that leverages latent action representations to maximize data utilization, demonstrating predictable performance scaling with increased data volume."
+    },
+    {
+     "label": "",
+     "text": "GO-1 exhibits exceptional capability in real-world dexterous and long-horizon tasks, achieving over 60% success rate on complex tasks and outperforming prior RDT approach by 32%."
+    }
+   ]
+  },
+  {
+   "id": "2612.21936",
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "url": "https://arxiv.org/abs/2612.21936",
+   "authors": [
+    "Chaozhuo Li",
+    "Xin Yao",
+    "Yuhui Wang",
+    "Zihao Xiao",
+    "Zelong Yu",
+    "You Wu",
+    "Yuanbo Zhao",
+    "Chenxi Li",
+    "Litian Zhang",
+    "Yiming Hei",
+    "Lin Shi",
+    "Zhiwei Yu"
+   ],
+   "date": "2026-12-14",
+   "venue": "arXiv",
+   "why": "263 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "",
+     "text": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment."
+    },
+    {
+     "label": "",
+     "text": "Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI."
+    },
+    {
+     "label": "",
+     "text": "Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies."
+    }
+   ]
+  },
+  {
+   "id": "2510.02252",
+   "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
+   "url": "https://arxiv.org/abs/2510.02252",
+   "authors": [
+    "João Pedro Araújo",
+    "Yanjie Ze",
+    "Pei Xu",
+    "Jia-Jun Wu",
+    "C. K. Liu"
+   ],
+   "date": "2025-10-02",
+   "venue": "IEEE International Conference on Robotics and Automation",
+   "why": "326 citations since 2025-10",
+   "bullets": [
+    {
+     "label": "",
+     "text": "Humanoid motion tracking policies are central to building teleoperation pipelines and hierarchical controllers, yet they face a fundamental challenge: the embodiment gap between humans and humanoid robots."
+    },
+    {
+     "label": "",
+     "text": "In this paper, we systematically evaluate how retargeting quality affects policy performance when excessive reward tuning is suppressed."
+    },
+    {
+     "label": "",
+     "text": "Website: jaraujo98.github.io/retargeting matters."
+    }
+   ]
+  },
+  {
+   "id": "2612.28817",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "url": "https://arxiv.org/abs/2612.28817",
+   "authors": [
+    "Haoyuan Chen",
+    "Shuo Liang",
+    "Hexin Wang",
+    "Yixing Ma",
+    "Zhongjie Lao",
+    "Hongzhan Lin",
+    "Enqiao Lu",
+    "Guangyang Wu",
+    "Zeyu Liang",
+    "Meng Luo",
+    "Jinchang Zhang",
+    "Yanlin Li"
+   ],
+   "date": "2026-12-17",
+   "venue": "arXiv",
+   "why": "90 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "",
+     "text": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments?"
+    },
+    {
+     "label": "",
+     "text": "We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control."
+    },
+    {
+     "label": "",
+     "text": "For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track."
+    }
+   ]
+  },
+  {
+   "id": "10.1109/ICRA57385.2026.11695972",
+   "title": "GRAPE: Generalizing Robot Policy via Preference Alignment",
+   "url": "https://doi.org/10.1109/ICRA57385.2026.11695972",
+   "authors": [
+    "Zijian Zhang",
+    "Kai-Yuan Zheng",
+    "Zhaorun Chen",
+    "Joel Jang",
+    "Yi Li",
+    "Siwei Han",
+    "Chao-Qi Wang",
+    "Ming-Yu Ding",
+    "D. Fox",
+    "Hua-Xiu Yao"
+   ],
+   "date": "2026-06-01",
+   "venue": "IEEE International Conference on Robotics and Automation",
+   "why": "149 citations since 2026-06",
+   "bullets": [
+    {
+     "label": "",
+     "text": "Despite the recent advancements of vision-language-action (VLA) models on a variety of robotics tasks, they suffer from critical issues such as poor generalizability to unseen tasks, due to their reliance on behavior cloning exclusively from successful…"
+    },
+    {
+     "label": "",
+     "text": "To bridge this gap, we introduce GRAPE: Generalizing Robot Policy via Preference Alignment."
+    },
+    {
+     "label": "",
+     "text": "Additionally, GRAPE can be aligned with various objectives, such as safety and efficiency, reducing collision rates by 37.44% and rollout step-length by 11.15%, respectively."
+    }
+   ]
+  },
+  {
+   "id": "2612.27404",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "authors": [
+    "Jin Hyeon Kim",
+    "Seonghu Jeon",
+    "Hyunkoo Lee",
+    "Tongmin Kim",
+    "Junsu Kim",
+    "MinSeo Kim",
+    "Jiwon Kang",
+    "Junhyeok Choi",
+    "Suhwan Choi",
+    "Jaeyoon Jung",
+    "Woojin Cheong",
+    "Jaeeun Lee"
+   ],
+   "date": "2026-12-16",
+   "venue": "arXiv",
+   "why": "51 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "",
+     "text": "Are current embodied policies ready to collaborate with real humans?"
+    },
+    {
+     "label": "",
+     "text": "We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained…"
+    },
+    {
+     "label": "",
+     "text": "Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone…"
+    }
+   ]
+  },
+  {
+   "id": "2509.26633",
+   "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
+   "url": "https://arxiv.org/abs/2509.26633",
+   "authors": [
+    "Lu-Jie Yang",
+    "Xiao-Yu Huang",
+    "Zhen Wu",
+    "Angjoo Kanazawa",
+    "Pieter Abbeel",
+    "Carmelo Sferrazza",
+    "C. K. Liu",
+    "Rocky Duan",
+    "Guan-Ya Shi"
+   ],
+   "date": "2025-09-30",
+   "venue": "IEEE International Conference on Robotics and Automation",
+   "why": "280 citations since 2025-09",
+   "bullets": [
+    {
+     "label": "",
+     "text": "A dominant paradigm for teaching humanoid robots complex skills is to retarget human motions as kinematic references to train reinforcement learning (RL) policies."
+    },
+    {
+     "label": "",
+     "text": "To address this, we introduce OmniRetarget, an interaction-preserving data generation engine based on an interaction mesh that explicitly models and preserves the crucial spatial and contact relationships between an agent, the terrain, and manipulated objects."
+    },
+    {
+     "label": "",
+     "text": "Such high-quality data enables proprioceptive RL policies to successfully execute long-horizon (up to 30 seconds) parkour and loco-manipulation skills on a Unitree G1 humanoid, trained with only 5 reward terms and simple domain randomization shared by all…"
+    }
+   ]
+  },
+  {
+   "id": "2612.29072",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "url": "https://arxiv.org/abs/2612.29072",
+   "authors": [
+    "Zigeng Chen",
+    "Zhenxiong Tan",
+    "Ruonan Yu",
+    "Xinchao Wang"
+   ],
+   "date": "2026-12-17",
+   "venue": "arXiv",
+   "why": "49 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "",
+     "text": "Robot-use agents (RUAs) control robots with general-purpose reasoning models."
+    },
+    {
+     "label": "",
+     "text": "To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs."
+    },
+    {
+     "label": "",
+     "text": "On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%."
+    }
+   ]
+  }
+ ]
+}
