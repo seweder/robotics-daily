@@ -5,7 +5,7 @@
 #   Add   | robots only   for sites that also cover other topics.
 #   Put # in front of a line to pause a source. Delete the line to remove it.
 #
-# Press "Commit changes" to save. The site updates about two minutes later.
+# Press "Commit changes" to save. The site updates a few minutes later.
 
 [News]
 IEEE Spectrum | https://spectrum.ieee.org/feeds/topic/robotics.rss

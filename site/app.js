@@ -86,7 +86,7 @@ function drawArchive() {
 $("sources").ontoggle = async () => {
   if (!$("sources").open || $("srcs").childElementCount) return;
   const edit = `<p><a class="btn" href="https://github.com/seweder/robotics-daily/edit/main/sources.txt" ${ext}>Edit sources</a></p>
-    <p class="meta">Opens the list on GitHub. Only the owner can save changes. The site updates about two minutes later.</p>`;
+    <p class="meta">Opens the list on GitHub. Only the owner can save changes. The site updates a few minutes later.</p>`;
   try {
     const s = await load("sources");
     const row = x => `<li><span>${x.url ? `<a href="${link(x.url)}" ${ext}>${esc(x.name)}</a>` : esc(x.name)}</span>

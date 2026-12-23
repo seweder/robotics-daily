@@ -21,6 +21,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
+CACHE = ROOT / "cache" / "cited.json"
 CFG = json.loads((ROOT / "scripts" / "config.json").read_text())
 
 
@@ -307,6 +308,20 @@ def from_semantic_scholar():
                     "doi": ids.get("DOI"), "link": p.get("url"), "authors": [a["name"] for a in p.get("authors") or []],
                     "date": p["publicationDate"], "venue": short_venue(p["venue"]), "score": cites / months,
                     "why": f"{cites} citations, among the most cited recent papers at the main robotics venues"})
+    out.sort(key=lambda p: -p["score"])
+    CACHE.parent.mkdir(exist_ok=True)
+    CACHE.write_text(json.dumps({"date": str(TODAY), "status": STATUS["papers"], "papers": out[:120]}, ensure_ascii=False, indent=0))
+    return out
+
+
+def from_cache():
+    """The last good Semantic Scholar answer. Citation rankings change slowly, so it stays useful for weeks."""
+    if not CACHE.exists():
+        return []
+    old, names = json.loads(CACHE.read_text()), {s["name"] for s in SOURCES["papers"]}
+    STATUS["papers"] = [s for s in old["status"] if s["name"] in names]
+    out = [p for p in old["papers"] if p["venue"] in names]
+    log(f"papers: using {len(out)} cached papers from {old['date']}")
     return out
 
 
@@ -317,7 +332,7 @@ def collect_papers(seen):
             pools[name] = fn()
             log(f"papers: {name}: {len(pools[name])} candidates")
         except Exception as e:
-            pools[name] = []
+            pools[name] = from_cache() if name == "semanticscholar" else []
             log(f"::warning::paper source {name} failed: {e}")
     fresh = sorted(pools["huggingface"] + pools["arxiv"], key=lambda p: -p["score"])
     proven = sorted(pools["semanticscholar"], key=lambda p: -p["score"])
