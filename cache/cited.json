@@ -3219,6 +3219,28 @@
 "why": "80 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation",
+"abstract": "Although robotic manipulation has made significant progress, reliable execution remains challenging because task failures are inevitable in dynamic and unstructured environments. To handle such failures, existing frameworks typically follow a stepwise detect-reason-recover pipeline, which often incurs high latency and limited robustness due to delayed reasoning and reactive planning. Inspired by the human capability to anticipate and proactively plan for potential failures, we introduce AgentChord, an agentic system that models a manipulation task as a directed task graph. Before execution, this graph is enriched with anticipatory recovery branches that specify context-aware corrective behaviors, enabling immediate and targeted responses when failures occur. Specifically, AgentChord operates through a choreography of specialized agents: a composer that structures the nominal task graph, an arranger that augments the graph with anticipatory recovery branches, and a conductor that compiles and coordinates executable transitions using low-latency monitors to detect deviations and trigger pre-compiled recoveries without re-planning. Empirical studies on diverse long-horizon bimanual manipulation tasks demonstrate that AgentChord substantially improves success rates and execution efficiency, advancing the reliability and autonomy of real-world robotic systems. The project page is available at: https://shengxu.net/AgentChord/.",
+"arxiv": "2605.11951",
+"doi": "10.48550/arXiv.2605.11951",
+"link": "https://www.semanticscholar.org/paper/e90aab9e9113d6ebce427ae557202d2bcd8909fd",
+"authors": [
+"Sheng-Qiang Xu",
+"Rui-Xing Jin",
+"Huayi Zhou",
+"Bo Yue",
+"Guan-Ren Qiao",
+"Yun-Xin Tai",
+"Yue-Ci Deng",
+"K. Jia",
+"Gui-Liang Liu"
+],
+"date": "2026-05-12",
+"venue": "RSS",
+"score": 4.053333333333333,
+"why": "30 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "GuidedVLA: Specifying Task-Relevant Factors via Plug-and-Play Action Attention Specialization",
 "abstract": "Vision-Language-Action (VLA) models aim for general robot learning by aligning action as a modality within powerful Vision-Language Models (VLMs). Existing VLAs rely on end-to-end supervision to implicitly enable the action decoding process to learn task-relevant features. However, without explicit guidance, these models often overfit to spurious correlations, such as visual shortcuts or environmental noise, limiting their generalization. In this paper, we introduce GuidedVLA, a framework designed to manually guide the action generation to focus on task-relevant factors. Our core insight is to treat the action decoder not as a monolithic learner, but as an assembly of functional components. Individual attention heads are supervised by manually defined auxiliary signals to capture distinct factors. As an initial study, we instantiate this paradigm with three specialized heads: object grounding, spatial geometry, and temporal skill logic. Across simulation and real-robot experiments, GuidedVLA improves success rates in both in-domain and out-of-domain settings compared to strong VLA baselines. Finally, we show that the quality of these specialized factors correlates positively with task performance and that our mechanism yields decoupled, high-quality features. Our results suggest that explicitly guiding action-decoder learning is a promising direction for building more robust and general VLA models.",
 "arxiv": "2605.12369",
@@ -3245,28 +3267,6 @@
 "Zu-Xuan Wu",
 "Jun-Chi Yan",
 "Yu-Gang Jiang"
-],
-"date": "2026-05-12",
-"venue": "RSS",
-"score": 4.053333333333333,
-"why": "30 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation",
-"abstract": "Although robotic manipulation has made significant progress, reliable execution remains challenging because task failures are inevitable in dynamic and unstructured environments. To handle such failures, existing frameworks typically follow a stepwise detect-reason-recover pipeline, which often incurs high latency and limited robustness due to delayed reasoning and reactive planning. Inspired by the human capability to anticipate and proactively plan for potential failures, we introduce AgentChord, an agentic system that models a manipulation task as a directed task graph. Before execution, this graph is enriched with anticipatory recovery branches that specify context-aware corrective behaviors, enabling immediate and targeted responses when failures occur. Specifically, AgentChord operates through a choreography of specialized agents: a composer that structures the nominal task graph, an arranger that augments the graph with anticipatory recovery branches, and a conductor that compiles and coordinates executable transitions using low-latency monitors to detect deviations and trigger pre-compiled recoveries without re-planning. Empirical studies on diverse long-horizon bimanual manipulation tasks demonstrate that AgentChord substantially improves success rates and execution efficiency, advancing the reliability and autonomy of real-world robotic systems. The project page is available at: https://shengxu.net/AgentChord/.",
-"arxiv": "2605.11951",
-"doi": "10.48550/arXiv.2605.11951",
-"link": "https://www.semanticscholar.org/paper/e90aab9e9113d6ebce427ae557202d2bcd8909fd",
-"authors": [
-"Sheng-Qiang Xu",
-"Rui-Xing Jin",
-"Huayi Zhou",
-"Bo Yue",
-"Guan-Ren Qiao",
-"Yun-Xin Tai",
-"Yue-Ci Deng",
-"K. Jia",
-"Gui-Liang Liu"
 ],
 "date": "2026-05-12",
 "venue": "RSS",
