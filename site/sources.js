@@ -25,7 +25,7 @@ async function drawSources(tab) {
 function drawList() {
   const k = KINDS[kind], rows = status[kind] || [], failed = tried.filter(t => t.page === kind);
   const name = s => s.url ? `<a href="${link(s.url)}" ${ext}>${esc(s.name)}</a>` : esc(s.name);
-  const state = s => s.ok ? s.recent ? `Works, ${s.recent} ${k.unit[s.recent === 1 ? 0 : 1]}` : "Works, nothing new right now" : `Not working${s.since ? ` since ${day(s.since, { day: "numeric", month: "short" })}` : ""}: ${esc(s.why)}`;
+  const state = s => s.ok ? s.recent ? `Works, ${s.recent} ${k.unit[s.recent === 1 ? 0 : 1]}` : kind === "jobs" ? "Works, no open positions right now" : "Works, nothing new right now" : `Not working${s.since ? ` since ${day(s.since, { day: "numeric", month: "short" })}` : ""}: ${esc(s.why)}`;
   const list = [...rows].sort((a, b) => a.ok - b.ok);
   $("srcs").innerHTML = `<ul class="srclist">${list.map(s => `<li><span>${name(s)}</span><span class="meta${s.ok ? "" : " bad"}">${state(s)}</span>
       <button class="text" data-drop="${esc(s.name)}" aria-label="Remove ${esc(s.name)}">Remove</button></li>`).join("")}</ul>

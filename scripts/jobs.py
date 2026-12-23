@@ -25,7 +25,7 @@ TECH = re.compile(r"engineer|ingenieur|research|scientist|developer|entwickler|r
 OFFICE = re.compile(r"sales|account|recruit|talent|people|human resources|\bHR\b|marketing|financ|legal|counsel|payroll|tax\b|communications|customer|office|administrat|"
                     r"procurement|buyer|business|event|policy|speculative|general interest|facilit|community|executive|treasury|supply chain", re.I)
 SWISS = re.compile(r"switzerland|schweiz|suisse|z[uü]rich|lausanne|gen[eè]v|basel|\bbern\b|paudex|lugano|winterthur|\bzug\b|st\.? gallen|, CH\b", re.I)
-USA = re.compile(r"(?i:united states|\bU\.?S\.?A\b|california|texas|massachusetts|bay area|san francisco|new york|boston|austin|palo alto|mountain view|pittsburgh|seattle)|\bUS\b|"
+USA = re.compile(r"(?i:united states|\bU\.?S\.?A\b|california|texas|massachusetts|bay area|san francisco|new york|boston|austin|palo alto|mountain view|santa clara|sunnyvale|san jose|fremont|redwood city|los angeles|chicago|denver|\(TX\)|\(CA\)|pittsburgh|seattle)|\bUS\b|"
                  r", (AL|AK|AZ|AR|CA|CO|CT|FL|GA|HI|ID|IL|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY)\b")
 EUROPE = re.compile(r"europe|\bEU\b|EMEA|germany|deutschland|m[uü]nchen|munich|berlin|stuttgart|hamburg|k[oö]ln|cologne|frankfurt|leonberg|united kingdom|\bUK\b|england|london|oxford|"
                     r"cambridge|bristol|edinburgh|france|paris|netherlands|amsterdam|delft|eindhoven|belgium|austria|vienna|wien|\bgraz\b|linz|italy|milan|genoa|spain|barcelona|madrid|"
@@ -100,6 +100,8 @@ def positions(b, url, company):
     """All student positions and technical jobs of one company."""
     out = []
     for title, link, place, kind, posted in fetch(b, *find(b, url)):
+        if "PERM" in (place or ""):  # legal notices, not real openings
+            continue
         title, place, link = b.clean(title), b.clean(place), b.https(link)
         student = bool(STUDENT.search(f"{title} {kind or ''}"))
         if not title or not link or OFFICE.search(title) or not (student or TECH.search(title)):

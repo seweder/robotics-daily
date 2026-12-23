@@ -197,7 +197,14 @@ def find_feed(url):
 
 def read_feed(url, name):
     try:
-        return [i for i in parse_feed(find_feed(url)[1], name) if i]
+        for n in range(3):
+            try:
+                return [i for i in parse_feed(find_feed(url)[1], name) if i]
+            except ValueError as e:
+                if isinstance(e, ET.ParseError) or not re.search(r"feed|rss|atom|\.xml", url):
+                    raise
+                time.sleep(15)  # some sites now and then send a protection page instead of the feed
+        raise ValueError("it sent a normal web page instead of its feed. This is often temporary")
     except ET.ParseError:
         raise ValueError("this address is not a readable feed")
 
