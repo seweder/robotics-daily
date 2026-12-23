@@ -18,6 +18,19 @@
   <div id="today">
     <div class="wrap intro"><h1 id="date">Loading today's edition</h1><p id="notice" role="status"></p></div>
     <section class="wrap" id="newsbox" aria-label="News"><ol id="headlines"></ol></section>
+    <section class="wrap" id="tools" aria-label="Find and add papers" hidden>
+      <div class="forms">
+        <form id="search"><label for="q">Search papers</label>
+          <div class="row"><input id="q" type="search" required maxlength="150" placeholder="suction grasping"><button class="btn">Search</button></div>
+          <label class="sort" for="sort">Sort by <select id="sort"><option value="">Best match</option><option value="cited_by_count:desc">Most cited</option><option value="publication_date:desc">Newest</option></select></label></form>
+        <form id="add"><label for="url">Add a paper by link</label>
+          <div class="row"><input id="url" required maxlength="500" inputmode="url" autocapitalize="off" placeholder="https://arxiv.org/abs/…"><button class="btn">Add</button></div>
+          <div id="manual" hidden><label for="title">Title</label><input id="title" maxlength="300"></div>
+          <p class="meta" id="added" role="status"></p></form>
+      </div>
+      <div id="found" hidden><div class="line"><p class="meta" id="count" role="status"></p><button class="text" id="clear">Close search</button></div>
+        <ul id="results" class="items"></ul><button class="btn" id="more" hidden>Show more</button></div>
+    </section>
     <section class="paper" id="paperbox" aria-labelledby="ph"><div class="wrap" id="paper" aria-live="polite"></div></section>
   </div>
   <div id="archive" class="wrap" hidden>
@@ -36,5 +49,6 @@
 </main>
 <footer class="wrap" id="foot"></footer>
 <script src="app.js"></script>
+<script src="papers.js"></script>
 </body>
 </html>

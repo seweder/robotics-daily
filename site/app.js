@@ -120,7 +120,7 @@ async function route() {
   const h = location.hash.slice(1), arch = h === "archive";
   const past = /^\d{4}-\d\d-\d\d$/.test(h), tab = arch || past ? "archive" : h === "papers" ? "papers" : "news";
   $("archive").hidden = !arch; $("today").hidden = arch;
-  $("newsbox").hidden = tab === "papers"; $("paperbox").hidden = tab === "news"; // a past edition shows both
+  $("tools").hidden = tab !== "papers"; $("newsbox").hidden = tab === "papers"; $("paperbox").hidden = tab === "news"; // a past edition shows both
   document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   try {
     if (!index.length) index = await load("index");
@@ -130,7 +130,7 @@ async function route() {
     $("date").textContent = day(d);
     const old = (Date.now() - new Date(index[0].date + "T12:00")) / 864e5 > 1.6;
     $("notice").textContent = d !== index[0].date ? "You are reading a past edition." : old ? "This is the latest edition. Today's has not arrived yet." : "";
-    drawNews(); drawPaper(); scrollTo(0, 0);
+    drawNews(); drawPaper(); globalThis.drawResults?.(); scrollTo(0, 0);
     $("foot").textContent = edition.ai ? "Summaries are written by AI from the article feeds and paper abstracts. Check the source before you cite." : "Summaries are excerpts from the article feeds and paper abstracts.";
   } catch {
     if (arch) return drawArchive();
