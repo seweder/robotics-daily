@@ -17,20 +17,33 @@ const noted = p => FIELDS.some(([k]) => p?.notes?.[k]);
 // Unsaved text is kept as a draft, so it survives a reload or switching papers.
 let drafts = store.get("drafts", {});
 const fields = (id, p) => `<div class="notes">${FIELDS.map(([k, l, h]) => `<label>${l}<textarea data-id="${esc(id)}" data-k="${k}" placeholder="${h}">${esc((drafts[id] || p?.notes)?.[k])}</textarea></label>`).join("")}</div>
-  <div class="act save"><button class="btn" data-save="${esc(id)}" ${drafts[id] ? "" : "disabled"}>Save notes</button><span class="meta" role="status">${drafts[id] ? "Not saved yet" : noted(p) ? "Saved in your archive" : ""}</span></div>`;
-const entry = p => ({ title: p.title, url: p.url, venue: p.venue, bullets: p.bullets, at: new Date().toLocaleDateString("sv"), notes: {} });
+  <div class="act save"><button class="btn" data-save="${esc(id)}" ${drafts[id] ? "" : "disabled"}>Save notes</button><span class="meta" role="status">${drafts[id] ? "Not saved yet" : noted(p) ? "Saved under My notes" : ""}</span></div>`;
+const now = () => new Date().toLocaleDateString("sv");
+const entry = p => ({ kind: "paper", title: p.title, url: p.url, venue: p.venue, bullets: p.bullets, at: now(), later: false, notes: {} });
+const newsEntry = n => ({ kind: "news", title: n.title, url: n.url, venue: n.source, bullets: [{ label: "", text: n.summary }], at: now(), later: false, notes: {} });
+// An item stays while it is marked "later" or has notes. Entries from before this split get a sensible default.
+for (const p of Object.values(saved)) { p.kind ??= "paper"; p.later ??= !noted(p) }
+const tidy = id => { if (saved[id] && !saved[id].later && !noted(saved[id])) delete saved[id] };
+const toggle = (id, make) => { saved[id] ??= make(); saved[id].later = !saved[id].later; if (saved[id].later) saved[id].at = now(); tidy(id); keep() };
+const icon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>';
 
 function drawNews() {
-  $("headlines").innerHTML = edition.news.map(n => `<li><span class="meta">${esc(n.source)}, ${day(n.date, { day: "numeric", month: "short" })}</span>
+  $("headlines").innerHTML = edition.news.map((n, i) => `<li><div class="line"><span class="meta">${esc(n.source)}, ${day(n.date, { day: "numeric", month: "short" })}</span>
+    <button class="star" data-news="${i}" aria-pressed="${!!saved[n.url]?.later}" aria-label="Read later: ${esc(n.title)}" title="Read later">${icon}</button></div>
     <h2><a href="${link(n.url)}" ${ext}>${esc(n.title)}</a></h2><p>${esc(n.summary)}</p></li>`).join("") || "<li><p>No new robotics headlines today.</p></li>";
 }
+$("headlines").onclick = e => {
+  const b = e.target.closest("[data-news]"); if (!b) return;
+  const n = edition.news[b.dataset.news]; toggle(n.url, () => newsEntry(n));
+  b.setAttribute("aria-pressed", !!saved[n.url]?.later);
+};
 
 function drawPaper() {
   const all = edition.papers, p = all[pick];
   if (!p) { $("paper").innerHTML = '<h2 id="ph">Paper of the day</h2><p>No paper was found today. The next edition comes tomorrow.</p>'; return }
   const who = p.authors.length > 3 ? `${p.authors[0]} and ${p.authors.length - 1}${p.authors.length > 11 ? "+" : ""} others` : p.authors.join(", ");
   $("paper").innerHTML = `<div class="head"><h2 id="ph">Paper of the day</h2>
-    <button class="star" id="star" aria-pressed="${!!saved[p.id]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-6-5-6 5z"/></svg>${saved[p.id] ? "Saved" : "Save"}</button></div>
+    <button class="star" id="star" aria-pressed="${!!saved[p.id]?.later}">${icon}${saved[p.id]?.later ? "Saved for later" : "Read later"}</button></div>
     <h3>${esc(p.title)}</h3><div class="meta">${esc(who)}. ${esc(p.venue)}, ${day(p.date, { month: "long", year: "numeric" })}</div>
     <p class="why">${esc(p.why)}</p>
     <ul class="points">${p.bullets.map(b => `<li>${b.label ? `<b>${esc(b.label)}</b>` : ""}${esc(b.text)}</li>`).join("")}</ul>
@@ -38,22 +51,22 @@ function drawPaper() {
     ${all.length > 1 ? `<button class="btn" id="next">${pick < all.length - 1 ? "Show me another" : "Back to the first"}</button>` : ""}
     <span class="meta">${pick + 1} of ${all.length} picks today</span></div>
     <h4>Your notes</h4>${fields(p.id, saved[p.id])}`;
-  $("star").onclick = () => {
-    if (saved[p.id]) { if (noted(saved[p.id])) { location.hash = "archive"; return } delete saved[p.id] }
-    else saved[p.id] = entry(p);
-    keep(); drawPaper(); $("star").focus();
-  };
+  $("star").onclick = () => { toggle(p.id, () => entry(p)); drawPaper(); $("star").focus() };
   if ($("next")) $("next").onclick = () => { pick = (pick + 1) % all.length; store.set("pick", { date: edition.date, id: pick }); drawPaper(); $("next").focus({ preventScroll: true }) };
 }
 
 function drawArchive() {
   const q = $("find").value.trim().toLowerCase(), hit = (...t) => !q || t.join(" ").toLowerCase().includes(q);
-  const mine = Object.entries(saved).filter(([, p]) => hit(p.title, p.venue, ...Object.values(p.notes || {}), ...(p.bullets || []).map(b => b.text))).sort((a, b) => b[1].at.localeCompare(a[1].at));
-  $("saved").innerHTML = mine.map(([id, p]) => `<li><span class="meta">${esc(p.venue)}, saved ${day(p.at, { day: "numeric", month: "short", year: "numeric" })}</span>
-    <h3><a href="${link(p.url)}" ${ext}>${esc(p.title)}</a></h3>
-    <details><summary class="meta">Summary</summary><ul>${(p.bullets || []).map(b => `<li>${b.label ? `<b>${esc(b.label)}:</b> ` : ""}${esc(b.text)}</li>`).join("")}</ul></details>
-    ${fields(id, p)}
-    <button class="text" data-del="${esc(id)}">Remove</button></li>`).join("") || `<li>${q ? "No saved paper matches." : "Nothing saved yet. Use Save on a paper to keep it here with your notes."}</li>`;
+  const list = Object.entries(saved).filter(([, p]) => hit(p.title, p.venue, ...Object.values(p.notes || {}), ...(p.bullets || []).map(b => b.text))).sort((a, b) => b[1].at.localeCompare(a[1].at));
+  const later = list.filter(([, p]) => p.later), notes = list.filter(([, p]) => noted(p));
+  const head = (p, verb) => `<span class="meta">${p.kind === "news" ? "News" : "Paper"}, ${esc(p.venue)}, ${verb} ${day(p.at, { day: "numeric", month: "short", year: "numeric" })}</span>
+    <h3><a href="${link(p.url)}" ${ext}>${esc(p.title)}</a></h3>`;
+  const summary = p => `<details><summary class="meta">Summary</summary><ul>${(p.bullets || []).map(b => `<li>${b.label ? `<b>${esc(b.label)}:</b> ` : ""}${esc(b.text)}</li>`).join("")}</ul></details>`;
+  $("later").innerHTML = later.map(([id, p]) => `<li>${head(p, "saved")}${summary(p)}
+    ${p.kind === "paper" && !noted(p) ? `<details ${drafts[id] ? "open" : ""}><summary class="meta">Add notes</summary>${fields(id, p)}</details>` : ""}
+    <button class="text" data-del="${esc(id)}" data-from="later">Remove from Read later</button></li>`).join("") || `<li>${q ? "Nothing here matches." : "Nothing saved yet. Tap the bookmark on an article or paper to keep it here."}</li>`;
+  $("notes").innerHTML = notes.map(([id, p]) => `<li>${head(p, "notes from")}${summary(p)}${fields(id, p)}
+    <button class="text" data-del="${esc(id)}" data-from="notes">Delete notes</button></li>`).join("") || `<li>${q ? "No notes match." : "No notes yet. When you save notes on a paper, it appears here."}</li>`;
   const days = index.map(d => ({ ...d, news: d.news.filter(n => hit(n.title, n.source)), papers: d.papers.filter(p => hit(p.title, p.venue)) })).filter(d => d.news.length || d.papers.length);
   $("days").innerHTML = days.map(d => `<li><h3><a href="#${esc(d.date)}">${day(d.date, { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</a></h3>
     ${d.papers.map(p => `<div>Paper: <a href="${link(p.url)}" ${ext}>${esc(p.title)}</a></div>`).join("")}
@@ -61,7 +74,7 @@ function drawArchive() {
 }
 
 $("find").oninput = drawArchive;
-$("saved").oninput = $("paper").oninput = e => {
+$("archive").oninput = $("paper").oninput = e => {
   const { id, k } = e.target.dataset; if (!id) return;
   drafts[id] = { ...saved[id]?.notes, ...drafts[id], [k]: e.target.value }; store.set("drafts", drafts);
   const bar = e.target.closest(".notes").nextElementSibling;
@@ -69,25 +82,34 @@ $("saved").oninput = $("paper").oninput = e => {
 };
 document.addEventListener("click", e => {
   const id = e.target.dataset?.save; if (!id || !drafts[id]) return;
-  if (!saved[id]) { saved[id] = entry(edition.papers[pick]); $("star").setAttribute("aria-pressed", true); $("star").lastChild.data = "Saved" }
-  saved[id].notes = drafts[id]; delete drafts[id]; store.set("drafts", drafts); keep();
-  e.target.disabled = true; e.target.nextElementSibling.textContent = "Saved in your archive";
+  saved[id] ??= entry(edition.papers[pick]);
+  const p = saved[id], first = !noted(p);
+  p.notes = drafts[id]; delete drafts[id]; store.set("drafts", drafts);
+  if (noted(p) && first) { p.later = false; p.at = now() } // read, so it moves from Read later to My notes
+  tidy(id); keep();
+  if (e.target.closest("#archive")) return drawArchive();
+  $("star").setAttribute("aria-pressed", !!saved[id]?.later); $("star").lastChild.data = saved[id]?.later ? "Saved for later" : "Read later";
+  e.target.disabled = true; e.target.nextElementSibling.textContent = saved[id] && noted(saved[id]) ? "Saved under My notes" : "";
 });
-$("saved").onclick = e => {
+$("archive").onclick = e => {
   const b = e.target, id = b.dataset.del; if (!id) return;
-  if (noted(saved[id]) && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = "Remove with your notes?"; return }
-  delete saved[id]; delete drafts[id]; store.set("drafts", drafts); keep(); drawArchive();
+  if (b.dataset.from === "later") saved[id].later = false;
+  else {
+    if (!b.dataset.sure) { b.dataset.sure = 1; b.textContent = "Really delete these notes?"; return }
+    saved[id].notes = {}; delete drafts[id]; store.set("drafts", drafts);
+  }
+  tidy(id); keep(); drawArchive();
 };
 $("export").onclick = () => {
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(saved, null, 1)], { type: "application/json" }));
-  a.download = "robotics-daily-saved.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  a.download = "robotics-daily-archive.json"; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 };
 $("import").onclick = () => $("file").click();
 $("file").onchange = async e => {
   try {
     const got = JSON.parse(await e.target.files[0].text());
     for (const [id, p] of Object.entries(got)) if (typeof p?.title === "string" && /^\d{4}-\d\d-\d\d$/.test(p.at) && !saved[id])
-      saved[id] = { title: p.title, url: String(p.url), venue: String(p.venue), bullets: Array.isArray(p.bullets) ? p.bullets : [], at: p.at, notes: Object.fromEntries(FIELDS.map(([k]) => [k, String(p.notes?.[k] || "")])) };
+      saved[id] = { kind: p.kind === "news" ? "news" : "paper", later: p.later ?? !noted(p), title: p.title, url: String(p.url), venue: String(p.venue), bullets: Array.isArray(p.bullets) ? p.bullets : [], at: p.at, notes: Object.fromEntries(FIELDS.map(([k]) => [k, String(p.notes?.[k] || "")])) };
     keep(); drawArchive();
   } catch { $("import").textContent = "That file is not a valid backup" }
   e.target.value = "";

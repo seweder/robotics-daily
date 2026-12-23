@@ -27,6 +27,6 @@ Each day stores eight papers. The first is the paper of the day, the others appe
 - `scripts/config.json` feeds, venues, amounts and model
 - `site/` the website, with one JSON file per day in `site/data/`
 
-Past editions stay in the repository. Saved papers and notes stay in your browser, so use "Back up saved papers" in the archive to move them to another device.
+Past editions stay in the repository. Items under Read later and My notes stay in your browser, so use "Back up my archive" in the archive to move them to another device.
 
 Run it locally: `python3 scripts/build.py && python3 -m http.server -d site`

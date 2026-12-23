@@ -23,12 +23,15 @@
   <div id="archive" class="wrap" hidden>
     <h1>Archive</h1>
     <label for="find" class="sr">Search the archive</label>
-    <input id="find" type="search" placeholder="Search papers, headlines and your notes">
-    <h2>Saved papers</h2>
-    <ul id="saved"></ul>
-    <p class="tools"><button class="text" id="export">Back up saved papers</button><button class="text" id="import">Restore a backup</button><input id="file" type="file" accept=".json" hidden></p>
-    <h2>Past editions</h2>
-    <ul id="days"></ul>
+    <input id="find" type="search" placeholder="Search saved items, notes and past editions">
+    <h2>Read later</h2>
+    <ul id="later" class="items"></ul>
+    <h2>My notes</h2>
+    <ul id="notes" class="items"></ul>
+    <details class="past"><summary>Past editions and backup</summary>
+      <p class="tools"><button class="text" id="export">Back up my archive</button><button class="text" id="import">Restore a backup</button><input id="file" type="file" accept=".json" hidden></p>
+      <ul id="days"></ul>
+    </details>
   </div>
 </main>
 <footer class="wrap" id="foot"></footer>

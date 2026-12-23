@@ -58,7 +58,7 @@ ol,ul{list-style:none;margin:0;padding:0}
 input[type=search],textarea{width:100%;font-size:16px;color:var(--ink);background:none;border:1.5px solid var(--line);border-radius:8px;padding:13px 14px}
 #find{margin-top:22px}
 textarea{font:400 16px/1.5 Newsreader,serif;min-height:64px;resize:vertical;margin-top:10px;display:block}
-#saved li,#days>li{border-top:1px solid var(--line);padding:18px 0}
+.items>li,#days>li{border-top:1px solid var(--line);padding:18px 0}
 #archive h3{font-size:19px;font-weight:700;margin:3px 0}
 .text{border:0;background:none;color:var(--soft);cursor:pointer;font-size:15px;text-decoration:underline;text-underline-offset:.2em;padding:12px 0;margin-right:22px}
 .text:hover{color:var(--ink)}
@@ -74,3 +74,10 @@ footer{padding-block:28px 40px;font-size:14px;color:var(--soft)}
 .save{margin-top:14px}.save .btn{padding:12px 20px;font-size:16px}.btn:disabled{opacity:.45;cursor:default}
 #archive .btn{color:var(--ink);border-color:var(--soft)}
 @media(max-width:480px){.top{flex-wrap:wrap;padding-bottom:4px}nav{margin-left:-12px}}
+.line{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#headlines .star{color:var(--soft);width:44px;justify-content:center;margin:-8px -12px -8px 0}
+#headlines .star:hover{color:var(--ink)}#headlines .star[aria-pressed=true]{color:light-dark(#d4521f,#ff8a5c)}
+#headlines .star svg{width:22px}
+#archive details{margin-top:8px}#archive details ul{margin:6px 0 10px}#archive details:not(.past) li{padding:3px 0;max-width:70ch}
+#archive summary{cursor:pointer;padding:6px 0}
+.past{margin-top:56px;border-top:1px solid var(--line);padding-top:14px}.past>summary{font:600 17px Schibsted,sans-serif}
