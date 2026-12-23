@@ -21,7 +21,7 @@ const fields = (id, p) => `<div class="notes">${FIELDS.map(([k, l, h]) => `<labe
 const entry = p => ({ title: p.title, url: p.url, venue: p.venue, bullets: p.bullets, at: new Date().toLocaleDateString("sv"), notes: {} });
 
 function drawNews() {
-  $("news").innerHTML = edition.news.map(n => `<li><span class="meta">${esc(n.source)}, ${day(n.date, { day: "numeric", month: "short" })}</span>
+  $("headlines").innerHTML = edition.news.map(n => `<li><span class="meta">${esc(n.source)}, ${day(n.date, { day: "numeric", month: "short" })}</span>
     <h2><a href="${link(n.url)}" ${ext}>${esc(n.title)}</a></h2><p>${esc(n.summary)}</p></li>`).join("") || "<li><p>No new robotics headlines today.</p></li>";
 }
 
@@ -96,8 +96,10 @@ $("file").onchange = async e => {
 const load = async f => { const r = await fetch(`data/${f}.json`, { cache: "no-cache" }); if (!r.ok) throw Error(r.status); return r.json() };
 async function route() {
   const h = location.hash.slice(1), arch = h === "archive";
+  const past = /^\d{4}-\d\d-\d\d$/.test(h), tab = arch || past ? "archive" : h === "papers" ? "papers" : "news";
   $("archive").hidden = !arch; $("today").hidden = arch;
-  document.querySelectorAll("nav a").forEach(a => a.hash === (arch ? "#archive" : "#today") && (arch || !/^\d/.test(h)) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  $("newsbox").hidden = tab === "papers"; $("paperbox").hidden = tab === "news"; // a past edition shows both
+  document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   try {
     if (!index.length) index = await load("index");
     if (arch) { drawArchive(); scrollTo(0, 0); return }

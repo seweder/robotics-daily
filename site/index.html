@@ -11,14 +11,14 @@
 </head>
 <body>
 <header class="wrap top">
-  <a class="name" href="#today">Robotics Daily</a>
-  <nav><a href="#today">Today</a><a href="#archive">Archive</a></nav>
+  <a class="name" href="#news">Robotics Daily</a>
+  <nav><a href="#news">News</a><a href="#papers">Papers</a><a href="#archive">Archive</a></nav>
 </header>
 <main>
   <div id="today">
     <div class="wrap intro"><h1 id="date">Loading today's edition</h1><p id="notice" role="status"></p></div>
-    <section class="wrap" aria-label="News"><ol id="news"></ol></section>
-    <section class="paper" aria-labelledby="ph"><div class="wrap" id="paper" aria-live="polite"></div></section>
+    <section class="wrap" id="newsbox" aria-label="News"><ol id="headlines"></ol></section>
+    <section class="paper" id="paperbox" aria-labelledby="ph"><div class="wrap" id="paper" aria-live="polite"></div></section>
   </div>
   <div id="archive" class="wrap" hidden>
     <h1>Archive</h1>

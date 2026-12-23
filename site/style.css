@@ -26,13 +26,13 @@ h1{font-size:clamp(36px,7vw,64px);font-weight:800;letter-spacing:-.035em}
 #notice{margin:10px 0 0;color:var(--soft)}#notice:empty{display:none}
 
 ol,ul{list-style:none;margin:0;padding:0}
-#news{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,64px);padding-bottom:clamp(40px,7vw,80px)}
-#news li{border-top:1px solid var(--line);padding:20px 0 24px}
-#news li:first-child{grid-column:1/-1;border-top:3px solid var(--ink)}
-#news h2{font-size:21px;font-weight:700;margin:4px 0 8px}
-#news li:first-child h2{font-size:clamp(27px,4.4vw,42px);max-width:22ch;margin-block:8px 12px}
-#news p{margin:0;max-width:64ch}
-#news li:first-child p{font-size:20px}
+#headlines{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,64px);padding-bottom:clamp(40px,7vw,80px)}
+#headlines li{border-top:1px solid var(--line);padding:20px 0 24px}
+#headlines li:first-child{grid-column:1/-1;border-top:3px solid var(--ink)}
+#headlines h2{font-size:21px;font-weight:700;margin:4px 0 8px}
+#headlines li:first-child h2{font-size:clamp(27px,4.4vw,42px);max-width:22ch;margin-block:8px 12px}
+#headlines p{margin:0;max-width:64ch}
+#headlines li:first-child p{font-size:20px}
 
 .paper{background:var(--panel);color:var(--on);padding-block:clamp(36px,6vw,72px)}
 .paper .meta{color:var(--onsoft)}
@@ -65,7 +65,7 @@ textarea{font:400 16px/1.5 Newsreader,serif;min-height:64px;resize:vertical;marg
 .tools{margin:4px 0 0}
 #days ul{margin-top:8px}#days ul li{padding:4px 0}
 footer{padding-block:28px 40px;font-size:14px;color:var(--soft)}
-@media(max-width:720px){#news,.points{grid-template-columns:minmax(0,1fr)}.act .btn{flex:1 1 100%;text-align:center}#news li:first-child p{font-size:18px}}
+@media(max-width:720px){#headlines,.points{grid-template-columns:minmax(0,1fr)}.act .btn{flex:1 1 100%;text-align:center}#headlines li:first-child p{font-size:18px}}
 .notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:12px}
 .notes label{font:700 16px Schibsted,sans-serif}.notes textarea{margin-top:6px;min-height:96px}
 .paper h4{font:700 18px Schibsted,sans-serif;margin:40px 0 0;padding-top:22px;border-top:1px solid var(--online)}
@@ -73,3 +73,4 @@ footer{padding-block:28px 40px;font-size:14px;color:var(--soft)}
 @media(max-width:720px){.notes{grid-template-columns:minmax(0,1fr)}}
 .save{margin-top:14px}.save .btn{padding:12px 20px;font-size:16px}.btn:disabled{opacity:.45;cursor:default}
 #archive .btn{color:var(--ink);border-color:var(--soft)}
+@media(max-width:480px){.top{flex-wrap:wrap;padding-bottom:4px}nav{margin-left:-12px}}
