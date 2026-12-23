@@ -1,0 +1,1904 @@
+{
+"https://www.epfl.ch/labs/create/create-lab/student-projects/": {
+"digest": "e7042ddae59e93d3",
+"first": "2026-12-23",
+"items": [
+{
+"title": "A Dexterous Soft Robotic Hand Powered by Fluidics",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "master, semester",
+"summary": "Design, fabricate, and characterize a soft pneumatic robotic hand driven by fluidic resistance networks from a single pressure source.",
+"since": "2026-12-23"
+},
+{
+"title": "Crevasse-Climbing Robot for Alpine Environments",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "master",
+"summary": "Redesign and experimentally validate a crevasse-climbing robot, improving mass, stabilization, and adaptation to non-parallel surfaces.",
+"since": "2026-12-23"
+},
+{
+"title": "Mechanical Design of an Underactuated Hand with Integrated Variable Stiffness Actuation",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "none",
+"summary": "Design and prototype a compact underactuated finger or hand integrating variable stiffness actuators, tendon routing, and 3D-printed parts.",
+"since": "2026-12-23"
+},
+{
+"title": "Port-Hamiltonian Virtual Model Control of a Soft Arm with Learned Passive Dynamics",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "none",
+"summary": "Learn passivity-preserving soft arm dynamics and optimize virtual model control parameters, then test on a tendon-driven arm.",
+"since": "2026-12-23"
+},
+{
+"title": "Master Thesis Project: Lati-gami Heart, a Programmable Soft Robotic Heart Simulator for Valve Repair and Pathology Studies",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "master",
+"summary": "Design and build an origami-lattice soft robotic heart, program disease states, and test valve repair strategies in vitro.",
+"since": "2026-12-23"
+},
+{
+"title": "Master/Semester Thesis Project: Lattice Trunk, an Elephant-Inspired Soft Manipulator that Bends, Twists and Feels",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "master, semester",
+"summary": "Design lattice trunk segments with embedded sensing, mount them on a tendon-driven base, and demonstrate grasping.",
+"since": "2026-12-23"
+},
+{
+"title": "Programmable thermochromic skin with sensorimotor control",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "none",
+"summary": "Develop multimodal thermochromic skin with integrated sensors, embedded control, and real-time data transmission for robot-environment interaction.",
+"since": "2026-12-23"
+},
+{
+"title": "Chewing Robot with Sensorimotor, CPG and EMG Control",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "none",
+"summary": "Control a 6-DOF chewing robot platform, process sensor data, and integrate artificial saliva and a soft robotic tongue.",
+"since": "2026-12-23"
+},
+{
+"title": "Robotic Tongue and Lip-Dependent Speech Expression",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "none",
+"summary": "Design and fabricate a soft robotic oral cavity with actuated tongue and lips to produce articulate speech sounds.",
+"since": "2026-12-23"
+},
+{
+"title": "Tendon-driven Soft Robotic Stomach",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "none",
+"summary": "Design and prototype a tendon-driven soft robotic stomach replicating mechanical digestive motions and environmental conditions.",
+"since": "2026-12-23"
+},
+{
+"title": "(Master Thesis / Semester Project) Reconfigurable by Computational Design: Building and Testing RoboGrammar-Designed Multi-Terrain Robots",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "master, semester",
+"summary": "Build modular reconfigurable robot prototypes from computational designs and test locomotion across multiple terrains.",
+"since": "2026-12-23"
+},
+{
+"title": "(Semester) A Dexterous Soft Robotic Hand Powered by Fluidics",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "semester",
+"summary": "Design, fabricate, and characterize a soft pneumatic robotic hand driven by fluidic resistance networks from a single pressure source.",
+"since": "2026-12-23"
+},
+{
+"title": "(Semester / Master Project) Building and Experimenting with a Tendon-Coupled “Self-Walking” Quadruped",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "semester, master",
+"summary": "Build a tendon-coupled quadruped with tunable springs and routing, then characterize its passive treadmill gait.",
+"since": "2026-12-23"
+},
+{
+"title": "(Semester/Master project) Jump smarter, not harder! Reinforcement Learning and Hardware to Harness Elastic Instabilities for Energy-Efficient Jumping",
+"url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+"level": "semester, master",
+"summary": "Either train RL policies for elastic-instability jumpers in simulation or build and test a benchtop bistable jumper.",
+"since": "2026-12-23"
+}
+]
+},
+"https://www.epfl.ch/labs/lasa/student-projects/": {
+"digest": "2f8fe77a0dea4881",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Soft Tactile Sensor Simulation & Sim-to-Real Engineering",
+"url": "https://www.epfl.ch/labs/lasa/wp-content/uploads/2026/10/Bevaix_Internship-2027_Soft_Tactile_Sensor_Simulation-GLR.pdf",
+"level": "master",
+"summary": "Simulate soft tactile sensors and transfer the models to real hardware.",
+"since": "2026-12-23"
+},
+{
+"title": "Robust Stable Manipulation with Dexterous Hands under Changing External Forces",
+"url": "https://www.epfl.ch/labs/lasa/student-projects/robust-stable-manipulation-with-dexterous-hands-under-changing-external-forces/",
+"level": "master",
+"summary": "Develop robust manipulation with dexterous hands under changing external forces.",
+"since": "2026-12-23"
+},
+{
+"title": "Objective Evaluation of Surgical Skills Training Tools",
+"url": "https://www.epfl.ch/labs/lasa/swiss-foundation-for-innovation-and-training-in-surgery-sfits/",
+"level": "master",
+"summary": "Objectively evaluate tools used for surgical skills training.",
+"since": "2026-12-23"
+},
+{
+"title": "Defying Newton’s third law: designing a vibrotactile stimulator without recoil",
+"url": "https://www.epfl.ch/labs/lasa/wp-content/uploads/2025/08/Eng-Student-Project_-Vibration-device-parameters.pdf",
+"level": "master, semester",
+"summary": "Design a vibrotactile stimulator that avoids recoil.",
+"since": "2026-12-23"
+},
+{
+"title": "Multimodal Sensor Fusion for Robust Contact Detection Using a Tactile Sensing Glove",
+"url": "https://www.epfl.ch/labs/lasa/multimodal-sensor-fusion-for-robust-contact-detection-using-a-tactile-sensing-glove/",
+"level": "master",
+"summary": "Fuse multimodal tactile glove sensor data for robust contact detection.",
+"since": "2026-12-23"
+},
+{
+"title": "Surgical Robotics Competitivity Report",
+"url": "https://www.epfl.ch/labs/lasa/surgical-robotics-competitivity-report/",
+"level": "master",
+"summary": "Produce a report assessing surgical robotics competitiveness.",
+"since": "2026-12-23"
+},
+{
+"title": "Quantitative Assessment of Microsurgical Skills",
+"url": "https://www.epfl.ch/labs/lasa/quantitative-surgical-assessment/",
+"level": "semester",
+"summary": "Quantitatively assess microsurgical skills.",
+"since": "2026-12-23"
+},
+{
+"title": "Multi-Arm Manipulation of Deformable Objects in Contact-Rich Environments",
+"url": "https://www.epfl.ch/labs/lasa/multi-arm-manipulation-of-deformable-objects-in-contact-rich-environments/",
+"level": "semester",
+"summary": "Manipulate deformable objects with multiple arms in contact-rich environments.",
+"since": "2026-12-23"
+},
+{
+"title": "A Modular Simulation and Analysis Platform for Multi-Limb Coordination",
+"url": "https://www.epfl.ch/labs/lasa/student-projects/simulation-and-analysis-platform-mlc/",
+"level": "semester",
+"summary": "Build a modular simulation and analysis platform for multi-limb coordination.",
+"since": "2026-12-23"
+},
+{
+"title": "Force-Aware Sequential Multi-Object Grasping with Coupled Contact",
+"url": "https://www.epfl.ch/labs/lasa/force-aware-sequential-multi-object-grasping-with-coupled-contact-constraints/",
+"level": "semester",
+"summary": "Develop force-aware sequential grasping of multiple objects with coupled contact.",
+"since": "2026-12-23"
+},
+{
+"title": "Human-Robot Collaborative Manipulation",
+"url": "https://www.epfl.ch/labs/lasa/human-robot-collaborative-manipulation/",
+"level": "semester",
+"summary": "Work on human-robot collaborative manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Open Source Cloud Robotic Manipulation",
+"url": "https://www.epfl.ch/labs/lasa/open-source-cloud-robotic-manipulation/",
+"level": "semester",
+"summary": "Contribute to open-source cloud robotic manipulation.",
+"since": "2026-12-23"
+}
+]
+},
+"https://biorob.epfl.ch/students/projects/": {
+"digest": "823f4c42749b5922",
+"first": "2026-12-23",
+"items": [
+{
+"title": "785 – (New!) Mobile Manipulation of Assistive Robotic Furniture",
+"url": "https://biorob.epfl.ch/students/projects/",
+"level": "master",
+"summary": "Integrate robotic arms with mobile furniture and develop whole-body control for assistive manipulation tasks.",
+"since": "2026-12-23"
+},
+{
+"title": "786 – (New!) User-Centric Multimodal Interaction for Assistive Robotic Environments",
+"url": "https://biorob.epfl.ch/students/projects/",
+"level": "semester",
+"summary": "Study wheelchair users' needs and investigate multimodal interfaces for controlling assistive robotic furniture.",
+"since": "2026-12-23"
+}
+]
+},
+"https://inside.epfl.ch/lis/available-projects": {
+"digest": "1eb45a5fdca31b7a",
+"first": "2026-12-23",
+"items": []
+},
+"https://www.epfl.ch/labs/idiap/student-projects/": {
+"digest": "c69edcd483a2c43c",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Dynamic Frequency Allocation for Speech Separation",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#PS-KODRASI-00007",
+"level": "master",
+"summary": "Train TIGER-style speech separators with different frequency partitions and develop input-adaptive frequency allocation for efficient separation.",
+"since": "2026-12-23"
+},
+{
+"title": "Efficient Robot Data Collection through Geometric Shared Autonomy",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#PS-SENFT-00006",
+"level": "master",
+"summary": "Extend GeoSACS with multimodal data recording and compare it with teleoperation for robot manipulation data collection.",
+"since": "2026-12-23"
+},
+{
+"title": "A Cross-Cultural Study of Podcasts for Well-Being Information Dissemination",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#PS-EPURE-00004",
+"level": "master",
+"summary": "Analyze podcast transcripts and metadata using NLP and grounded theory to study cross-cultural health information framing.",
+"since": "2026-12-23"
+},
+{
+"title": "Faithful Vision-Language Explanations for Unified Face Attack Detection",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#PS-MARCEL-00005",
+"level": "master",
+"summary": "Build a vision-language face attack detector with verifiable, grounded explanations and counterfactual faithfulness testing.",
+"since": "2026-12-23"
+},
+{
+"title": "From Scientific Data to Citizen Communication: Weather Nowcasting in Malabo, Equatorial Guinea",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#from-scientific-data-to-citizen-communication",
+"level": "master",
+"summary": "Build an open-data machine learning pipeline for short-term rain nowcasting and a basic alert system in Malabo.",
+"since": "2026-12-23"
+},
+{
+"title": "Adapting foundation models for knowledge transfer in out-of-distribution medical data",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Adapting-foundation-models-for-knowledge-transfer-in-out-of-distribution-medical-data",
+"level": "master",
+"summary": "Develop adaptive fine-tuning methods for foundation models that reduce performance disparities under distribution shift in medical data.",
+"since": "2026-12-23"
+},
+{
+"title": "Advancing CT-Based Characterization of Poorly Understood Vascular Diseases Through Foundation Models",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Advancing-CT-Based-Characterization-of-Poorly-Understood-Vascular-Diseases-Through-Foundation-Models",
+"level": "master",
+"summary": "Segment renal arteries from 3D CTA scans and classify fibromuscular dysplasia lesions with interpretable machine learning models.",
+"since": "2026-12-23"
+},
+{
+"title": "Multimodal Learning for Automated Grading of Retinal Inflammation in Dynamic Imaging",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Multimodal-Learning-for-Automated-Grading-of-Retinal-Inflammation-in-Dynamic-Imaging",
+"level": "master",
+"summary": "Design multimodal models to automatically detect and grade retinal inflammation from fluorescein angiography images and videos.",
+"since": "2026-12-23"
+},
+{
+"title": "Pseudo labeling of Sensitive Attributes in Medical Imaging for Demographically Fair Machine Learning",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Pseudo-labeling-of-Sensitive-Attributes-in-Medical-Imaging-for-Demographically-Fair-Machine-Learning",
+"level": "master",
+"summary": "Train models to pseudo-label sensitive attributes in medical images and assess fairness implications of incorporating them.",
+"since": "2026-12-23"
+},
+{
+"title": "Towards Scalable and Interpretable Foundation Models for physiologicals signals recorded during human sleep",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Towards-Scalable-and-Interpretable-Foundation-Models-for-physiologicals-signals-recorded-during-human-sleep",
+"level": "master",
+"summary": "Develop self-supervised pretraining strategies for sleep and EEG signals and evaluate cross-dataset transfer to clinical tasks.",
+"since": "2026-12-23"
+},
+{
+"title": "Agentic retrieval augmented generation interface for sleep Medicine",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Agentic-retrieval-augmented-generation-interface-for-sleep-Medicine",
+"level": "master",
+"summary": "Build a retrieval-augmented generation agent and GUI demonstrator for sleep medicine clinical reasoning support.",
+"since": "2026-12-23"
+},
+{
+"title": "Whole-Body Manipulation with Explicit Self-Balancing Control for Humanoid Robots",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Whole-Body-Manipulation-with-Explicit-Self-Balancing-Control-for-Humanoid-Robots",
+"level": "master",
+"summary": "Develop a whole-body control framework integrating self-balancing with manipulation on the Unitree G1 humanoid robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Robotics: Automated discovery of material properties using dextrous manipulation, vision tools, and learning agents",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#Automated-discovery-of-material-properties-using-dextrous-manipulation",
+"level": "master",
+"summary": "Design and test a robotic classification framework for identifying material properties of solid and semi-solid materials.",
+"since": "2026-12-23"
+},
+{
+"title": "Design of robotic teleoperation interface",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#design-of-robotic-teleoperation-interface",
+"level": "bachelor, master",
+"summary": "Implement backend robot functions and a web frontend for teleoperating the Lio robot via tablet or phone.",
+"since": "2026-12-23"
+},
+{
+"title": "Gaze-Guided Shared Autonomy for Object Manipulation",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#gaze-guided-shared-autonomy-for-object-manipulation",
+"level": "bachelor, master",
+"summary": "Integrate gaze tracking with joystick-based shared autonomy to improve robot manipulation intent prediction.",
+"since": "2026-12-23"
+},
+{
+"title": "Cognitive architecture for assistive robots",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#cognitive-architecture-for-assistive-robots",
+"level": "bachelor, master",
+"summary": "Integrate the Lio robot with the DIARC cognitive architecture and develop human-robot interaction demos.",
+"since": "2026-12-23"
+},
+{
+"title": "Scaling Pre-training for Gaze Following",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#scaling-pre-training-for-gaze-following",
+"level": "master",
+"summary": "Generate pseudo-annotations on large video datasets to pre-train and evaluate gaze following models.",
+"since": "2026-12-23"
+},
+{
+"title": "Spatio-temporal Modeling of Human Behavior in Videos",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#spatio-temporal-modeling-of-human-behavior-in-videos",
+"level": "master",
+"summary": "Implement and fine-tune spatio-temporal video models for facial behavior tasks such as head gesture and expression recognition.",
+"since": "2026-12-23"
+},
+{
+"title": "Research Spotlight: Crafting An Interactive Webpage Template for Showcasing Science",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#crafting-an-interactive-webpage-template-for-showcasing-science",
+"level": "bachelor, master",
+"summary": "Develop a feature-rich webpage template for showcasing research papers with interactive model demonstrations.",
+"since": "2026-12-23"
+},
+{
+"title": "Person Head Detection",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#person-head-detection",
+"level": "bachelor, master",
+"summary": "Compile head-annotated datasets and train an object detector to locate people's heads in images.",
+"since": "2026-12-23"
+},
+{
+"title": "From Gaze Following to Joint Attention",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#from-gaze-following-to-joint-attention",
+"level": "bachelor, master",
+"summary": "Train a gaze following model and extend it to predict joint attention between people in images.",
+"since": "2026-12-23"
+},
+{
+"title": "Parametric Gaze Following",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#parametric-gaze-following",
+"level": "master",
+"summary": "Cast gaze following as prediction of a parametric probability distribution instead of a heatmap.",
+"since": "2026-12-23"
+},
+{
+"title": "Pathological speech enhancement",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#pathological-speech-enhancement",
+"level": "bachelor, master",
+"summary": "Evaluate and develop speech enhancement approaches targeting pathological speech signals corrupted by noise and reverberation.",
+"since": "2026-12-23"
+},
+{
+"title": "Pathological speech detection in adverse environments",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#pathological-speech-detection-in-adverse-environments",
+"level": "bachelor, master",
+"summary": "Examine and develop automatic speech processing approaches for detecting motor speech disorders in noisy, reverberant environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Automatic speech recognition of air-traffic communication using grammar",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#automatic-speech-recognition-of-air-traffic-communication-using-grammar",
+"level": "bachelor, master",
+"summary": "Develop a Kaldi speech recognition baseline for air-traffic control and explore context-free grammar language models.",
+"since": "2026-12-23"
+},
+{
+"title": "Error correction in speech recognition using large pre-trained language models",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#error-correction-in-speech-recognition-using-large-pre-trained-language-models",
+"level": "bachelor, master",
+"summary": "Investigate whether large pre-trained language models can correct errors in automatic speech recognition transcripts.",
+"since": "2026-12-23"
+},
+{
+"title": "Speech/Music Classification",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#speech-music-classification",
+"level": "bachelor, master",
+"summary": "Analyze existing approaches and develop a classifier discriminating speech from music and possibly noise.",
+"since": "2026-12-23"
+},
+{
+"title": "Speaker identification enhanced by the social network analyser",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#speaker-identification-enhanced-by-the-social-network-analyser",
+"level": "bachelor, master",
+"summary": "Build speaker identification and network analysis baselines and study combining them to improve person identification.",
+"since": "2026-12-23"
+},
+{
+"title": "Automatic named entity recognition from speech",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#automatic-named-entity-recognition-from-speech",
+"level": "bachelor, master",
+"summary": "Combine speech recognition and named entity recognition modules in an end-to-end framework for entity detection from speech.",
+"since": "2026-12-23"
+},
+{
+"title": "Punctuation restoration on automatic speech recognition output",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#punctuation-restoration-on-automatic-speech-recognition-output",
+"level": "bachelor, master",
+"summary": "Train a model to post-process speech recognition output by adding punctuation marks and capitalizations.",
+"since": "2026-12-23"
+},
+{
+"title": "Social media and crowdsourcing for social good",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#social-media-and-crowdsourcing-for-social-good",
+"level": "bachelor, master",
+"summary": "Contribute to social media analytics, data visualization, or mobile crowdsourcing apps for social good initiatives.",
+"since": "2026-12-23"
+},
+{
+"title": "Understanding the robustness of machine learning models on underspecified tasks",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#understanding-the-robustness-of-machine-learning-models-on-underspecified-tasks",
+"level": "bachelor, master",
+"summary": "Train models and analyze in-distribution versus out-of-distribution performance to develop robust model selection strategies.",
+"since": "2026-12-23"
+},
+{
+"title": "Audiovisual person recognition",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#audiovisual-person-recognition",
+"level": "bachelor, master",
+"summary": "Develop audio and visual person identification systems and experiment with fusing their embeddings.",
+"since": "2026-12-23"
+},
+{
+"title": "An open-source framework for the quantification of Urban Heat Islands in Switzerland",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#an-open-source-framework-for-the-quantification-of-urban-heat-islands-in-switzerland",
+"level": "master",
+"summary": "Build an open-source framework converting Swiss open datasets into inputs for urban heat island simulation tools.",
+"since": "2026-12-23"
+},
+{
+"title": "Automatic identification of flight information from speech",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#automatic-identification-of-flight-information-from-speech",
+"level": "bachelor, master",
+"summary": "Develop a unified module mapping air-traffic control speech directly to call-signs using adapted BERT models.",
+"since": "2026-12-23"
+},
+{
+"title": "Understanding generalization in deep learning",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#understanding-generalization-in-deep-learning",
+"level": "bachelor, master",
+"summary": "Train architectures and analyze data and architecture properties to understand generalization in deep learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Using large pretrained language models in speech recognition",
+"url": "https://www.epfl.ch/labs/idiap/student-projects/#using-large-pretrained-language-models-in-speech-recognition",
+"level": "bachelor, master",
+"summary": "Score speech recognition outputs with large language models and combine scores to refine transcriptions.",
+"since": "2026-12-23"
+}
+]
+},
+"https://www.dlr.de/en/rm/jobs/students": {
+"digest": "64b697a41f4c9ab1",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Master Thesis - AI-based 2D Pixel-wise Tracking for Space Applications",
+"url": "https://www.dlr.de/en/rm/jobs/students/master-thesis-ai-based-2d-pixel-wise-tracking-for-space-applications",
+"level": "master",
+"summary": "Develop AI-based 2D pixel-wise tracking methods for space applications as part of a master thesis.",
+"since": "2026-12-23"
+}
+]
+},
+"https://www.ce.cit.tum.de/en/air/thesis-proposals/": {
+"digest": "acf4e9ca70a1337d",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Mechatronic System Design for Next-Generation Amphibious Quadrupeds (2 Positions)",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "bachelor, semester, master",
+"summary": "Design and build mechatronic systems for next-generation amphibious quadruped robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Terrestrial and Aquatic Locomotion Control via Deep RL and Sim-to-Real (1 Position)",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "bachelor, semester, master",
+"summary": "Develop deep reinforcement learning locomotion controllers and transfer them from simulation to amphibious hardware.",
+"since": "2026-12-23"
+},
+{
+"title": "Cross-Media Visual Perception at the Land-Water Interface (1 Position)",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "bachelor, semester, master",
+"summary": "Develop visual perception methods for robots operating across the land-water interface.",
+"since": "2026-12-23"
+},
+{
+"title": "Dynamic Visual-Inertial Localization and SLAM in Amphibious Environments (1 Position)",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "bachelor, semester, master",
+"summary": "Build visual-inertial localization and SLAM methods for amphibious robot environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Proprioceptive Morphology Sensing for Compliant Robotic Structures (1 Position)",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "bachelor, semester, master",
+"summary": "Develop proprioceptive sensing to estimate morphology of compliant robotic structures.",
+"since": "2026-12-23"
+},
+{
+"title": "Mechatronic System Design: Active Grasping Paws, Active Spine, and Embedded Software-Hardware (3 Positions)",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "bachelor, semester, master",
+"summary": "Design grasping paws, an active spine, and embedded software-hardware for an arboreal quadruped.",
+"since": "2026-12-23"
+},
+{
+"title": "3D Locomotion Control: Vertical Climbing, Aerial Self-Righting, and Compliant Landing (2 Positions)",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "bachelor, semester, master",
+"summary": "Develop 3D locomotion controllers for climbing, aerial self-righting, and compliant landing.",
+"since": "2026-12-23"
+},
+{
+"title": "Real Time Safety for Vision Language Action Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/01_Real_Time_Safety_for_VLA_Robots.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop real-time safety mechanisms for vision-language-action controlled robots.",
+"since": "2026-12-23"
+},
+{
+"title": "From Spoken Instructions to Robot Execution with Signal Temporal Logic",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/02_Speech_to_STL_Robot_Execution.pdf",
+"level": "semester, master, bachelor",
+"summary": "Translate spoken instructions into signal temporal logic specifications for robot execution.",
+"since": "2026-12-23"
+},
+{
+"title": "Real Time Salient Object Detection for RGB and RGB D Video",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/03_Real_Time_RGB_RGBD_Video_Saliency.pdf",
+"level": "semester, master, bachelor",
+"summary": "Build real-time salient object detection for RGB and RGB-D video.",
+"since": "2026-12-23"
+},
+{
+"title": "All Terrain Obstacle Avoidance Across Land Water and Air",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/04_Obstacle_Avoidance_Across_Land_Water_Air.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop obstacle avoidance for robots operating across land, water, and air.",
+"since": "2026-12-23"
+},
+{
+"title": "Mechatronic Design and Control of a Butterfly Inspired Robot",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/05_Butterfly_Inspired_Robot_Mechatronics.pdf",
+"level": "semester, master, bachelor",
+"summary": "Design and control a butterfly-inspired robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Vision Language Action Learning for Humanoid Hand Tool Use",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/06_VLA_Humanoid_Hand_Tool_Use.pdf",
+"level": "semester, master, bachelor",
+"summary": "Apply vision-language-action learning to humanoid hand tool use.",
+"since": "2026-12-23"
+},
+{
+"title": "Whole Body Control for the Unitree G1 Humanoid",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/07_Whole_Body_Control_Unitree_G1.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop whole-body control for the Unitree G1 humanoid robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Tactile Sensing for Dexterous Robotic Hands",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/08_Tactile_Sensing_Dexterous_Hands.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop tactile sensing for dexterous robotic hands.",
+"since": "2026-12-23"
+},
+{
+"title": "Real-Time Crowd Navigation Using Dynamic Risk Maps",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/YuZhang/09_Crowd_Navigation.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop real-time crowd navigation using dynamic risk maps.",
+"since": "2026-12-23"
+},
+{
+"title": "Real-to-Sim-to-Real for Scaling Robot Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/Real-to-Sim-to-Real_for_Scaling_Robot_Learning.pdf",
+"level": "semester, bachelor, master",
+"summary": "Develop real-to-sim-to-real pipelines to scale robot learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Vision-Language-Action Model for End-to-end Autonomous Driving",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Yinglei_Song/Thesis_VLADrive.pdf",
+"level": "bachelor, semester, master, graduation, interdisciplinary, r",
+"summary": "Develop a vision-language-action model for end-to-end autonomous driving.",
+"since": "2026-12-23"
+},
+{
+"title": "Foundation Models for Trajectory Prediction in Interactive Traffic",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Yinglei_Song/Thesis_LLM_Trajectory.pdf",
+"level": "bachelor, semester, master, graduation, interdisciplinary, r",
+"summary": "Apply foundation models to trajectory prediction in interactive traffic.",
+"since": "2026-12-23"
+},
+{
+"title": "LLM-based Surrogate Model for Traffic Scenario Generation & Editing",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Yinglei_Song/Thesis_LLM_SurrogateModel.pdf",
+"level": "bachelor, semester, master, graduation, interdisciplinary, r",
+"summary": "Build an LLM-based surrogate model for generating and editing traffic scenarios.",
+"since": "2026-12-23"
+},
+{
+"title": "Immersive Virtual Reality Interface for Autonomous Driving in CARLA",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Yinglei_Song/Thesis_VR.pdf",
+"level": "bachelor, semester, master, graduation, interdisciplinary, r",
+"summary": "Create an immersive virtual reality interface for autonomous driving in CARLA.",
+"since": "2026-12-23"
+},
+{
+"title": "Global Foothold Mapping and Planning for Humanoid Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Marc_Ziegler/footstep-planning-thesis.pdf",
+"level": "master",
+"summary": "Develop global foothold mapping and planning for humanoid robots on railway terrain.",
+"since": "2026-12-23"
+},
+{
+"title": "Precise, Height-Adaptive Foothold Control for Humanoid Robots on Railway Tracks",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Marc_Ziegler/step-over-control-thesis.pdf",
+"level": "master",
+"summary": "Develop precise height-adaptive foothold control for humanoid robots on railway tracks.",
+"since": "2026-12-23"
+},
+{
+"title": "Interpretable Pedestrian Detection through Camera–LiDAR Fusion",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/SamiMentes/interpretable_pedestrian_detection_thesis_posting.pdf",
+"level": "master",
+"summary": "Develop interpretable pedestrian detection using camera-LiDAR fusion.",
+"since": "2026-12-23"
+},
+{
+"title": "Imitation Learning of Animal Motion Primitives on a Compact Biomimetic Quadruped Robot",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Imitation_Learning_of_Animalistic_Motion_Primitives_on_a_Compact_Biomimetic_Quadruped_Robot.pdf",
+"level": "master, semester, bachelor",
+"summary": "Learn animal motion primitives via imitation on a compact biomimetic quadruped robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Contact-Aware Locomotion Adaptation for Agile Biomimetic Mouse Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Contact-Aware_Locomotion_Adaptation_for_Agile_Biomimetic_Mouse_Robots.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop contact-aware locomotion adaptation for agile biomimetic mouse robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Sensing In Darkness: Design of a Whisker-based Ultra-Compact Exteroception Head Module for Mice Robot",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Sensing_In_Darkness_Design_of_a_Whisker-based_Ultra-Compact_Exteroception_Head_Module_for_Mice_Robot.pdf",
+"level": "master, semester, bachelor",
+"summary": "Design a whisker-based ultra-compact exteroception head module for a mouse robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Bioinspired Whisker Arrays for Spatiotemporal Hydrodynamic Perception",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Bioinspired_Whisker_Arrays_for_Spatiotemporal_Hydrodynamic_Perception.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop bioinspired whisker arrays for spatiotemporal hydrodynamic perception.",
+"since": "2026-12-23"
+},
+{
+"title": "Temporal Correspondence of Feature-Dependent Tactile Odometry for Nermo Pose Estimate",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Temporal_Correspondence_of_Feature-Dependent_Tactile_Odometry_for_Nermo_Pose_Estimate.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop feature-dependent tactile odometry for Nermo pose estimation.",
+"since": "2026-12-23"
+},
+{
+"title": "Interaction-Aware Robotic Manipulation with Triboelectric Effect-Driven Sensing",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Interaction-aware_robotic_manipulation_with_triboelectric_effect-driven_sensing.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop interaction-aware robotic manipulation using triboelectric effect-driven sensing.",
+"since": "2026-12-23"
+},
+{
+"title": "Enhancing Diffusion Policies for Adaptive Robotic Manipulation in Dynamic Scenarios",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2025-08_Enhancing_Diffusion_Policies_for_Adaptive_Robotic_Manipulation_in_Dynamic_Scenarios.pdf",
+"level": "semester, master, bachelor",
+"summary": "Enhance diffusion policies for adaptive robotic manipulation in dynamic scenarios.",
+"since": "2026-12-23"
+},
+{
+"title": "Agentic Interaction-Aware Robotic Manipulation in Dynamic Scenes (VLA, LLM agentic control)",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Agentic_Interaction_Aware_Manipulation_Thesis.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop agentic interaction-aware robotic manipulation using VLA and LLM control.",
+"since": "2026-12-23"
+},
+{
+"title": "Learning from Humans: From Cross-Platform Teleoperation to VLA-Based Humanoid Dexterous Manipulation",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zitao_Zhang/Learning_from_Humans.pdf",
+"level": "semester, master, bachelor",
+"summary": "Learn from human teleoperation to enable VLA-based humanoid dexterous manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Beyond Grasping: Generalizable Dexterous Manipulation with Vision-Language Model and Reinforcement Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zitao_Zhang/Beyond_Grasping.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop generalizable dexterous manipulation using vision-language models and reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Cross-Embodiment Robot Collaboration: Towards Collaborative Intelligence in Smart Factories",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zitao_Zhang/Cross-Embodiment_Robot_Collaboration.pdf",
+"level": "semester, master, bachelor",
+"summary": "Develop cross-embodiment robot collaboration for smart factories.",
+"since": "2026-12-23"
+},
+{
+"title": "Diffusion-based Continual Learning for Robotic Manipulation",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Diffusion-based_Continual_Learning_for_Robotic_Manipulation_.pdf",
+"level": "bachelor, graduation, semester, master",
+"summary": "Develop diffusion-based continual learning methods for robotic manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Towards Bidirectional Knowledge Flow in Continual Reinforcement Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2026_09-Towards_Bidirectional_Knowledge_Flow_in_Continual_Reinforce-_ment_Learning.pdf",
+"level": "bachelor, graduation, semester, master",
+"summary": "Study bidirectional knowledge flow in continual reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Adaptive Replay Memory for Robotic Continual Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2026_09-Adaptive_Replay_Memory_for_Robotic_Continual_Learning.pdf",
+"level": "bachelor, graduation, semester, master",
+"summary": "Develop adaptive replay memory for robotic continual learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Vision-based lifelong imitation learning for robotic manipulation",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2026_09-Vision-based_lifelong_imitation_learning_for_robotic_manipulation.pdf",
+"level": "bachelor, graduation, semester, master",
+"summary": "Develop vision-based lifelong imitation learning for robotic manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Hierarchical Reinforcement Learning for Long-Horizon Tasks",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "graduation, semester, bachelor, master",
+"summary": "Develop hierarchical reinforcement learning for long-horizon robotic tasks.",
+"since": "2026-12-23"
+},
+{
+"title": "Robot Grasping in Cluttered Environment",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/TianyaoTong/Robot_Grasping_in_Cluttered_Environment_proposal_v1_.pdf",
+"level": "graduation, semester, bachelor",
+"summary": "Develop robot grasping methods for cluttered environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Mechanical Design and Integration for Multi-Domain Unmanned Platforms",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/yu_zhang/Mechanical_Design_and_Integration_for_Multi-Domain__Aerial-Ground-Marine__Unmanned_Platforms.pdf",
+"level": "bachelor, semester, master",
+"summary": "Design and integrate mechanical systems for multi-domain unmanned platforms.",
+"since": "2026-12-23"
+},
+{
+"title": "Onboard Electronics and Embedded System Design for Multi-Domain Unmanned Platforms",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/yu_zhang/Onboard_Electronics_and_Embedded_System_Design_for_Air-Ground-Marine_Unmanned_Platforms.pdf",
+"level": "bachelor, semester, master",
+"summary": "Design onboard electronics and embedded systems for multi-domain unmanned platforms.",
+"since": "2026-12-23"
+},
+{
+"title": "Autonomous Algorithms for Air-Ground-Marine Integrated Unmanned Platforms",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/yu_zhang/Autonomous_Algorithms_for_Air-Ground-Marine_Integrated_Unmanned_Platforms.pdf",
+"level": "bachelor, semester, master",
+"summary": "Develop autonomous algorithms for air-ground-marine integrated unmanned platforms.",
+"since": "2026-12-23"
+},
+{
+"title": "Cross-embodiment lifelong learning leveraging common knowledge representation and continual world model",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "semester, master",
+"summary": "Develop cross-embodiment lifelong learning with shared knowledge representation and continual world models.",
+"since": "2026-12-23"
+},
+{
+"title": "Recursive Self-Improved Harness Framework for Humanoid Dual-Arm Manipulation",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "semester, master",
+"summary": "Build a recursive self-improving LLM harness framework for humanoid dual-arm manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Vision-Language-Action Model with Humanoid DexHand Manipulation",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "semester, master",
+"summary": "Develop a vision-language-action model for humanoid dexterous hand manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "RL Post-Training for Failure-Aware Humanoid Manipulation",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "semester, master",
+"summary": "Develop reinforcement learning post-training for failure-aware humanoid manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Path Planning Algorithms via Open Motion Planning Library (OMPL)",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/Motion_planning_OMPL_thesis.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop path planning algorithms using the Open Motion Planning Library.",
+"since": "2026-12-23"
+},
+{
+"title": "DARKO - Mobile Robot Manipulator Simulation and Trajectory Planning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/OMPL_Moveit_control_thesis.pdf",
+"level": "master, semester, bachelor",
+"summary": "Simulate and plan trajectories for a mobile robot manipulator in the DARKO project.",
+"since": "2026-12-23"
+},
+{
+"title": "Motion Planning and Collision Avoidance in Dual-arm Manipulation of Deformable Linear Objects",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Motion_Planning_and_Collision_Avoidance_in_Collaborative_Cable_Routing_link.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop motion planning and collision avoidance for dual-arm manipulation of deformable linear objects.",
+"since": "2026-12-23"
+},
+{
+"title": "Contact Estimation through Sensor Fusion",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Contact_Estimation_of_Deformable_Linear_Objects_with_Multi-sensor_Fusion.pdf",
+"level": "master, semester, bachelor",
+"summary": "Estimate contact through sensor fusion for robotic manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Dexterous Teleoperation for Imitation Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Dexterous_Teleoperation_for_Imitation_Learning.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop dexterous teleoperation for imitation learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Learning LLM-based Task Planning for Multi-stage Manipulation",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/LLM-basd_Planning_from_Multi-modal_Demonstration.pdf",
+"level": "master, semester, bachelor",
+"summary": "Learn LLM-based task planning for multi-stage robotic manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Algorithms for Multiple Dynamic/Static Obstacle Avoidance",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Algorithms_for_Multiple_Dynamic_or_Static_Obstacle_Avoidance.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop algorithms for avoiding multiple dynamic and static obstacles.",
+"since": "2026-12-23"
+},
+{
+"title": "Obstacle Avoidance Algorithms for Robotic Manipulators in Multi-Obstacle Environment",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Obstacle_Avoidance_Algorithms_for_Robotic_Manipulators_in_Multi-Obstacle_Environment.pdf",
+"level": "master, semester, bachelor",
+"summary": "Develop obstacle avoidance algorithms for robotic manipulators in multi-obstacle environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Leveraging Knowledge Graphs for Enhanced Multi-Modality Foundation Models",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Leveraging_Knowledge_Graphs_for_Enhanced_Multi-Modality_Foundation_Models.pdf",
+"level": "master",
+"summary": "Leverage knowledge graphs to enhance multi-modality foundation models.",
+"since": "2026-12-23"
+},
+{
+"title": "Data-Driven Identification and Model Reduction of Dynamic Model",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/Data-driven_1_.pdf",
+"level": "master, semester, bachelor",
+"summary": "Perform data-driven identification and model reduction of dynamic models.",
+"since": "2026-12-23"
+},
+{
+"title": "Image-Goal Navigation in Unstructured Environments via Deep Reinforcement Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Image_Goal_Navigation_via_DRL.pdf",
+"level": "master, bachelor",
+"summary": "Develop image-goal navigation in unstructured underwater environments via deep reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Unified Perception and Prediction Module for Autonomous Driving Perception",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/XYJ-ThesisProposal_PerceptrionPrediction.pdf",
+"level": "graduation, research, interdisciplinary, semester, bachelor,",
+"summary": "Develop a unified perception and prediction module for autonomous driving.",
+"since": "2026-12-23"
+},
+{
+"title": "Applicable Risk Quantification in Autonomous Driving Motion Planning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/XYJ-ThesisProposal_RiskPlanning.pdf",
+"level": "graduation, research, interdisciplinary, semester, bachelor,",
+"summary": "Develop applicable risk quantification for autonomous driving motion planning.",
+"since": "2026-12-23"
+},
+{
+"title": "DeepSLAM: Deep Learning based Localization and Mapping",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/DL-SLAM-GAO25.pdf",
+"level": "master, bachelor, graduation",
+"summary": "Develop deep learning based localization and mapping.",
+"since": "2026-12-23"
+},
+{
+"title": "Simultaneous Localization and Mapping in Dynamic Environments",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/DY-SLAM-GAO25.pdf",
+"level": "master, bachelor, graduation",
+"summary": "Develop simultaneous localization and mapping in dynamic environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Visual Language Model in Autonomous Driving",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/VLMinAD.pdf",
+"level": "master, graduation, bachelor",
+"summary": "Apply visual language models to autonomous driving.",
+"since": "2026-12-23"
+},
+{
+"title": "World Models and Data Generation for 3D Traffic Environment Understanding",
+"url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+"level": "master, graduation, bachelor",
+"summary": "Develop world models and data generation for 3D traffic environment understanding.",
+"since": "2026-12-23"
+},
+{
+"title": "Learning Advanced Skills for Complex and Discrete Terrain",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/advansed_skill_proposal_yulong.pdf",
+"level": "master, graduation, bachelor, semester",
+"summary": "Learn advanced quadruped locomotion skills for complex and discrete terrain.",
+"since": "2026-12-23"
+},
+{
+"title": "Differentiable Simulation for Efficient and Versatile Quadruped Locomotion",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/differentiable_simulation_proposal_yulong.pdf",
+"level": "master, graduation, bachelor, semester",
+"summary": "Use differentiable simulation for efficient and versatile quadruped locomotion.",
+"since": "2026-12-23"
+},
+{
+"title": "Safe Quadruped Locomotion: Out-of-distribution Detection and Recovery",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/safe_proposal_yulong.pdf",
+"level": "master, graduation, bachelor, semester",
+"summary": "Develop out-of-distribution detection and recovery for safe quadruped locomotion.",
+"since": "2026-12-23"
+},
+{
+"title": "Residual MPC: Blending Reinforcement Learning with GPU-Parallelized Model Predictive Control for Legged Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/MPC_With_Deep_RL.pdf",
+"level": "master, graduation, bachelor, semester",
+"summary": "Blend reinforcement learning with GPU-parallelized model predictive control for legged robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Collaborative Underground Mapping for Cross-Scale Heterogeneous Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/hyh/Collaborative_Mapping.pdf",
+"level": "bachelor, semester, master",
+"summary": "Develop collaborative underground mapping for cross-scale heterogeneous robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Locomotion of a Rat Robot with 3-DOF Legs in Curved and Narrow Spaces",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/hyh/12DOF-curve-narrow.pdf",
+"level": "bachelor, semester, master",
+"summary": "Develop locomotion for a rat robot with 3-DOF legs in curved and narrow spaces.",
+"since": "2026-12-23"
+},
+{
+"title": "Whole-Body Balance Control for Injured Quadrupedal Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/hyh/Pathological_Gait_-_general_dynamics.pdf",
+"level": "bachelor, semester, master",
+"summary": "Develop whole-body balance control for injured quadrupedal robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Pathological Gait Generation for Injured Quadruped Robots Using Reinforcement Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/hyh/Pathological_Gait_-_reinforcement_learning.pdf",
+"level": "bachelor, semester, master",
+"summary": "Generate pathological gaits for injured quadruped robots using reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Pathological gait generation for rat robot with spine-based damage control",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/hyh/Pathological_Gait_-_spine_based.pdf",
+"level": "bachelor, semester, master",
+"summary": "Generate pathological gaits for a rat robot using spine-based damage control.",
+"since": "2026-12-23"
+},
+{
+"title": "Design of a Wheel-Legged Rat Robot for Enhanced Mobility",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/QianHuang/hyh/wheel-leg.pdf",
+"level": "bachelor, semester, master",
+"summary": "Design a wheel-legged rat robot for enhanced mobility.",
+"since": "2026-12-23"
+},
+{
+"title": "Genearlized autonomous driving agent with RL",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/pdf/Shift2SDV_RL_agent__verschoben_.pdf",
+"level": "bachelor, semester, master",
+"summary": "Develop a generalized autonomous driving agent using reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Robust trajectory planning via multi-modal sensor fusion",
+"url": "https://portal.mytum.de/schwarzesbrett/diplomarbeiten/NewsArticle_20260522_123139?searchterm=robust%20sensor%20fusion",
+"level": "bachelor, semester, master",
+"summary": "Develop robust trajectory planning using multi-modal sensor fusion.",
+"since": "2026-12-23"
+},
+{
+"title": "Job Shop Scheduling with HPC",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/20260119_JSP_Pan.pdf",
+"level": "semester, master",
+"summary": "Develop job shop scheduling methods using high-performance computing.",
+"since": "2026-12-23"
+},
+{
+"title": "Designing an Amphibious Vehicle: A Prototype Trial Using 3D Printing",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/vehicle.pdf",
+"level": "semester, master, bachelor",
+"summary": "Design and prototype an amphibious vehicle using 3D printing.",
+"since": "2026-12-23"
+},
+{
+"title": "3DGS-based SLAM in Dynamic Systems: Improving Dynamic Object Filtering and Efficiency",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/gassidy.pdf",
+"level": "semester, master",
+"summary": "Develop 3DGS-based SLAM with improved dynamic object filtering and efficiency.",
+"since": "2026-12-23"
+},
+{
+"title": "6-DOF Grasp Planning using Transformer-based Neural Networks",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/6dof_grasp.pdf",
+"level": "semester, master",
+"summary": "Develop 6-DOF grasp planning using transformer-based neural networks.",
+"since": "2026-12-23"
+},
+{
+"title": "Performance study on transporting large-scale dataset",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/pdf/data-transport.pdf",
+"level": "master",
+"summary": "Study performance of transporting large-scale datasets.",
+"since": "2026-12-23"
+},
+{
+"title": "Multi-robot cooperation under signal temporal logic",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Multi-robot_cooperation_under_signal_temporal_logic.pdf",
+"level": "master",
+"summary": "Develop multi-robot cooperation under signal temporal logic specifications.",
+"since": "2026-12-23"
+},
+{
+"title": "Field Robotics - Autonomous Driving in Unstrutured Scenarios",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/pdf/Field_Robotics_-_Unstrutured_Scenarios.pdf",
+"level": "semester, master",
+"summary": "Develop autonomous driving for field robotics in unstructured scenarios.",
+"since": "2026-12-23"
+},
+{
+"title": "Field Robotics - Autonomous Driving in Smart Mining",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/pdf/Field_Robotics_-_Smart_Mining.pdf",
+"level": "semester, master",
+"summary": "Develop autonomous driving for field robotics in smart mining.",
+"since": "2026-12-23"
+},
+{
+"title": "Field Robotics - Space Robotics",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/pdf/Field_Robotics-Space_Robotics.pdf",
+"level": "semester, master",
+"summary": "Develop field robotics methods for space robotics.",
+"since": "2026-12-23"
+},
+{
+"title": "Context-based Meta-Reinforcement Learning with Bayesian Nonparametric Models",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/Zhenshan_Bing_Topic_2_Self_Discovery_Meta_RL.pdf",
+"level": "none",
+"summary": "Develop context-based meta-reinforcement learning with Bayesian nonparametric models.",
+"since": "2026-12-23"
+},
+{
+"title": "Exploiting DATA Symmetries in Context-Based Meta-Reinforcement Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/Zhenshan_Bing_Topic_1_Symmetry_Meta_RL.pdf",
+"level": "none",
+"summary": "Exploit data symmetries in context-based meta-reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Meta Reinforcement Learning in Dynamic Environment",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/MetaRL.pdf",
+"level": "bachelor, master",
+"summary": "Develop meta reinforcement learning for dynamic environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Reinforcement Learning of Dynamic Locomotion Controller for a Quadruped Robot with Active Spine",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/proposal_RL2.pdf",
+"level": "bachelor, master",
+"summary": "Learn a dynamic locomotion controller for a quadruped robot with active spine.",
+"since": "2026-12-23"
+},
+{
+"title": "Complex Robotic Manipulation via Actionable Representation Learning Guided Exploration",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/RepresentationLearning.pdf",
+"level": "bachelor, master",
+"summary": "Develop complex robotic manipulation via actionable representation learning guided exploration.",
+"since": "2026-12-23"
+},
+{
+"title": "Imitation Learning via Demonstratio",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Learing_From_Demonstration.pdf",
+"level": "bachelor, master",
+"summary": "Develop imitation learning from demonstrations.",
+"since": "2026-12-23"
+},
+{
+"title": "Language-conditioned Meta-reinforcement Learning for Multi-manipulation tasks",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/thesis_poster_xiangtong.pdf",
+"level": "bachelor, master",
+"summary": "Develop language-conditioned meta-reinforcement learning for multi-manipulation tasks.",
+"since": "2026-12-23"
+},
+{
+"title": "Improve Robot Performance via the in-context ability of Vision-language Models",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Improve_Robot_Performance_via_the_in-context_ability_of_Vision-language_Models.pdf",
+"level": "master",
+"summary": "Improve robot performance using the in-context ability of vision-language models.",
+"since": "2026-12-23"
+},
+{
+"title": "Safe Robotic Manipulation Control with TENG Sensor and Control Barrier function Based on Machine Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/RepresentationLearning.pdf",
+"level": "bachelor, master",
+"summary": "Develop safe robotic manipulation control using TENG sensors and machine-learning-based control barrier functions.",
+"since": "2026-12-23"
+},
+{
+"title": "Reinforcement Learning for Tower Crane 3D Lift Control",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2025-05-Project_TowerCrane3DLiftControl.pdf",
+"level": "master, graduation, interdisciplinary",
+"summary": "Develop reinforcement learning for tower crane 3D lift control.",
+"since": "2026-12-23"
+},
+{
+"title": "Photorealistic Rendering and Simulation in Robotics with Unity",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/Guided_Research_Rendering.pdf",
+"level": "bachelor, master, graduation, interdisciplinary",
+"summary": "Develop photorealistic rendering and simulation in robotics using Unity.",
+"since": "2026-12-23"
+},
+{
+"title": "Comparative Sim2Real Path Planning for AGV Navigation",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2023-04-Project_Comparative-Sim2Real-Path-Planning-for-AGV-Navigation.pdf",
+"level": "bachelor, master, graduation, interdisciplinary",
+"summary": "Compare sim-to-real path planning methods for AGV navigation.",
+"since": "2026-12-23"
+},
+{
+"title": "Forward-Backward Adaptive Control for Quadrupedal Robots with Unknown Loads",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/Zhenshan_Bing/MPC.pdf",
+"level": "bachelor, master",
+"summary": "Develop forward-backward adaptive control for quadrupedal robots with unknown loads.",
+"since": "2026-12-23"
+},
+{
+"title": "Design and Control of a Rat Robot with Actuated Spine and Ribs",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Rat_with_ribs.pdf",
+"level": "master, bachelor",
+"summary": "Design and control a rat robot with actuated spine and ribs.",
+"since": "2026-12-23"
+},
+{
+"title": "Biologically Plausible Spatial Navigation (NeuralSLAM)",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/NeuralSLAM.pdf",
+"level": "master, bachelor",
+"summary": "Develop biologically plausible spatial navigation using neural SLAM.",
+"since": "2026-12-23"
+},
+{
+"title": "Brain-inspired Localization and Mapping based on LiDAR Sensor",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/NeuralSLAM-LiDAR.pdf",
+"level": "master, bachelor",
+"summary": "Develop brain-inspired localization and mapping using LiDAR sensors.",
+"since": "2026-12-23"
+},
+{
+"title": "Rewiring the CPG controller during rat robot error behaviors",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/CPG-RL_rewiring--cpg.pdf",
+"level": "master, bachelor",
+"summary": "Rewire the CPG controller during error behaviors of a rat robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Efficient Real Time V2X Data Transmission and Object Extraction",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/MA_Efficient_Real_Time_V2X_Data_Transmission_and_Object_Extraction.pdf",
+"level": "master, research",
+"summary": "Develop efficient real-time V2X data transmission and object extraction.",
+"since": "2026-12-23"
+},
+{
+"title": "Object List Generation and Extraction for V2X Communication",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/MA___Object_List_Generation_and_Extraction_for_V2X_Communication.pdf",
+"level": "master, research",
+"summary": "Develop object list generation and extraction for V2X communication.",
+"since": "2026-12-23"
+},
+{
+"title": "Implementation of Fact-checking pipelines for LLMs",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/20241119_Nico_Reeb-FactLLM.pdf",
+"level": "none",
+"summary": "Implement fact-checking pipelines for large language models.",
+"since": "2026-12-23"
+},
+{
+"title": "Comparison of Retrieval-Augmented Generation (RAG) Systems for Extracting Test Scenarios from UN Regulations",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Personal_Files/v_zolfaghari/Anouncement_RAG.pdf",
+"level": "graduation, research, interdisciplinary, semester, bachelor,",
+"summary": "Compare RAG systems for extracting autonomous driving test scenarios from UN regulations.",
+"since": "2026-12-23"
+},
+{
+"title": "Implementation of a novel Spiking Neural Network on Neuromorphic Hardware",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/20240501_Nico_Reeb-RFNetLoihi.pdf",
+"level": "master, graduation",
+"summary": "Implement a novel spiking neural network on neuromorphic hardware.",
+"since": "2026-12-23"
+},
+{
+"title": "Flow Matching Predictive Control with Constraints",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/_my_direct_uploads/sayar_Flowmatching_predictive_control.pdf",
+"level": "none",
+"summary": "Develop flow matching predictive control with constraints.",
+"since": "2026-12-23"
+},
+{
+"title": "Provably Safe Reinforcement Learning Control of a Quadrotor",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2022_08_Markgraf_Conformance_Quadrotor_2.pdf",
+"level": "bachelor, master",
+"summary": "Develop provably safe reinforcement learning control for a quadrotor.",
+"since": "2026-12-23"
+},
+{
+"title": "Design and Control of a Humanoid Robot Arm",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2020_06_MasterThesis-DIVA-Control.pdf",
+"level": "none",
+"summary": "Design and control a humanoid robot arm.",
+"since": "2026-12-23"
+},
+{
+"title": "Masterthesis – Grey-Box Modellierung und Validierung des Motoraufheizverhaltens auf dem Rollenprüfstand und im Fahrzeug mittels Machine Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2020Nov_Masterthesis_Motoraufheizverhalten_MachineLearning.pdf",
+"level": "master",
+"summary": "Model and validate engine warm-up behavior on the roller test bench and in vehicles using machine learning.",
+"since": "2026-12-23"
+},
+{
+"title": "LLM for robotics with multi-fingered hand",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/2023-10_llm_robotics.pdf",
+"level": "master",
+"summary": "Apply large language models to robotics with a multi-fingered hand.",
+"since": "2026-12-23"
+},
+{
+"title": "Sim2real transfer with Scaling up Diffusion/Flow matching Policies for Dexterous Manipulation",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/Robot_learning_for_manipulation.pdf",
+"level": "none",
+"summary": "Scale up diffusion and flow matching policies for dexterous manipulation with sim-to-real transfer.",
+"since": "2026-12-23"
+}
+]
+},
+"https://www.ce.cit.tum.de/en/cps/open-student-theses/": {
+"digest": "20b58d30ddd84339",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Learning to Distinguish Parked from Waiting Vehicles in Real Traffic",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/kasselmann_thesis_static_obstacle_classification.pdf",
+"level": "bachelor, master, semester",
+"summary": "Develop learning methods to distinguish parked vehicles from waiting vehicles in real traffic data.",
+"since": "2026-12-23"
+},
+{
+"title": "Modular Mechanical Design of an Autonomous Truck",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Althoff_2025_ModularAutonomousTruck.pdf",
+"level": "master, bachelor, semester",
+"summary": "Design a modular mechanical system for an autonomous truck.",
+"since": "2026-12-23"
+},
+{
+"title": "Safe Robot Learning with Privileged Information",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Mueller_2026_Privileged_Information_in_Robotics.pdf",
+"level": "master",
+"summary": "Study safe robot learning methods that use privileged information during training.",
+"since": "2026-12-23"
+},
+{
+"title": "Monitoring Signal Temporal Logic Specifications for Safe Reinforcement Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Mueller_2026_Monitoring_STL_Specifications_for_Safe_RL.pdf",
+"level": "master",
+"summary": "Monitor signal temporal logic specifications to ensure safety in reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Predictive Safety Certification for HumanRobot Interaction",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/air/Thesis_Proposals/BalletshoferSchaefer_2024_Predictive_Safety_Certification_for_Human-Robot_Interaction.pdf",
+"level": "master",
+"summary": "Develop predictive safety certification methods for human-robot interaction.",
+"since": "2026-12-23"
+},
+{
+"title": "Data-driven System Adaptation and Motion-Primitive Updating for Formally Safe Control",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/GRSAMA_Data-driven_Control.pdf",
+"level": "master, semester",
+"summary": "Adapt system models and update motion primitives using data for formally safe control.",
+"since": "2026-12-23"
+},
+{
+"title": "Provably Robust Medical Image Analysis with Mixed-Monotone Neural Networks",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Koller_2026_mixed_monotone_medical_proposal.pdf",
+"level": "master",
+"summary": "Develop provably robust medical image analysis using mixed-monotone neural networks.",
+"since": "2026-12-23"
+},
+{
+"title": "Curriculum-Based Progressive Removal of Privileged Information in Reinforcement Learning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Garland_Mueller_2026_Privileged_Information_in_Reinforcement_Learning.pdf",
+"level": "master, bachelor",
+"summary": "Design curricula that progressively remove privileged information during reinforcement learning training.",
+"since": "2026-12-23"
+},
+{
+"title": "Automation of Building Insulation Installation Using Mobile Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Carste_2024_MA_Proposal_Automation_of_Building_Insulation_Installation.pdf",
+"level": "master",
+"summary": "Automate building insulation installation using mobile robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Automation of Construction Site Tasks Using Teleoperated Mobile Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Carste_2024_MA_Proposal_Teleoperation_for_construction.pdf",
+"level": "master",
+"summary": "Automate construction site tasks using teleoperated mobile robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Sensor-Guided Force-Controlled Robotics to Bridge the Sensor-Reality Gap",
+"url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+"level": "master, semester",
+"summary": "Develop sensor-guided force-controlled robotics to bridge the sensor-reality gap.",
+"since": "2026-12-23"
+},
+{
+"title": "Real-Time AI-Driven Motion Optimization of Slightly Compliant Robotic Robotic Systems",
+"url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+"level": "master, semester",
+"summary": "Optimize motion in real time using AI for slightly compliant robotic systems.",
+"since": "2026-12-23"
+},
+{
+"title": "Tablet-Based Scan-to-BIM Integration for Construction Robotics Applications",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Carste_2024_MA_Proposal_Tablet_Based_Scan_to_BIM_Integration_for_Construction_Robotics_Applications.pdf",
+"level": "master",
+"summary": "Integrate tablet-based scan-to-BIM workflows for construction robotics applications.",
+"since": "2026-12-23"
+},
+{
+"title": "Automated Scan-to-BIM pipeline for construction-site robotics",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Hoffmann_2025_Automated_Scan-to-BIM_pipeline_for_construction-site_robotics.pdf",
+"level": "master",
+"summary": "Build an automated scan-to-BIM pipeline for construction-site robotics.",
+"since": "2026-12-23"
+},
+{
+"title": "Fleet-Level Robot Orchestration Dashboard for Performance Monitoring and Remote Debugging",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Hoffmann_BA_MA_Fleet-Level_Robot_Orchestration_Dashboard_for_Performance_Monitoring_and_Remote_Debugging.pdf",
+"level": "master, bachelor",
+"summary": "Create a fleet-level robot orchestration dashboard for performance monitoring and remote debugging.",
+"since": "2026-12-23"
+},
+{
+"title": "]High Deatil Surface Reconstruction for Robotic Manipulation on construction sites",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Hoffmann_BA_Surface_Reconstruction_for_Robotic_Manipulation_on_construction_sites.pdf",
+"level": "bachelor",
+"summary": "Reconstruct high-detail surfaces for robotic manipulation on construction sites.",
+"since": "2026-12-23"
+},
+{
+"title": "Development of an intuitive 3D Human-Machine-Interface for Construction-Site Robotic Task Planning",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Hoffmann_2025_Development_of_an_intuitive_3D_Human-Machine-Interface_for_Construction-Site_Robotic_Task_Planning.pdf",
+"level": "bachelor, semester",
+"summary": "Develop an intuitive 3D human-machine interface for construction-site robotic task planning.",
+"since": "2026-12-23"
+},
+{
+"title": "Embodied and Agentic AI for Autonomous Robots on Construction Sites",
+"url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+"level": "master, semester",
+"summary": "Develop embodied and agentic AI for autonomous robots on construction sites.",
+"since": "2026-12-23"
+},
+{
+"title": "From the laboratory to open environments: Reachability-based safety verification",
+"url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+"level": "master, semester",
+"summary": "Verify safety using reachability analysis when moving from laboratories to open environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Modular and Compositional Risk Assessment for Modular Robots in Unstructured Environments",
+"url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+"level": "master, semester",
+"summary": "Develop modular and compositional risk assessment for modular robots in unstructured environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Metamorphic Testing of AI-based Construction Robots",
+"url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+"level": "bachelor, semester",
+"summary": "Apply metamorphic testing to AI-based construction robots.",
+"since": "2026-12-23"
+},
+{
+"title": "CI/CD Pipeline for a Construction Robot Application",
+"url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+"level": "bachelor",
+"summary": "Build a CI/CD pipeline for a construction robot application.",
+"since": "2026-12-23"
+},
+{
+"title": "Development of a Concept for the Value Chain of Modular Construction Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Paetzmann_2025_MA_Proposal_ValueChain_of_Modular_Construction_Robots_Aiina_Robotics.pdf",
+"level": "master",
+"summary": "Develop a concept for the value chain of modular construction robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Data-Driven Business Model Innovation for Robotics Start-up",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Paetzmann_2025_MA_Proposal_DataDrivenBusinessModelInnovation_Aiina_Robotics.pdf",
+"level": "master",
+"summary": "Develop data-driven business model innovations for a robotics start-up.",
+"since": "2026-12-23"
+},
+{
+"title": "Market Analysis and Economic Viability Study for Modular Construction Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Paetzmann_2025_MA_Proposal_MarketResearchForModularRobotics_Aiina_Robotics.pdf",
+"level": "master",
+"summary": "Analyze the market and economic viability of modular construction robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Development of a Go-to-Market Strategy for Construction Robots",
+"url": "https://www.ce.cit.tum.de/fileadmin/w00cgn/cps/StudentTheses/Paetzmann_2025_MA_Proposal_Go2MarketStrategy_Aiina_Robotics.pdf",
+"level": "master",
+"summary": "Develop a go-to-market strategy for construction robots.",
+"since": "2026-12-23"
+}
+]
+},
+"https://www.mos.ed.tum.de/en/avs/our-student-projects/": {
+"digest": "7a4505ab1fb37da8",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Autonomous Mobile Robots in Unstructured Environments: Simulation and Evaluation using AI-based Dynamic Agents",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/26483?cHash=c777a71093f78014e6d18705afabbfa7",
+"level": "bachelor, semester, master",
+"summary": "Simulate and evaluate autonomous mobile robots in unstructured environments using AI-based dynamic agents.",
+"since": "2026-12-23"
+},
+{
+"title": "A camera-only navigation model on the Unitree B2-W",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/26481?cHash=f800834c60e4f40ed5a26f04d08381db",
+"level": "bachelor, semester, master",
+"summary": "Develop and test a camera-only navigation model for the Unitree B2-W quadruped robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Context-Aware Evaluation of Autonomous Driving in CARLA with Vision-Language Models",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/26271?cHash=164f0cd885a8b2b6fb13f64a377f0fdd",
+"level": "bachelor, semester, master",
+"summary": "Evaluate autonomous driving in CARLA using vision-language models for context-aware assessment.",
+"since": "2026-12-23"
+},
+{
+"title": "Learning from BEV and Dash-Camera Views: A Multimodal Large Language Model for Quantitative Risk Assessment",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25128?cHash=bf8eef6769574758a2a1c934d5d7ff66",
+"level": "bachelor, semester, master",
+"summary": "Build a multimodal large language model using BEV and dash-camera views for quantitative risk assessment.",
+"since": "2026-12-23"
+},
+{
+"title": "Diffusion-based safety-critical scenario generation",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25549?cHash=bea1de7c2953f032882e74bd1bf6bcca",
+"level": "bachelor, semester, master",
+"summary": "Generate safety-critical driving scenarios using diffusion models.",
+"since": "2026-12-23"
+},
+{
+"title": "Fine-Tuning an LLM Agent for Automated OpenSCENARIO Generation and CARLA Execution",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25544?cHash=15c979080adbb2bd7700111e39654e03",
+"level": "bachelor, semester, master",
+"summary": "Fine-tune an LLM agent to generate OpenSCENARIO files and execute them in CARLA.",
+"since": "2026-12-23"
+},
+{
+"title": "Thesis Flagship Project - RoboRacer Autonomous Racing",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25689?cHash=91fff18fe643b875fc0bf2248b7b0986",
+"level": "bachelor, semester, master",
+"summary": "Contribute to the RoboRacer autonomous racing flagship project.",
+"since": "2026-12-23"
+},
+{
+"title": "Ethics-Aware Decision-Making with Large Language Models",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25127?cHash=4f5df432484c360bf68bafcf1ac38357",
+"level": "bachelor, semester, master",
+"summary": "Develop ethics-aware decision-making methods using large language models.",
+"since": "2026-12-23"
+},
+{
+"title": "Development and Evaluation of a Scalable Whole-Body Data Collection Framework for Vision-Language-Action Learning on Quadrupedal Mobile Manipulators",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25988?cHash=f9671b3104d351243e19899bd64536da",
+"level": "bachelor, semester, master",
+"summary": "Develop and evaluate a scalable whole-body data collection framework for vision-language-action learning on quadrupedal mobile manipulators.",
+"since": "2026-12-23"
+},
+{
+"title": "Closing the Loop: Integrating Vision-Language Models for Feedback-Driven ADAS Scenario Generation",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/24834?cHash=d7221b894241dac0bbf6b987d3d03350",
+"level": "bachelor, semester, master",
+"summary": "Integrate vision-language models into a feedback loop for ADAS scenario generation.",
+"since": "2026-12-23"
+},
+{
+"title": "Development of a Benchmarking Framework for Vision-Language-Action Models in Autonomous Driving",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25789?cHash=2015744b655de9807ca3c2e428d30a1b",
+"level": "bachelor, semester, master",
+"summary": "Develop a benchmarking framework for vision-language-action models in autonomous driving.",
+"since": "2026-12-23"
+},
+{
+"title": "Multimodal Retrieval-Augmented Generation for Autonomous Driving Scenario Generation",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25141?cHash=bf9b7929e33612d21457ea9d87dd9d64",
+"level": "bachelor, semester, master",
+"summary": "Apply multimodal retrieval-augmented generation to autonomous driving scenario generation.",
+"since": "2026-12-23"
+},
+{
+"title": "Building a Scenario Library for Autonomous Driving Evaluation",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25641?cHash=8f4038a4ea1d78dd9879dfd97ee0463c",
+"level": "bachelor, semester, master",
+"summary": "Build a scenario library for evaluating autonomous driving systems.",
+"since": "2026-12-23"
+},
+{
+"title": "Development of a Unified Evaluation Framework for Autonomous Driving in CARLA",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25642?cHash=511b645c4ae8b20954db23a70b917910",
+"level": "bachelor, semester, master",
+"summary": "Develop a unified evaluation framework for autonomous driving in CARLA.",
+"since": "2026-12-23"
+},
+{
+"title": "Quantifying Sim2Sim and Sim2Real Gaps using High-Precision Motion Capture",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25591?cHash=37047f573ac5ee287635e32b550d4ef9",
+"level": "bachelor, semester, master",
+"summary": "Quantify simulation-to-simulation and simulation-to-reality gaps using high-precision motion capture.",
+"since": "2026-12-23"
+},
+{
+"title": "High-Fidelity Teleoperation and Data Collection Pipeline for Humanoid and Quadruped Robots",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25587?cHash=949bdb5cf4493e08a1c6c6cbfc9e6b79",
+"level": "bachelor, semester, master",
+"summary": "Build a high-fidelity teleoperation and data collection pipeline for humanoid and quadruped robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Robust Sim-to-Real Reinforcement Learning for Dynamic Locomotion and Manipulation",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25588?cHash=021a43639c1df7ef97bfb6c10bbe4441",
+"level": "bachelor, semester, master",
+"summary": "Develop robust sim-to-real reinforcement learning for dynamic locomotion and manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "E2E Driving with Foundation Models: Conditioning Diffusion Policies on Foundation Model Latent Spaces",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25499?cHash=655d30240d4bae8cfdc1ce1a8f029e2d",
+"level": "bachelor, semester, master",
+"summary": "Condition diffusion policies on foundation model latent spaces for end-to-end driving.",
+"since": "2026-12-23"
+},
+{
+"title": "Real-Time 3D Reconstruction and Digital Twins for Real2Sim Transfer",
+"url": "https://classic.fsmb.de/basama-hiwi/entry/25740?cHash=0758edb73f5f511a5be1c2dab7a44116",
+"level": "bachelor, semester, master",
+"summary": "Develop real-time 3D reconstruction and digital twins for real-to-sim transfer.",
+"since": "2026-12-23"
+}
+]
+},
+"https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics": {
+"digest": "e0fe087f9ef81cd6",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Learning humanoid locomotion on hardware directly from acceleration alone",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Reproduce an acceleration-only locomotion pipeline and learn policies directly on real quadrupeds and humanoids.",
+"since": "2026-12-23"
+},
+{
+"title": "Reinforcement Learning with Explicit Policy-Conditioned Value Functions",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Extend explicit policy-conditioned value functions to robot locomotion and evaluate them on MuJoCo tasks.",
+"since": "2026-12-23"
+},
+{
+"title": "Ditch your network: reducing the neural network’s influence in temporal-difference learning methods",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Investigate reducing neural network reliance in temporal-difference learning, comparing against strong baselines in complex environments.",
+"since": "2026-12-23"
+},
+{
+"title": "Gradient-Free Spiking Policy Learning for Neuromorphic Robotic Control via Optimal Transport",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Train spiking neural network locomotion and tactile manipulation policies using gradient-free optimal transport optimization.",
+"since": "2026-12-23"
+},
+{
+"title": "Learning Linear State Transitions for Pedestrian Dynamics Using Koopman Operator Theory",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Learn a Koopman operator model of pedestrian dynamics from trajectory data for robot planning.",
+"since": "2026-12-23"
+},
+{
+"title": "Developing a Scalable Multi-Agent Coordination Simulation",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Build a scalable multi-agent simulation framework with local avoidance and conflict resolution strategies.",
+"since": "2026-12-23"
+},
+{
+"title": "Multi-Agent State Estimation in Human-Shared Environments Using Partial Macroscopic Observations",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Develop real-time state estimation methods reconstructing global environment state from partial macroscopic observations.",
+"since": "2026-12-23"
+},
+{
+"title": "Model Predictive Control for Ball Juggling",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Implement adaptive model predictive control trajectory tracking controllers to juggle balls with dual-arm robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Neural-Symbolic Reasoning for Safe Robot Manipulation",
+"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+"level": "master",
+"summary": "Explore neural-symbolic reasoning to construct safety constraints and robust policies for robot manipulation.",
+"since": "2026-12-23"
+}
+]
+},
+"https://pearl-lab.com/theses/offered-topics/": {
+"digest": "55bae886d201e284",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Learning Variable Stiffness for Contact-Rich Mobile Manipulation",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Integrate stiffness-selection approaches to learn robust policies for contact-rich mobile manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Learning Bimanual Behavior Trees from Large-Scale Egocentric Human Video",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Extract bimanual symbolic operators from egocentric video and compile them into behavior trees for robot manipulation.",
+"since": "2026-12-23"
+},
+{
+"title": "Beyond Pick-and-Place: Learning What Matters in Human Manipulation Motions",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Identify task-relevant spatial, kinematic and temporal motion properties from human demonstrations and transfer them to robots.",
+"since": "2026-12-23"
+},
+{
+"title": "Evaluating World Models for Robotic Control: Beyond Downstream Performance",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Study which metrics predict world-model control success and investigate equivariance and temporal consistency properties.",
+"since": "2026-12-23"
+},
+{
+"title": "Unravelling the Program: Can Learned Policies Capture Programmer Intent?",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Distill robot programs into parameterized visuomotor policies that preserve editability while gaining robustness.",
+"since": "2026-12-23"
+},
+{
+"title": "Softly Equivariant Policies for Symmetry Breaking in Robot Manipulation",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Develop soft equivariance priors for manipulation policies and evaluate them under symmetry-breaking conditions.",
+"since": "2026-12-23"
+},
+{
+"title": "PolyData: Scaling Visual-Tactile-Audio Data in the Wild for Robot Representation Learning",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Collect in-the-wild visual-tactile-audio data with PolyUMI and pretrain multisensory representations for robot policies.",
+"since": "2026-12-23"
+},
+{
+"title": "Adaptive Whole-body Control for Human-Robot Collaborative Carrying",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Implement adaptive whole-body impedance controllers and integrate learning for human-robot collaborative carrying.",
+"since": "2026-12-23"
+},
+{
+"title": "Dynamic Graph Representations for Supermarket Replenishment Tasks",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Learn dynamic scene graph representations to sequence manipulation primitives for supermarket replenishment on a bimanual robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Act to Verify: Interaction-Driven Verification and Correction of 3D Scene Graphs",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Use observation and interaction to update confidence and repair errors in 3D scene graphs.",
+"since": "2026-12-23"
+},
+{
+"title": "Grounding Hidden Object Properties through Confidence-Guided Interaction",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Maintain continuous confidence over LLM-generated object-property hypotheses and use it to guide verification interactions.",
+"since": "2026-12-23"
+},
+{
+"title": "Memory-enabled Vision-Language-Action (VLA) Models for Reliable Robot Manipulation",
+"url": "https://pearl-lab.com/theses/offered-topics/",
+"level": "master",
+"summary": "Develop and integrate memory mechanisms into VLA models for reliable history-dependent robot manipulation.",
+"since": "2026-12-23"
+}
+]
+},
+"https://alr-kit.de/theses/": {
+"digest": "7b9a305506f85781",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Gaze-Adaptive Point Cloud Rendering in VR",
+"url": "https://alr-kit.de/theses/Master_Thesis_Gaze_Adaptive_Foveated_Point_Cloud_Rendering_for_VR_Robot_Teleoperation.pdf",
+"level": "master",
+"summary": "Develop gaze-adaptive point cloud rendering in VR for eye-tracking-based robot teleoperation.",
+"since": "2026-12-23"
+},
+{
+"title": "Robotic Skill Transitions Reimagined: Safer, Smarter, and Human-Aware Manipulation",
+"url": "https://alr-kit.de/theses/safe_tamp.pdf",
+"level": "master",
+"summary": "Work on safer, smarter, human-aware robotic skill transitions using imitation learning and foundation models.",
+"since": "2026-12-23"
+},
+{
+"title": "Immersive Vision-Based Teleoperation System via Virtual Reality",
+"url": "https://alr-kit.de/theses/vr_teleop.pdf",
+"level": "master",
+"summary": "Build an immersive vision-based robot teleoperation system using virtual reality.",
+"since": "2026-12-23"
+}
+]
+},
+"https://www.hrl.uni-bonn.de/theses": {
+"digest": "918dc17235c23d0c",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Diffusion as View-Set Optimization for Active 3D Reconstruction",
+"url": "https://www.hrl.uni-bonn.de/theses/diffusion-as-view-set-optimization-for-active-3d-reconstruction",
+"level": "master",
+"summary": "Develop a diffusion-based view-set planner for active 3D reconstruction with UAVs, combining view generation and coverage objectives.",
+"since": "2026-12-23"
+},
+{
+"title": "Mobile Manipulation for Rearrangement Tasks using Reinforcement and Imitation Learning",
+"url": "https://www.hrl.uni-bonn.de/theses/mobile-manipulation-for-rearrangement-tasks-using-reinforcement-learning",
+"level": "master",
+"summary": "Train policies for mobile manipulators performing rearrangement tasks using imitation learning, generative models, and offline reinforcement learning.",
+"since": "2026-12-23"
+},
+{
+"title": "Motion Planning in Constrained Environments",
+"url": "https://www.hrl.uni-bonn.de/theses/motion-planning-ur5e",
+"level": "bachelor",
+"summary": "Compare motion planning backends for robotic manipulation in constrained workspaces such as shelves and bins.",
+"since": "2026-12-23"
+}
+]
+},
+"https://autonomousrobots.nl/student-projects/": {
+"digest": "58577af58e6126d6",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Using reinforcement learning for path planning of an autonomous robot",
+"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_24_lely_rl-path-planning.pdf",
+"level": "master",
+"summary": "Develop reinforcement learning methods for path planning of an autonomous robot.",
+"since": "2026-12-23"
+},
+{
+"title": "Collision-Free Smooth Motion Planning Among Humans",
+"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_25_bosch_motion_planning_among_humans.pdf",
+"level": "master",
+"summary": "Plan smooth, collision-free robot motion in environments shared with humans.",
+"since": "2026-12-23"
+},
+{
+"title": "Internship or graduation project - autonomous shipping",
+"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_25_damen.pdf",
+"level": "master",
+"summary": "Work on autonomous shipping as an internship or graduation project.",
+"since": "2026-12-23"
+},
+{
+"title": "Simultaneous Localization and Mapping in Dynamic Environments",
+"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_25_reza.pdf",
+"level": "master",
+"summary": "Develop simultaneous localization and mapping methods for dynamic environments.",
+"since": "2026-12-23"
+}
+]
+},
+"https://irobotics.aalto.fi/master-thesis/": {
+"digest": "441bc4fbae091540",
+"first": "2026-12-23",
+"items": [
+{
+"title": "Master Thesis on “Human-Gaze-Guided Knowledge Distillation for Autonomous Driving”",
+"url": "https://irobotics.aalto.fi/master-thesis-on-egocentric-gaze-prediction-via-self-supervised-feature-forecasting/",
+"level": "master",
+"summary": "Design and implement a pipeline integrating feature forecasting with gaze prediction, run experiments on egocentric datasets, and evaluate future-aware representations.",
+"since": "2026-12-23"
+},
+{
+"title": "Master’s Thesis on “Tracking of Environmental Changes Using 3D Scene Graphs”",
+"url": "https://irobotics.aalto.fi/masters-thesis-on-tracking-of-environmental-changes-using-3d-scene-graphs/",
+"level": "master",
+"summary": "Develop a framework for constructing 3D scene graphs that record changes in dynamic environments as they occur.",
+"since": "2026-12-23"
+},
+{
+"title": "Master’s thesis Topic on Analysis of Tactile Signals",
+"url": "https://irobotics.aalto.fi/masters-thesis-topic-on-discriminative-filtering-feature-extraction-for-classification-of-tactile-signals/",
+"level": "master",
+"summary": "Work on discriminative filtering and feature extraction for classification of tactile signals.",
+"since": "2026-12-23"
+}
+]
+}
+}

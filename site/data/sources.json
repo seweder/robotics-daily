@@ -269,5 +269,104 @@
    "ok": true,
    "recent": 172
   }
+ ],
+ "theses": [
+  {
+   "name": "Robotics and Perception Group, UZH",
+   "url": "https://rpg.ifi.uzh.ch/student_projects.php",
+   "ok": false,
+   "why": "the website did not answer",
+   "since": "2026-12-23"
+  },
+  {
+   "name": "CREATE Lab, EPFL",
+   "url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
+   "ok": true,
+   "recent": 14
+  },
+  {
+   "name": "LASA, EPFL",
+   "url": "https://www.epfl.ch/labs/lasa/student-projects/",
+   "ok": true,
+   "recent": 12
+  },
+  {
+   "name": "BioRob, EPFL",
+   "url": "https://biorob.epfl.ch/students/projects/",
+   "ok": true,
+   "recent": 2
+  },
+  {
+   "name": "Intelligent Systems (LIS), EPFL",
+   "url": "https://inside.epfl.ch/lis/available-projects",
+   "ok": true,
+   "recent": 0
+  },
+  {
+   "name": "Idiap, EPFL",
+   "url": "https://www.epfl.ch/labs/idiap/student-projects/",
+   "ok": true,
+   "recent": 37
+  },
+  {
+   "name": "DLR Robotics and Mechatronics",
+   "url": "https://www.dlr.de/en/rm/jobs/students",
+   "ok": true,
+   "recent": 1
+  },
+  {
+   "name": "Robotics and AI (AIR), TU Munich",
+   "url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
+   "ok": true,
+   "recent": 114
+  },
+  {
+   "name": "Cyber-Physical Systems, TU Munich",
+   "url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
+   "ok": true,
+   "recent": 26
+  },
+  {
+   "name": "Autonomous Vehicles, TU Munich",
+   "url": "https://www.mos.ed.tum.de/en/avs/our-student-projects/",
+   "ok": true,
+   "recent": 19
+  },
+  {
+   "name": "Intelligent Autonomous Systems, TU Darmstadt",
+   "url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
+   "ok": true,
+   "recent": 9
+  },
+  {
+   "name": "PEARL Lab, TU Darmstadt",
+   "url": "https://pearl-lab.com/theses/offered-topics/",
+   "ok": true,
+   "recent": 12
+  },
+  {
+   "name": "Autonomous Learning Robots, KIT",
+   "url": "https://alr-kit.de/theses/",
+   "ok": true,
+   "recent": 3
+  },
+  {
+   "name": "Humanoid Robots Lab, Uni Bonn",
+   "url": "https://www.hrl.uni-bonn.de/theses",
+   "ok": true,
+   "recent": 3
+  },
+  {
+   "name": "Autonomous Multi-Robots, TU Delft",
+   "url": "https://autonomousrobots.nl/student-projects/",
+   "ok": true,
+   "recent": 4
+  },
+  {
+   "name": "Intelligent Robotics, Aalto",
+   "url": "https://irobotics.aalto.fi/master-thesis/",
+   "ok": true,
+   "recent": 3
+  }
  ]
 }
