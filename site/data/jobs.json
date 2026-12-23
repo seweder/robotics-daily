@@ -15,7 +15,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/490f3ea5-b356-4026-b226-07483693a574",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-12-23"
 },
@@ -69,7 +69,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/cf799e53-ad85-46df-b1cd-8ff47b3b0bfa",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-22"
 },
@@ -285,7 +285,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/76b8ef02-e130-43cb-8167-841081f2f1fa",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-12-17"
 },
@@ -429,7 +429,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/f4dc3335-555e-4b6e-9b47-5340cd8bafe1",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-16"
 },
@@ -438,7 +438,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-16"
 },
@@ -447,7 +447,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-16"
 },
@@ -456,7 +456,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-16"
 },
@@ -465,7 +465,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/588be72a-87f1-4c61-80df-19d8656113f7",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-16"
 },
@@ -474,7 +474,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/55e5c261-148e-4447-b1e9-b0cdb4f3df9a",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-16"
 },
@@ -483,7 +483,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-16"
 },
@@ -519,7 +519,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-15"
 },
@@ -528,7 +528,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/bf3aded4-d792-4ad1-b3c8-af21f642a494",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "student",
 "date": "2026-12-15"
 },
@@ -582,7 +582,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/963ae47d-cb96-473d-b6f3-600e874ef3e0",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-12-14"
 },
@@ -857,42 +857,6 @@
 "date": "2026-12-09"
 },
 {
-"title": "Software Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8472099",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-12-09"
-},
-{
-"title": "Software Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8472128",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-12-09"
-},
-{
-"title": "Software Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8471762",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-12-09"
-},
-{
-"title": "Software Engineer 4",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8472166",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-12-09"
-},
-{
 "title": "Staff Product Data Scientist, Expansion",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8458879",
 "company": "Waymo",
@@ -907,15 +871,6 @@
 "company": "Waymo",
 "place": "Mountain View, CA, US; San Francisco, CA, US",
 "region": "us",
-"type": "job",
-"date": "2026-12-09"
-},
-{
-"title": "Systems Test Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8472088",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
 "type": "job",
 "date": "2026-12-09"
 },
@@ -1104,7 +1059,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/6c31fb6f-7330-4bc2-981c-e926fdf79bfa",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-12-04"
 },
@@ -1730,42 +1685,6 @@
 "date": "2026-11-23"
 },
 {
-"title": "Product Manager, Perception",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8407638",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-11-20"
-},
-{
-"title": "Software Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8407626",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-11-20"
-},
-{
-"title": "Software Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8407640",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-11-20"
-},
-{
-"title": "Systems Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8407651",
-"company": "Waymo",
-"place": "PERM - N/A",
-"region": "other",
-"type": "job",
-"date": "2026-11-20"
-},
-{
 "title": "Mechanical Engineer – Structural Simulation & Analysis",
 "url": "https://boards.greenhouse.io/apptronik/jobs/6267259004?gh_jid=6267259004",
 "company": "Apptronik",
@@ -1965,18 +1884,18 @@
 },
 {
 "title": "Staff Technical Program Manager, Physical AI",
-"url": "https://boards.greenhouse.io/apptronik/jobs/6264814004?gh_jid=6264814004",
+"url": "https://boards.greenhouse.io/apptronik/jobs/6264796004?gh_jid=6264796004",
 "company": "Apptronik",
-"place": "Austin, Texas",
+"place": "Sunnyvale, CA",
 "region": "us",
 "type": "job",
 "date": "2026-11-17"
 },
 {
 "title": "Staff Technical Program Manager, Physical AI",
-"url": "https://boards.greenhouse.io/apptronik/jobs/6264796004?gh_jid=6264796004",
+"url": "https://boards.greenhouse.io/apptronik/jobs/6264814004?gh_jid=6264814004",
 "company": "Apptronik",
-"place": "Sunnyvale, CA",
+"place": "Austin, Texas",
 "region": "us",
 "type": "job",
 "date": "2026-11-17"
@@ -2112,7 +2031,7 @@
 "url": "https://jobs.lever.co/gravisrobotics/4ec0894d-bda2-4769-b1a5-ad8c443cf348",
 "company": "Gravis Robotics",
 "place": "Taylor (TX)",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-11-13"
 },
@@ -2121,7 +2040,7 @@
 "url": "https://jobs.lever.co/gravisrobotics/46e67217-a778-4e4b-9947-5d431e51c76a",
 "company": "Gravis Robotics",
 "place": "Taylor (TX)",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-11-13"
 },
@@ -4551,7 +4470,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/896f5121-544a-481a-8e48-a8aa576130b1",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-09-23"
 },
@@ -5172,7 +5091,7 @@
 "url": "https://jobs.ashbyhq.com/physicalintelligence/77a8ca93-7344-43ed-b215-98ecd95ecf9b",
 "company": "Physical Intelligence",
 "place": "Fremont",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-08-05"
 },
@@ -5235,7 +5154,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/76f37dcd-57f6-4ed1-a487-83a9bb7749ab",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-07-31"
 },
@@ -5244,7 +5163,7 @@
 "url": "https://jobs.ashbyhq.com/cobot/c54fa946-dd6b-4f0a-8957-4370b7d62e25",
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-07-31"
 },
@@ -6585,7 +6504,7 @@
 "url": "https://jobs.ashbyhq.com/physicalintelligence/52fb2d63-f18e-446e-8a15-cbcdc8740147",
 "company": "Physical Intelligence",
 "place": "Fremont",
-"region": "other",
+"region": "us",
 "type": "job",
 "date": "2026-02-16"
 },

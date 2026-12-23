@@ -64,8 +64,8 @@
 ],
 "date": "2025-02-27",
 "venue": "RSS",
-"score": 73.25301204819276,
-"why": "1600 citations, among the most cited recent papers at the main robotics venues"
+"score": 73.29879518072288,
+"why": "1601 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Causal World Modeling for Robot Control",
@@ -280,8 +280,8 @@
 ],
 "date": "2025-04-03",
 "venue": "RSS",
-"score": 23.923688394276628,
-"why": "495 citations, among the most cited recent papers at the main robotics venues"
+"score": 23.97201907790143,
+"why": "496 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
@@ -444,8 +444,8 @@
 ],
 "date": "2025-02-28",
 "venue": "RSS",
-"score": 17.744796380090495,
-"why": "387 citations, among the most cited recent papers at the main robotics venues"
+"score": 17.790648567119153,
+"why": "388 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
@@ -618,8 +618,8 @@
 ],
 "date": "2025-07-16",
 "venue": "IROS",
-"score": 13.955047619047619,
-"why": "241 citations, among the most cited recent papers at the main robotics venues"
+"score": 14.012952380952381,
+"why": "242 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "GMT: General Motion Tracking for Humanoid Whole-Body Control",
@@ -1577,6 +1577,25 @@
 "why": "82 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning",
+"abstract": "Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution. However, this force information, which is readily available in most robot arms, is not commonly used in teleoperation and policy learning. Consequently, robot behavior is often limited to quasi-static kinematic tasks that do not require intricate force-feedback. In this paper, we first present a low-cost, intuitive, bilateral teleoperation setup that relays external forces of the follower arm back to the teacher arm, facilitating data collection for complex, contact-rich tasks. We then introduce FACTR, a policy learning method that employs a curriculum which corrupts the visual input with decreasing intensity throughout training. The curriculum prevents our transformer-based policy from over-fitting to the visual input and guides the policy to properly attend to the force modality. We demonstrate that by fully utilizing the force information, our method significantly improves generalization to unseen objects by 43\\% compared to baseline approaches without a curriculum. Video results, codebases, and instructions at https://jasonjzliu.com/factr/",
+"arxiv": "2502.17432",
+"doi": "10.48550/arXiv.2502.17432",
+"link": "https://www.semanticscholar.org/paper/b1ea58afc983ca6e6eff7ca746977e11d731aa74",
+"authors": [
+"J. Liu",
+"Yulong Li",
+"Kenneth Shaw",
+"Tony Tao",
+"R. Salakhutdinov",
+"Deepak Pathak"
+],
+"date": "2025-02-24",
+"venue": "RSS",
+"score": 5.3781109445277355,
+"why": "118 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "GrandTour: A Legged Robotics Dataset in the Wild for Multi-Modal Perception and State Estimation",
 "abstract": "Accurate state estimation and multi-modal perception are prerequisites for autonomous legged robots in complex, large-scale environments. To date, no large-scale public legged-robot dataset captures the real-world conditions needed to develop and benchmark algorithms for legged-robot state estimation, perception, and navigation. To address this, we introduce the GrandTour dataset, a multi-modal legged-robotics dataset collected across challenging outdoor and indoor environments, featuring an ANYbotics ANYmal-D quadruped equipped with the Boxi multi-modal sensor payload. GrandTour spans a broad range of environments and operational scenarios across distinct test sites, from alpine scenery and forests to demolished buildings and urban areas, and covers a wide variation in scale, complexity, illumination, and weather conditions. The dataset provides time-synchronized sensor data from spinning LiDARs, multiple RGB cameras with complementary characteristics, proprioceptive sensors, six ANYmal-mounted Intel RealSense D435i depth cameras, and the ZED2i stereo RGB-D camera. Moreover, it includes high-precision ground-truth trajectories from satellite-based RTK-GNSS and a Leica Geosystems total station. This dataset supports research in SLAM, high-precision state estimation, and multi-modal learning, enabling rigorous evaluation and development of new approaches to sensor fusion in legged robotic systems. With its extensive scope, GrandTour represents the largest open-access legged-robotics dataset to date. The dataset is available at https://grand-tour.leggedrobotics.com , on HuggingFace (ROS-independent), and in ROS formats, along with tools and demo resources.",
 "arxiv": "2602.18164",
@@ -1636,25 +1655,6 @@
 "venue": "RSS",
 "score": 5.341853035143769,
 "why": "55 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning",
-"abstract": "Many contact-rich tasks humans perform, such as box pickup or rolling dough, rely on force feedback for reliable execution. However, this force information, which is readily available in most robot arms, is not commonly used in teleoperation and policy learning. Consequently, robot behavior is often limited to quasi-static kinematic tasks that do not require intricate force-feedback. In this paper, we first present a low-cost, intuitive, bilateral teleoperation setup that relays external forces of the follower arm back to the teacher arm, facilitating data collection for complex, contact-rich tasks. We then introduce FACTR, a policy learning method that employs a curriculum which corrupts the visual input with decreasing intensity throughout training. The curriculum prevents our transformer-based policy from over-fitting to the visual input and guides the policy to properly attend to the force modality. We demonstrate that by fully utilizing the force information, our method significantly improves generalization to unseen objects by 43\\% compared to baseline approaches without a curriculum. Video results, codebases, and instructions at https://jasonjzliu.com/factr/",
-"arxiv": "2502.17432",
-"doi": "10.48550/arXiv.2502.17432",
-"link": "https://www.semanticscholar.org/paper/b1ea58afc983ca6e6eff7ca746977e11d731aa74",
-"authors": [
-"J. Liu",
-"Yulong Li",
-"Kenneth Shaw",
-"Tony Tao",
-"R. Salakhutdinov",
-"Deepak Pathak"
-],
-"date": "2025-02-24",
-"venue": "RSS",
-"score": 5.332533733133433,
-"why": "117 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Masquerade: Learning from In-the-wild Human Videos using Data-Editing",
