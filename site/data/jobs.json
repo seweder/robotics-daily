@@ -60,19 +60,6 @@
 "summary": "Design and build mechatronic systems for next-generation amphibious quadruped robots."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#learningvariablestiffnessforcontactrichmobilemanipulation",
-"title": "Learning Variable Stiffness for Contact-Rich Mobile Manipulation",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Integrate stiffness-selection approaches to learn robust policies for contact-rich mobile manipulation."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#softtactilesensorsimulationsimtorealengineering",
 "title": "Soft Tactile Sensor Simulation & Sim-to-Real Engineering",
 "url": "https://www.epfl.ch/labs/lasa/wp-content/uploads/2026/10/Bevaix_Internship-2027_Soft_Tactile_Sensor_Simulation-GLR.pdf",
@@ -86,32 +73,6 @@
 "summary": "Simulate soft tactile sensors and transfer the models to real hardware."
 },
 {
-"id": "https://irobotics.aalto.fi/master-thesis/#humangazeguidedknowledgedistillationforautonomousdriving",
-"title": "Human-Gaze-Guided Knowledge Distillation for Autonomous Driving",
-"url": "https://irobotics.aalto.fi/master-thesis-on-egocentric-gaze-prediction-via-self-supervised-feature-forecasting/",
-"company": "Intelligent Robotics, Aalto",
-"place": "Espoo, Finland",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Design and implement a pipeline integrating feature forecasting with gaze prediction, run experiments on egocentric datasets, and evaluate future-aware representations."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#learninghumanoidlocomotiononhardwaredirectlyfromacceleration",
-"title": "Learning humanoid locomotion on hardware directly from acceleration alone",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Reproduce an acceleration-only locomotion pipeline and learn policies directly on real quadrupeds and humanoids."
-},
-{
 "id": "https://www.epfl.ch/labs/idiap/student-projects/#efficientrobotdatacollectionthroughgeometricsharedautonomy",
 "title": "Efficient Robot Data Collection through Geometric Shared Autonomy",
 "url": "https://www.epfl.ch/labs/idiap/student-projects/#PS-SENFT-00006",
@@ -123,19 +84,6 @@
 "fresh": false,
 "level": "master",
 "summary": "Extend GeoSACS with multimodal data recording and compare it with teleoperation for robot manipulation data collection."
-},
-{
-"id": "https://www.hrl.uni-bonn.de/theses#diffusionasviewsetoptimizationforactive3dreconstruction",
-"title": "Diffusion as View-Set Optimization for Active 3D Reconstruction",
-"url": "https://www.hrl.uni-bonn.de/theses/diffusion-as-view-set-optimization-for-active-3d-reconstruction",
-"company": "Humanoid Robots Lab, Uni Bonn",
-"place": "Bonn, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop a diffusion-based view-set planner for active 3D reconstruction with UAVs, combining view generation and coverage objectives."
 },
 {
 "id": "https://www.dlr.de/en/rm/jobs/students#aibased2dpixelwisetrackingforspaceapplications",
@@ -203,32 +151,6 @@
 "summary": "Simulate and evaluate autonomous mobile robots in unstructured environments using AI-based dynamic agents."
 },
 {
-"id": "https://autonomousrobots.nl/student-projects/#usingreinforcementlearningforpathplanningofanautonomousrobot",
-"title": "Using reinforcement learning for path planning of an autonomous robot",
-"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_24_lely_rl-path-planning.pdf",
-"company": "Autonomous Multi-Robots, TU Delft",
-"place": "Delft, Netherlands",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop reinforcement learning methods for path planning of an autonomous robot."
-},
-{
-"id": "https://alr-kit.de/theses/#gazeadaptivepointcloudrenderinginvr",
-"title": "Gaze-Adaptive Point Cloud Rendering in VR",
-"url": "https://alr-kit.de/theses/Master_Thesis_Gaze_Adaptive_Foveated_Point_Cloud_Rendering_for_VR_Robot_Teleoperation.pdf",
-"company": "Autonomous Learning Robots, KIT",
-"place": "Karlsruhe, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop gaze-adaptive point cloud rendering in VR for eye-tracking-based robot teleoperation."
-},
-{
 "id": "https://www.ce.cit.tum.de/en/air/thesis-proposals/#terrestrialandaquaticlocomotioncontrolviadeeprlandsimtoreal",
 "title": "Terrestrial and Aquatic Locomotion Control via Deep RL and Sim-to-Real",
 "url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
@@ -240,19 +162,6 @@
 "fresh": false,
 "level": "bachelor, semester, master",
 "summary": "Develop deep reinforcement learning locomotion controllers and transfer them from simulation to amphibious hardware."
-},
-{
-"id": "https://pearl-lab.com/theses/offered-topics/#learningbimanualbehaviortreesfromlargescaleegocentrichumanvi",
-"title": "Learning Bimanual Behavior Trees from Large-Scale Egocentric Human Video",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Extract bimanual symbolic operators from egocentric video and compile them into behavior trees for robot manipulation."
 },
 {
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#robuststablemanipulationwithdexteroushandsunderchangingexter",
@@ -268,32 +177,6 @@
 "summary": "Develop robust manipulation with dexterous hands under changing external forces."
 },
 {
-"id": "https://irobotics.aalto.fi/master-thesis/#trackingofenvironmentalchangesusing3dscenegraphs",
-"title": "Tracking of Environmental Changes Using 3D Scene Graphs",
-"url": "https://irobotics.aalto.fi/masters-thesis-on-tracking-of-environmental-changes-using-3d-scene-graphs/",
-"company": "Intelligent Robotics, Aalto",
-"place": "Espoo, Finland",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop a framework for constructing 3D scene graphs that record changes in dynamic environments as they occur."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#reinforcementlearningwithexplicitpolicyconditionedvaluefunct",
-"title": "Reinforcement Learning with Explicit Policy-Conditioned Value Functions",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Extend explicit policy-conditioned value functions to robot locomotion and evaluate them on MuJoCo tasks."
-},
-{
 "id": "https://www.epfl.ch/labs/idiap/student-projects/#wholebodymanipulationwithexplicitselfbalancingcontrolforhuma",
 "title": "Whole-Body Manipulation with Explicit Self-Balancing Control for Humanoid Robots",
 "url": "https://www.epfl.ch/labs/idiap/student-projects/#Whole-Body-Manipulation-with-Explicit-Self-Balancing-Control-for-Humanoid-Robots",
@@ -305,19 +188,6 @@
 "fresh": false,
 "level": "master",
 "summary": "Develop a whole-body control framework integrating self-balancing with manipulation on the Unitree G1 humanoid robot."
-},
-{
-"id": "https://www.hrl.uni-bonn.de/theses#mobilemanipulationforrearrangementtasksusingreinforcementand",
-"title": "Mobile Manipulation for Rearrangement Tasks using Reinforcement and Imitation Learning",
-"url": "https://www.hrl.uni-bonn.de/theses/mobile-manipulation-for-rearrangement-tasks-using-reinforcement-learning",
-"company": "Humanoid Robots Lab, Uni Bonn",
-"place": "Bonn, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Train policies for mobile manipulators performing rearrangement tasks using imitation learning, generative models, and offline reinforcement learning."
 },
 {
 "id": "https://www.ce.cit.tum.de/en/cps/open-student-theses/#saferobotlearningwithprivilegedinformation",
@@ -372,32 +242,6 @@
 "summary": "Develop and test a camera-only navigation model for the Unitree B2-W quadruped robot."
 },
 {
-"id": "https://autonomousrobots.nl/student-projects/#collisionfreesmoothmotionplanningamonghumans",
-"title": "Collision-Free Smooth Motion Planning Among Humans",
-"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_25_bosch_motion_planning_among_humans.pdf",
-"company": "Autonomous Multi-Robots, TU Delft",
-"place": "Delft, Netherlands",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Plan smooth, collision-free robot motion in environments shared with humans."
-},
-{
-"id": "https://alr-kit.de/theses/#roboticskilltransitionsreimaginedsafersmarterandhumanawarema",
-"title": "Robotic Skill Transitions Reimagined: Safer, Smarter, and Human-Aware Manipulation",
-"url": "https://alr-kit.de/theses/safe_tamp.pdf",
-"company": "Autonomous Learning Robots, KIT",
-"place": "Karlsruhe, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Work on safer, smarter, human-aware robotic skill transitions using imitation learning and foundation models."
-},
-{
 "id": "https://www.ce.cit.tum.de/en/air/thesis-proposals/#crossmediavisualperceptionatthelandwaterinterface",
 "title": "Cross-Media Visual Perception at the Land-Water Interface",
 "url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
@@ -409,19 +253,6 @@
 "fresh": false,
 "level": "bachelor, semester, master",
 "summary": "Develop visual perception methods for robots operating across the land-water interface."
-},
-{
-"id": "https://pearl-lab.com/theses/offered-topics/#beyondpickandplacelearningwhatmattersinhumanmanipulationmoti",
-"title": "Beyond Pick-and-Place: Learning What Matters in Human Manipulation Motions",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Identify task-relevant spatial, kinematic and temporal motion properties from human demonstrations and transfer them to robots."
 },
 {
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#objectiveevaluationofsurgicalskillstrainingtools",
@@ -437,32 +268,6 @@
 "summary": "Objectively evaluate tools used for surgical skills training."
 },
 {
-"id": "https://irobotics.aalto.fi/master-thesis/#analysisoftactilesignals",
-"title": "Analysis of Tactile Signals",
-"url": "https://irobotics.aalto.fi/masters-thesis-topic-on-discriminative-filtering-feature-extraction-for-classification-of-tactile-signals/",
-"company": "Intelligent Robotics, Aalto",
-"place": "Espoo, Finland",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Work on discriminative filtering and feature extraction for classification of tactile signals."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#ditchyournetworkreducingtheneuralnetworksinfluenceintemporal",
-"title": "Ditch your network: reducing the neural network’s influence in temporal-difference learning methods",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Investigate reducing neural network reliance in temporal-difference learning, comparing against strong baselines in complex environments."
-},
-{
 "id": "https://www.epfl.ch/labs/idiap/student-projects/#roboticsautomateddiscoveryofmaterialpropertiesusingdextrousm",
 "title": "Robotics: Automated discovery of material properties using dextrous manipulation, vision tools, and learning agents",
 "url": "https://www.epfl.ch/labs/idiap/student-projects/#Automated-discovery-of-material-properties-using-dextrous-manipulation",
@@ -474,19 +279,6 @@
 "fresh": false,
 "level": "master",
 "summary": "Design and test a robotic classification framework for identifying material properties of solid and semi-solid materials."
-},
-{
-"id": "https://www.hrl.uni-bonn.de/theses#motionplanninginconstrainedenvironments",
-"title": "Motion Planning in Constrained Environments",
-"url": "https://www.hrl.uni-bonn.de/theses/motion-planning-ur5e",
-"company": "Humanoid Robots Lab, Uni Bonn",
-"place": "Bonn, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "bachelor",
-"summary": "Compare motion planning backends for robotic manipulation in constrained workspaces such as shelves and bins."
 },
 {
 "id": "https://www.ce.cit.tum.de/en/cps/open-student-theses/#predictivesafetycertificationforhumanrobotinteraction",
@@ -528,32 +320,6 @@
 "summary": "Evaluate autonomous driving in CARLA using vision-language models for context-aware assessment."
 },
 {
-"id": "https://autonomousrobots.nl/student-projects/#internshiporgraduationprojectautonomousshipping",
-"title": "Internship or graduation project - autonomous shipping",
-"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_25_damen.pdf",
-"company": "Autonomous Multi-Robots, TU Delft",
-"place": "Delft, Netherlands",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Work on autonomous shipping as an internship or graduation project."
-},
-{
-"id": "https://alr-kit.de/theses/#immersivevisionbasedteleoperationsystemviavirtualreality",
-"title": "Immersive Vision-Based Teleoperation System via Virtual Reality",
-"url": "https://alr-kit.de/theses/vr_teleop.pdf",
-"company": "Autonomous Learning Robots, KIT",
-"place": "Karlsruhe, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Build an immersive vision-based robot teleoperation system using virtual reality."
-},
-{
 "id": "https://www.ce.cit.tum.de/en/air/thesis-proposals/#dynamicvisualinertiallocalizationandslaminamphibiousenvironm",
 "title": "Dynamic Visual-Inertial Localization and SLAM in Amphibious Environments",
 "url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
@@ -567,19 +333,6 @@
 "summary": "Build visual-inertial localization and SLAM methods for amphibious robot environments."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#evaluatingworldmodelsforroboticcontrolbeyonddownstreamperfor",
-"title": "Evaluating World Models for Robotic Control: Beyond Downstream Performance",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Study which metrics predict world-model control success and investigate equivariance and temporal consistency properties."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#defyingnewtonsthirdlawdesigningavibrotactilestimulatorwithou",
 "title": "Defying Newton’s third law: designing a vibrotactile stimulator without recoil",
 "url": "https://www.epfl.ch/labs/lasa/wp-content/uploads/2025/08/Eng-Student-Project_-Vibration-device-parameters.pdf",
@@ -591,19 +344,6 @@
 "fresh": false,
 "level": "semester, master",
 "summary": "Design a vibrotactile stimulator that avoids recoil."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#gradientfreespikingpolicylearningforneuromorphicroboticcontr",
-"title": "Gradient-Free Spiking Policy Learning for Neuromorphic Robotic Control via Optimal Transport",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Train spiking neural network locomotion and tactile manipulation policies using gradient-free optimal transport optimization."
 },
 {
 "id": "https://www.epfl.ch/labs/idiap/student-projects/#designofroboticteleoperationinterface",
@@ -658,19 +398,6 @@
 "summary": "Build a multimodal large language model using BEV and dash-camera views for quantitative risk assessment."
 },
 {
-"id": "https://autonomousrobots.nl/student-projects/#simultaneouslocalizationandmappingindynamicenvironments",
-"title": "Simultaneous Localization and Mapping in Dynamic Environments",
-"url": "https://autonomousrobots.nl/assets/files/student_projects/msc_25_reza.pdf",
-"company": "Autonomous Multi-Robots, TU Delft",
-"place": "Delft, Netherlands",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop simultaneous localization and mapping methods for dynamic environments."
-},
-{
 "id": "https://www.ce.cit.tum.de/en/air/thesis-proposals/#proprioceptivemorphologysensingforcompliantroboticstructures",
 "title": "Proprioceptive Morphology Sensing for Compliant Robotic Structures",
 "url": "https://www.ce.cit.tum.de/en/air/thesis-proposals/",
@@ -684,19 +411,6 @@
 "summary": "Develop proprioceptive sensing to estimate morphology of compliant robotic structures."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#unravellingtheprogramcanlearnedpoliciescaptureprogrammerinte",
-"title": "Unravelling the Program: Can Learned Policies Capture Programmer Intent?",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Distill robot programs into parameterized visuomotor policies that preserve editability while gaining robustness."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#multimodalsensorfusionforrobustcontactdetectionusingatactile",
 "title": "Multimodal Sensor Fusion for Robust Contact Detection Using a Tactile Sensing Glove",
 "url": "https://www.epfl.ch/labs/lasa/multimodal-sensor-fusion-for-robust-contact-detection-using-a-tactile-sensing-glove/",
@@ -708,19 +422,6 @@
 "fresh": false,
 "level": "master",
 "summary": "Fuse multimodal tactile glove sensor data for robust contact detection."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#learninglinearstatetransitionsforpedestriandynamicsusingkoop",
-"title": "Learning Linear State Transitions for Pedestrian Dynamics Using Koopman Operator Theory",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Learn a Koopman operator model of pedestrian dynamics from trajectory data for robot planning."
 },
 {
 "id": "https://www.epfl.ch/labs/idiap/student-projects/#gazeguidedsharedautonomyforobjectmanipulation",
@@ -788,19 +489,6 @@
 "summary": "Design grasping paws, an active spine, and embedded software-hardware for an arboreal quadruped."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#softlyequivariantpoliciesforsymmetrybreakinginrobotmanipulat",
-"title": "Softly Equivariant Policies for Symmetry Breaking in Robot Manipulation",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop soft equivariance priors for manipulation policies and evaluate them under symmetry-breaking conditions."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#surgicalroboticscompetitivityreport",
 "title": "Surgical Robotics Competitivity Report",
 "url": "https://www.epfl.ch/labs/lasa/surgical-robotics-competitivity-report/",
@@ -812,19 +500,6 @@
 "fresh": false,
 "level": "master",
 "summary": "Produce a report assessing surgical robotics competitiveness."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#developingascalablemultiagentcoordinationsimulation",
-"title": "Developing a Scalable Multi-Agent Coordination Simulation",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Build a scalable multi-agent simulation framework with local avoidance and conflict resolution strategies."
 },
 {
 "id": "https://www.epfl.ch/labs/idiap/student-projects/#cognitivearchitectureforassistiverobots",
@@ -892,19 +567,6 @@
 "summary": "Develop 3D locomotion controllers for climbing, aerial self-righting, and compliant landing."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#polydatascalingvisualtactileaudiodatainthewildforrobotrepres",
-"title": "PolyData: Scaling Visual-Tactile-Audio Data in the Wild for Robot Representation Learning",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Collect in-the-wild visual-tactile-audio data with PolyUMI and pretrain multisensory representations for robot policies."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#quantitativeassessmentofmicrosurgicalskills",
 "title": "Quantitative Assessment of Microsurgical Skills",
 "url": "https://www.epfl.ch/labs/lasa/quantitative-surgical-assessment/",
@@ -916,19 +578,6 @@
 "fresh": false,
 "level": "semester",
 "summary": "Quantitatively assess microsurgical skills."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#multiagentstateestimationinhumansharedenvironmentsusingparti",
-"title": "Multi-Agent State Estimation in Human-Shared Environments Using Partial Macroscopic Observations",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop real-time state estimation methods reconstructing global environment state from partial macroscopic observations."
 },
 {
 "id": "https://www.ce.cit.tum.de/en/cps/open-student-theses/#realtimeaidrivenmotionoptimizationofslightlycompliantrobotic",
@@ -983,19 +632,6 @@
 "summary": "Develop real-time safety mechanisms for vision-language-action controlled robots."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#adaptivewholebodycontrolforhumanrobotcollaborativecarrying",
-"title": "Adaptive Whole-body Control for Human-Robot Collaborative Carrying",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Implement adaptive whole-body impedance controllers and integrate learning for human-robot collaborative carrying."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#multiarmmanipulationofdeformableobjectsincontactrichenvironm",
 "title": "Multi-Arm Manipulation of Deformable Objects in Contact-Rich Environments",
 "url": "https://www.epfl.ch/labs/lasa/multi-arm-manipulation-of-deformable-objects-in-contact-rich-environments/",
@@ -1007,19 +643,6 @@
 "fresh": false,
 "level": "semester",
 "summary": "Manipulate deformable objects with multiple arms in contact-rich environments."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#modelpredictivecontrolforballjuggling",
-"title": "Model Predictive Control for Ball Juggling",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Implement adaptive model predictive control trajectory tracking controllers to juggle balls with dual-arm robots."
 },
 {
 "id": "https://www.ce.cit.tum.de/en/cps/open-student-theses/#tabletbasedscantobimintegrationforconstructionroboticsapplic",
@@ -1074,19 +697,6 @@
 "summary": "Translate spoken instructions into signal temporal logic specifications for robot execution."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#dynamicgraphrepresentationsforsupermarketreplenishmenttasks",
-"title": "Dynamic Graph Representations for Supermarket Replenishment Tasks",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Learn dynamic scene graph representations to sequence manipulation primitives for supermarket replenishment on a bimanual robot."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#amodularsimulationandanalysisplatformformultilimbcoordinatio",
 "title": "A Modular Simulation and Analysis Platform for Multi-Limb Coordination",
 "url": "https://www.epfl.ch/labs/lasa/student-projects/simulation-and-analysis-platform-mlc/",
@@ -1098,19 +708,6 @@
 "fresh": false,
 "level": "semester",
 "summary": "Build a modular simulation and analysis platform for multi-limb coordination."
-},
-{
-"id": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics#neuralsymbolicreasoningforsaferobotmanipulation",
-"title": "Neural-Symbolic Reasoning for Safe Robot Manipulation",
-"url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-"company": "Intelligent Autonomous Systems, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Explore neural-symbolic reasoning to construct safety constraints and robust policies for robot manipulation."
 },
 {
 "id": "https://www.ce.cit.tum.de/en/cps/open-student-theses/#automatedscantobimpipelineforconstructionsiterobotics",
@@ -1163,19 +760,6 @@
 "fresh": false,
 "level": "bachelor, semester, master",
 "summary": "Build real-time salient object detection for RGB and RGB-D video."
-},
-{
-"id": "https://pearl-lab.com/theses/offered-topics/#acttoverifyinteractiondrivenverificationandcorrectionof3dsce",
-"title": "Act to Verify: Interaction-Driven Verification and Correction of 3D Scene Graphs",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Use observation and interaction to update confidence and repair errors in 3D scene graphs."
 },
 {
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#forceawaresequentialmultiobjectgraspingwithcoupledcontact",
@@ -1243,19 +827,6 @@
 "summary": "Develop obstacle avoidance for robots operating across land, water, and air."
 },
 {
-"id": "https://pearl-lab.com/theses/offered-topics/#groundinghiddenobjectpropertiesthroughconfidenceguidedintera",
-"title": "Grounding Hidden Object Properties through Confidence-Guided Interaction",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Maintain continuous confidence over LLM-generated object-property hypotheses and use it to guide verification interactions."
-},
-{
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#humanrobotcollaborativemanipulation",
 "title": "Human-Robot Collaborative Manipulation",
 "url": "https://www.epfl.ch/labs/lasa/human-robot-collaborative-manipulation/",
@@ -1319,19 +890,6 @@
 "fresh": false,
 "level": "bachelor, semester, master",
 "summary": "Design and control a butterfly-inspired robot."
-},
-{
-"id": "https://pearl-lab.com/theses/offered-topics/#memoryenabledvisionlanguageactionvlamodelsforreliablerobotma",
-"title": "Memory-enabled Vision-Language-Action (VLA) Models for Reliable Robot Manipulation",
-"url": "https://pearl-lab.com/theses/offered-topics/",
-"company": "PEARL Lab, TU Darmstadt",
-"place": "Darmstadt, Germany",
-"region": "eu",
-"type": "thesis",
-"date": "2026-12-23",
-"fresh": false,
-"level": "master",
-"summary": "Develop and integrate memory mechanisms into VLA models for reliable history-dependent robot manipulation."
 },
 {
 "id": "https://www.epfl.ch/labs/lasa/student-projects/#opensourcecloudroboticmanipulation",
@@ -9749,6 +9307,15 @@
 "region": "us",
 "type": "job",
 "date": "2025-12-08"
+},
+{
+"title": "Mechanical Engineer, Vehicle Engineering",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=7409556",
+"company": "Waymo",
+"place": "Mountain View, CA, USA ; Novi, MI, USA",
+"region": "us",
+"type": "job",
+"date": "2025-11-26"
 },
 {
 "title": "Tech Lead Manager- Onboard Software Performance",

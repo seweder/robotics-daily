@@ -78,7 +78,7 @@
   {
    "name": "CoRL",
    "ok": true,
-   "recent": 77,
+   "recent": 2,
    "why": "no papers found, check the full name"
   },
   {
@@ -267,7 +267,7 @@
    "name": "Waymo",
    "url": "https://boards.greenhouse.io/waymo",
    "ok": true,
-   "recent": 172
+   "recent": 173
   }
  ],
  "theses": [
@@ -325,42 +325,6 @@
    "url": "https://www.mos.ed.tum.de/en/avs/our-student-projects/",
    "ok": true,
    "recent": 19
-  },
-  {
-   "name": "Intelligent Autonomous Systems, TU Darmstadt",
-   "url": "https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics",
-   "ok": true,
-   "recent": 9
-  },
-  {
-   "name": "PEARL Lab, TU Darmstadt",
-   "url": "https://pearl-lab.com/theses/offered-topics/",
-   "ok": true,
-   "recent": 12
-  },
-  {
-   "name": "Autonomous Learning Robots, KIT",
-   "url": "https://alr-kit.de/theses/",
-   "ok": true,
-   "recent": 3
-  },
-  {
-   "name": "Humanoid Robots Lab, Uni Bonn",
-   "url": "https://www.hrl.uni-bonn.de/theses",
-   "ok": true,
-   "recent": 3
-  },
-  {
-   "name": "Autonomous Multi-Robots, TU Delft",
-   "url": "https://autonomousrobots.nl/student-projects/",
-   "ok": true,
-   "recent": 4
-  },
-  {
-   "name": "Intelligent Robotics, Aalto",
-   "url": "https://irobotics.aalto.fi/master-thesis/",
-   "ok": true,
-   "recent": 3
   }
  ]
 }

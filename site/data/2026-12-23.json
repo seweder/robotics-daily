@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "built": "2026-12-23T21:59+00:00",
+ "built": "2026-12-23T22:19+00:00",
  "ai": true,
  "news": [
   {
@@ -8,56 +8,56 @@
    "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
    "source": "Tech Xplore",
    "date": "2026-12-23",
-   "summary": "University of Michigan engineers built robot skin that detects the weight of a single sticky note and adjusts grip force as a glass fills. It matters because robots could handle fragile and changing loads more reliably."
-  },
-  {
-   "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
-   "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
-   "source": "Tech Xplore",
-   "date": "2026-12-19",
-   "summary": "Northwestern researchers made artificial muscles from transparent liquid-filled silicone tubes, 3D printed in varied shapes and sizes. The simple method lets robots like fish-finned underwater machines be tailored to their environments."
+   "summary": "University of Michigan engineers built robot skin that senses a sticky note's weight and adjusts grip force as a glass fills. It matters because robots could handle fragile objects with far finer force control."
   },
   {
    "title": "Wing completes more than one million US drone deliveries in 2026",
    "url": "https://roboticsandautomationnews.com/2026/12/23/wing-completes-more-than-one-million-us-drone-deliveries-in-2026/109318/",
    "source": "Robotics & Automation News",
    "date": "2026-12-23",
-   "summary": "Wing reports over one million US drone deliveries in 2026, with 118,000 active households, about 9.8 times the prior year. The figures suggest drone delivery is scaling beyond trials."
+   "summary": "Wing reports over one million US drone deliveries in 2026, with 118,000 active households, roughly 9.8 times the prior year. It shows drone delivery scaling beyond pilot projects."
   },
   {
    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
    "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
    "source": "IEEE Spectrum",
    "date": "2026-12-16",
-   "summary": "University of Hong Kong and Kinetix researchers built SMASH, a humanoid that plays table tennis using only onboard cameras, with sub-20-millisecond perception-to-action latency. It avoids costly motion capture rooms, potentially cutting humanoid deployment costs."
+   "summary": "Hong Kong and Kinetix researchers built SMASH, a humanoid that plays table tennis using only onboard cameras, with sub-20ms perception-to-action latency. It could cut humanoid deployment costs by removing motion capture rooms."
+  },
+  {
+   "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
+   "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-19",
+   "summary": "Northwestern researchers made artificial muscles from transparent liquid-filled silicone tubes that can be 3D printed in varied shapes and sizes. The method allows robots such as fish-finned underwater machines to be tailored to their environments."
   },
   {
    "title": "New artificial muscles could finally give robots a human touch",
    "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
    "source": "New Atlas",
    "date": "2026-12-18",
-   "summary": "Scientists developed artificial muscles that sense and regulate their own contractions. This could let robots perform delicate, coordinated movements, according to the report."
+   "summary": "University of Pennsylvania scientists developed artificial muscles that sense and regulate their own contractions. This could let robots perform delicate, coordinated movements closer to human touch."
   },
   {
    "title": "WeRide and Uber select London as sixth city in autonomous taxi partnership",
    "url": "https://roboticsandautomationnews.com/2026/12/23/weride-and-uber-select-london-as-sixth-city-in-autonomous-taxi-partnership/109327/",
    "source": "Robotics & Automation News",
    "date": "2026-12-23",
-   "summary": "WeRide and Uber plan to bring autonomous taxis to London, the sixth city in their partnership, with mapping and testing expected soon. It expands robotaxi plans beyond Zurich and Madrid."
+   "summary": "WeRide and Uber plan to bring autonomous taxis to London, the sixth city in their partnership, with mapping and testing expected soon. It expands robotaxi trials into a major European market."
   },
   {
    "title": "Scientists give robots glowing skin that lights up with every move",
    "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
    "source": "ScienceDaily",
    "date": "2026-12-15",
-   "summary": "Researchers created flexible fibers that make soft robots glow as they move, enabling motion tracking without batteries or complex electronics. Applications could include wearable tech, artificial skin, and medical or rescue robots."
+   "summary": "Researchers created flexible fibers that make soft robots glow as they move, enabling motion tracking without batteries or complex electronics. Applications include wearables, artificial skin, and medical or rescue robots."
   },
   {
    "title": "Boston Dynamics and Veho Partner to Bring Spot Robots to Parcel Delivery",
    "url": "https://humanoidroboticstechnology.com/news/boston-dynamics-veho-spot-robots-parcel-delivery/",
    "source": "Humanoid Robotics Technology",
    "date": "2026-12-15",
-   "summary": "Boston Dynamics and Veho are partnering to integrate Spot robots into parcel delivery, working alongside drivers from vehicle to doorstep. The aim is to raise last-mile productivity and reduce physical demands on drivers."
+   "summary": "Boston Dynamics and Veho are partnering to put Spot robots in parcel delivery, working alongside drivers from vehicle to doorstep. It tests whether legged robots can handle the varied conditions of last-mile delivery."
   }
  ],
  "papers": [
@@ -76,19 +76,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Vision-language-action models (VLAs, robot policies that follow language) fail on new robot setups, and the best fine-tuning recipe was unclear."
+     "text": "Vision-language-action models (robots that follow language and act) fail on new robot setups, and the best fine-tuning recipe was unclear."
     },
     {
      "label": "Idea",
-     "text": "Combine parallel decoding, action chunking (predicting several steps at once), continuous actions, and simple L1 regression loss in one fine-tuning recipe."
+     "text": "Test decoding schemes, action representations, and losses, then combine parallel decoding, action chunking, continuous actions, and simple L1 regression."
     },
     {
      "label": "Result",
-     "text": "OpenVLA-OFT raises LIBERO simulation success from 76.5% to 97.1% and action throughput 26x; beats pi0, RDT-1B, Diffusion Policy, ACT by up to 15% on real robots."
+     "text": "OpenVLA-OFT raises LIBERO average success from 76.5% to 97.1% and action throughput 26x; beats pi0, RDT-1B, Diffusion Policy, ACT by up to 15%."
     },
     {
      "label": "Why it matters",
-     "text": "Robot learning researchers and engineers adapting pretrained VLAs to new arms, grippers, or high-frequency control tasks."
+     "text": "Robot learning engineers adapting pretrained VLAs to new arms, grippers, or high-frequency control tasks."
     }
    ]
   },
@@ -116,19 +116,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing embodied AI safety tests check robot motion and physical limits, not whether behavior actually harms people, which depends on task and environment."
+     "text": "Existing safety tests check robot motion and physical limits, not whether behavior actually harms people, which depends on task and setting."
     },
     {
      "label": "Idea",
-     "text": "Build a benchmark of human-centric safety: generate hazardous scenarios from safety concepts, plus a red-teaming module that probes each model's weaknesses."
+     "text": "Generate hazardous scenes from safety concepts, build paired hazardous and safe tasks, and add self-evolving red teaming to find model weaknesses."
     },
     {
      "label": "Result",
-     "text": "21.6K hazardous and safe task pairs across 9 risk categories and 6 task dimensions; testing 23 models from 4 families shows widespread safety gaps."
+     "text": "21.6K task pairs across 9 risk categories and 6 task dimensions; 23 models from 4 families show widespread human-centric safety gaps."
     },
     {
      "label": "Why it matters",
-     "text": "Safety evaluators and developers preparing embodied agents for real-world deployment around people."
+     "text": "Embodied AI developers and safety evaluators who need human-harm benchmarks before real-world deployment."
     }
    ]
   },
@@ -156,19 +156,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Robot learning has relied on vision-language pretraining; video world models (predicting future frames) were not yet an independent foundation for control."
+     "text": "Robot learning has relied on vision-language pretraining; video world models (predicting future frames) were not used as an independent foundation."
     },
     {
      "label": "Idea",
-     "text": "LingBot-VA jointly learns frame prediction and action with a shared vision-action latent space, closed-loop feedback from real observations, and async inference."
+     "text": "LingBot-VA jointly learns frame prediction and policy with shared vision-action tokens, closed-loop rollout on real observations, and async inference."
     },
     {
      "label": "Result",
-     "text": "Abstract reports promise in long-horizon manipulation, data-efficient post-training, and generalization to new configurations, but gives no numbers."
+     "text": "Shows promise in long-horizon manipulation, post-training data efficiency, and generalization to new configurations; no numbers given."
     },
     {
      "label": "Why it matters",
-     "text": "Researchers exploring world-model-based robot policies and engineers needing efficient, generalizable manipulation."
+     "text": "Researchers exploring video world models as a base for robot control and data-efficient adaptation."
     }
    ]
   },
@@ -196,19 +196,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "It was unclear how well agents can execute tasks from abstract goals through visual interaction in physics-based 3D environments."
+     "text": "It was unclear how well agents follow abstract goals through visual interaction in physics-based 3D scenes."
     },
     {
      "label": "Idea",
-     "text": "A benchmark of 12 scenes, 5 domains, 48 tasks, pairing standard and abstract prompts, with a high-level cognitive track and a native low-level robot control track."
+     "text": "A benchmark of 12 scenes and 48 tasks with standard versus abstract prompts, plus high-level cognitive and native low-level robot control tracks."
     },
     {
      "label": "Result",
-     "text": "Top agent solves 45.8% of variants versus 88.1% for humans; emergencies mostly unsolved (4/240); native track confirms 48/48 tasks solvable with privileged state."
+     "text": "Top agent solves 45.8% of variants versus 88.1% for humans; emergencies mostly unsolved (4/240); native track solvability confirmed 48/48."
     },
     {
      "label": "Why it matters",
-     "text": "Benchmark designers and robot learning researchers studying planning, abstraction, and visuomotor control."
+     "text": "Benchmark designers and robot learning researchers testing planning, memory, and visuomotor control."
     }
    ]
   },
@@ -233,11 +233,11 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Simple per-dimension, per-timestep binning of robot actions tokenizes poorly for dexterous, high-frequency data, so autoregressive VLAs fail on such tasks."
+     "text": "Simple per-dimension, per-timestep binning of continuous robot actions performs poorly on dexterous, high-frequency data."
     },
     {
      "label": "Idea",
-     "text": "Tokenize action sequences in frequency space using the discrete cosine transform, compressing them; release FAST+, a universal tokenizer trained on 1M trajectories."
+     "text": "Tokenize action sequences in frequency space using the discrete cosine transform (FAST), and release a universal tokenizer trained on 1M trajectories."
     },
     {
      "label": "Result",
@@ -245,7 +245,7 @@
     },
     {
      "label": "Why it matters",
-     "text": "Teams training autoregressive robot policies on high-frequency, dexterous data who want a drop-in action tokenizer."
+     "text": "Teams training autoregressive VLA policies on high-frequency, dexterous robot data across varied action spaces."
     }
    ]
   }
