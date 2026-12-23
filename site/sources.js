@@ -8,7 +8,7 @@ const KINDS = {
   jobs: { title: "Companies", field: "Careers page", hint: "https://jobs.lever.co/anybotics", unit: ["position", "positions"],
     yes: ["Companies that hire through Lever, Greenhouse, Ashby, Workable, Recruitee, Personio or SmartRecruiters", "You can enter the company's normal careers page, the job list is found for you if possible.", "If that fails, open one of its job ads and enter that address"],
     no: ["LinkedIn, Indeed and Glassdoor", "Companies with their own hiring system or Workday, such as most large corporations", "University job boards"] },
-  papers: { title: "Conferences and journals", field: "Full name", hint: "IEEE-RAS International Conference on Humanoid Robots", unit: ["paper", "papers"],
+  papers: { title: "Conferences and journals", field: "Full name", hint: "IEEE-RAS International Conference on Humanoid Robots", unit: ["paper among the most cited", "papers among the most cited"],
     yes: ["Any conference or journal that Semantic Scholar knows", "Use the full official name, without the year", "arXiv and Hugging Face Papers are always included"],
     no: ["Web addresses", "Abbreviations alone, such as ICRA", "Single papers. Use \"Add a paper by link\" at the top instead."] }
 };
