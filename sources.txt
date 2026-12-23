@@ -19,13 +19,13 @@ ScienceDaily | https://www.sciencedaily.com/rss/computers_math/robotics.xml | ro
 Robotics & Automation News | https://roboticsandautomationnews.com/feed/ | robots only
 
 # Conferences and journals for the paper of the day, found through Semantic Scholar.
-# Short name | Full name exactly as Semantic Scholar writes it
+# Short name | Full name exactly as Semantic Scholar writes it ; other spelling
 [Papers]
 ICRA | IEEE International Conference on Robotics and Automation
 IROS | IEEE/RJS International Conference on Intelligent RObots and Systems
-RSS | Robotics: Science and Systems
+RSS | Robotics: Science and Systems ; Robotics
 CoRL | Conference on Robot Learning
 T-RO | IEEE Transactions on robotics
 RA-L | IEEE Robotics and Automation Letters
-Science Robotics | Science Robotics
+Science Robotics | Science Robotics ; Sci. Robotics
 IJRR | The international journal of robotics research

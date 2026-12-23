@@ -96,8 +96,12 @@ def key(title):
     return re.sub(r"[^a-z0-9]", "", title.lower())
 
 
+def spellings(source):
+    return [v.strip() for v in source["url"].split(";") if v.strip()]
+
+
 def short_venue(name):
-    return next((s["name"] for s in SOURCES["papers"] if s["url"].lower() == name.lower()), name)
+    return next((s["name"] for s in SOURCES["papers"] if name.lower() in [v.lower() for v in spellings(s)]), name)
 
 
 def sentences(text):
@@ -289,14 +293,15 @@ def from_arxiv():
 def from_semantic_scholar():
     """Most cited papers of the last two years at the main robotics venues."""
     q = urllib.parse.urlencode({
-        "query": "robot | robotic | humanoid | manipulation | locomotion", "venue": ",".join(s["url"] for s in SOURCES["papers"]),
+        "query": "robot | robotic | humanoid | manipulation | locomotion", "venue": ",".join(v for s in SOURCES["papers"] for v in spellings(s)),
         "publicationDateOrYear": f"{TODAY - dt.timedelta(days=730)}:", "sort": "citationCount:desc",
         "fields": "title,abstract,venue,publicationDate,citationCount,externalIds,authors,url"})
     head = {"x-api-key": os.environ["S2_API_KEY"]} if os.environ.get("S2_API_KEY") else {}
     raw = json.loads(get("https://api.semanticscholar.org/graph/v1/paper/search/bulk?" + q, head, tries=6))
-    rows = raw.get("data") or []
+    # The MDPI journal "Robotics" shares its name with RSS there, so leave it out.
+    rows = [p for p in raw.get("data") or [] if not str((p.get("externalIds") or {}).get("DOI")).startswith("10.3390/")]
     for s in SOURCES["papers"]:
-        n = sum((p.get("venue") or "").lower() == s["url"].lower() for p in rows)
+        n = sum(short_venue(p.get("venue") or "") == s["name"] for p in rows)
         STATUS["papers"].append({"name": s["name"], "ok": n > 0, "recent": n, "why": "no papers found, check the full name"})
     out = []
     for p in rows:
