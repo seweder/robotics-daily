@@ -22,8 +22,8 @@
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
-   "ok": false,
-   "why": "this page has no RSS feed"
+   "ok": true,
+   "recent": 7
   },
   {
    "name": "TechCrunch",
@@ -60,19 +60,19 @@
   {
    "name": "ICRA",
    "ok": true,
-   "recent": 300,
+   "recent": 234,
    "why": "no papers found, check the full name"
   },
   {
    "name": "IROS",
    "ok": true,
-   "recent": 205,
+   "recent": 159,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RSS",
-   "ok": false,
-   "recent": 0,
+   "ok": true,
+   "recent": 148,
    "why": "no papers found, check the full name"
   },
   {
@@ -84,25 +84,25 @@
   {
    "name": "T-RO",
    "ok": true,
-   "recent": 131,
+   "recent": 111,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 340,
+   "recent": 226,
    "why": "no papers found, check the full name"
   },
   {
    "name": "Science Robotics",
-   "ok": false,
-   "recent": 0,
+   "ok": true,
+   "recent": 79,
    "why": "no papers found, check the full name"
   },
   {
    "name": "IJRR",
    "ok": true,
-   "recent": 22,
+   "recent": 15,
    "why": "no papers found, check the full name"
   }
  ]

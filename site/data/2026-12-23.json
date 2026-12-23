@@ -1,103 +1,80 @@
 {
  "date": "2026-12-23",
- "built": "2026-12-23T18:14+00:00",
+ "built": "2026-12-23T18:25+00:00",
  "ai": true,
  "news": [
-  {
-   "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-   "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-   "source": "IEEE Spectrum",
-   "date": "2026-12-16",
-   "summary": "Researchers from the University of Hong Kong and Kinetix built SMASH, a humanoid that plays table tennis using only onboard cameras, with sub-20ms perception-to-action latency. It avoids costly motion capture rooms, cutting camera costs to under $2,500 and widening where humanoids can work."
-  },
   {
    "title": "Pliant robot fingertips can sense a sticky note's weight and tighten their grip as a glass fills",
    "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
    "source": "Tech Xplore",
    "date": "2026-12-23",
-   "summary": "University of Michigan engineers created robot skin that senses the weight of a single Post-it note and adjusts grip force as a glass fills with water. It points to finer force control for manipulation."
+   "summary": "University of Michigan engineers built robot skin that senses the weight of a single sticky note and adjusts grip force as a glass fills. It matters because robots could handle delicate and changing loads."
+  },
+  {
+   "title": "Wing completes more than one million US drone deliveries in 2026",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/wing-completes-more-than-one-million-us-drone-deliveries-in-2026/109318/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "Wing reports over one million US drone deliveries in 2026, with 118,000 active households, about 9.8 times the prior year. The growth shows drone delivery scaling beyond trials."
+  },
+  {
+   "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+   "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+   "source": "IEEE Spectrum",
+   "date": "2026-12-16",
+   "summary": "Hong Kong and Kinetix researchers built SMASH, a humanoid that plays table tennis using only onboard cameras, with sub-20-millisecond perception-to-action latency. It could cut humanoid deployment costs by removing motion capture rooms."
+  },
+  {
+   "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
+   "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-19",
+   "summary": "Northwestern researchers made transparent, fluid-filled silicone tube artificial muscles that can be 3D printed in custom shapes and sizes. The simplified method lets robots like underwater fish-fin designs fit their environments better."
   },
   {
    "title": "New artificial muscles could finally give robots a human touch",
    "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
    "source": "New Atlas",
    "date": "2026-12-18",
-   "summary": "Scientists developed artificial muscles that sense and regulate their own contractions, letting robots make delicate, coordinated movements. The work, linked to the University of Pennsylvania, targets more human-like touch."
-  },
-  {
-   "title": "Small pipes could be a big business — if Autofac can automate it",
-   "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "source": "TechCrunch",
-   "date": "2026-12-17",
-   "summary": "Autofac is pursuing automation of small fluid piping, the metal lines carrying critical fluids. The piece frames this as a venture opportunity emerging from industrial hardware investment, though details are limited."
-  },
-  {
-   "title": "From waste to walls: Growing buildings out of seaweed",
-   "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-   "source": "MIT News",
-   "date": "2026-12-17",
-   "summary": "MIT Media Lab researchers use robotic electrospinning to turn waste seaweed alginate into ultralight building membranes, about 2 grams per square meter. The water-soluble, reusable pavilion offers a low-material, low-energy alternative to conventional construction."
-  },
-  {
-   "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
-   "url": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
-   "source": "Robohub",
-   "date": "2026-12-21",
-   "summary": "A UK-RAS podcast episode features King's College London professor Shan Luo on building an independent robotics research career, covering tactile sensing, funding, rejection and imposter syndrome. It offers practical advice for early-career researchers."
+   "summary": "Scientists developed artificial muscles that sense and regulate their own contractions, enabling delicate, coordinated robot movement. It matters for robots that need a human-like touch."
   },
   {
    "title": "Scientists give robots glowing skin that lights up with every move",
    "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
    "source": "ScienceDaily",
    "date": "2026-12-15",
-   "summary": "Scientists made flexible fibers that make soft robots glow as they move, enabling motion tracking without batteries or complex electronics. Potential uses include wearables, artificial skin, and medical and rescue robots."
-  },
-  {
-   "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
-   "source": "Robotics & Automation News",
-   "date": "2026-12-23",
-   "summary": "A Columbus UK manufacturing director argues lights-out manufacturing is becoming viable but depends on connected systems, autonomous decision-making and trusted data. UK manufacturers face rising material costs and higher customer expectations."
+   "summary": "Researchers created flexible fibers that make soft robots glow as they move, allowing motion tracking without batteries or complex electronics. The work could aid wearables, artificial skin, and medical or rescue robots."
   }
  ],
  "papers": [
   {
-   "id": "2503.06669",
-   "title": "AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
-   "url": "https://arxiv.org/abs/2503.06669",
+   "id": "2502.19645",
+   "title": "Fine-Tuning Vision-Language-Action Models: Optimizing Speed and Success",
+   "url": "https://arxiv.org/abs/2502.19645",
    "authors": [
-    "AgiBot World Contributors",
-    "Qingwen Bu",
-    "Ji-Song Cai",
-    "Li Chen",
-    "Xi Cui",
-    "Yan Ding",
-    "Si-Yuan Feng",
-    "Shen-Yuan Gao",
-    "Xin-Dong He",
-    "Xuan Hu",
-    "Xu Huang",
-    "Shu Jiang"
+    "Moo Jin Kim",
+    "C. Finn",
+    "Percy Liang"
    ],
-   "date": "2025-03-09",
-   "venue": "IROS",
-   "why": "674 citations, among the most cited recent papers at the main robotics venues",
+   "date": "2025-02-27",
+   "venue": "RSS",
+   "why": "1598 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Robot manipulation lacks large, high-quality datasets, so generalist policies generalize poorly and scale slowly."
+     "text": "Vision-language-action models (VLAs, robot policies built on pretrained vision-language models) fail on new robot setups, and the best fine-tuning recipe was unclear."
     },
     {
      "label": "Idea",
-     "text": "AgiBot World collects over 1 million trajectories across 217 tasks with human verification; GO-1 learns latent action representations."
+     "text": "An Optimized Fine-Tuning recipe: parallel decoding, action chunking (predicting several steps at once), continuous actions, and simple L1 regression loss."
     },
     {
      "label": "Result",
-     "text": "Policies pretrained on it beat Open X-Embodiment training by 30% on average; GO-1 exceeds 60% success on complex tasks, 32% over RDT."
+     "text": "OpenVLA-OFT raises LIBERO simulation success from 76.5% to 97.1% and action throughput 26 times; beats pi0, RDT-1B, Diffusion Policy and ACT on real robots by up to 15%."
     },
     {
      "label": "Why it matters",
-     "text": "Robot learning researchers and companies needing scalable, open manipulation data and generalist policies."
+     "text": "Robot learning researchers and engineers adapting existing VLAs to new arms, hands, or high-frequency control tasks."
     }
    ]
   },
@@ -125,52 +102,59 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing safety evaluations are machine-centric, checking motion limits but not whether robot behavior actually harms people."
+     "text": "Safety evaluations focus on machine-centric limits like motion and physical constraints, missing whether robot behavior actually harms people in a given task and setting."
     },
     {
      "label": "Idea",
-     "text": "A benchmark generates hazardous scenarios from safety concepts, with red teaming that adapts to each model's weaknesses."
+     "text": "A human-centric safety benchmark with a pipeline that generates hazardous scenes from safety concepts, plus a self-evolving red-teaming module that probes each model's weaknesses."
     },
     {
      "label": "Result",
-     "text": "21.6K hazardous and safe task pairs across 9 risk categories; evaluating 23 models from 4 families shows widespread human-centric safety gaps."
+     "text": "21.6K hazardous and safe task pairs across 9 risk categories and 6 task dimensions; testing 23 models from 4 families shows widespread safety gaps."
     },
     {
      "label": "Why it matters",
-     "text": "Embodied AI developers and safety evaluators preparing robots for real-world human environments."
+     "text": "Embodied AI developers and safety reviewers who need to test policies for real-world human harm before deployment."
     }
    ]
   },
   {
-   "id": "2510.02252",
-   "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
-   "url": "https://arxiv.org/abs/2510.02252",
+   "id": "2601.21998",
+   "title": "Causal World Modeling for Robot Control",
+   "url": "https://arxiv.org/abs/2601.21998",
    "authors": [
-    "João Pedro Araújo",
-    "Yanjie Ze",
-    "Pei Xu",
-    "Jia-Jun Wu",
-    "C. K. Liu"
+    "Lin Li",
+    "Qi-Hang Zhang",
+    "Yi-Ming Luo",
+    "Shuai Yang",
+    "Rui-Lin Wang",
+    "Fei Han",
+    "Ming-Rui Yu",
+    "Ze-Lin Gao",
+    "Nan Xue",
+    "Xing Zhu",
+    "Yu-Jun Shen",
+    "Yinghao Xu"
    ],
-   "date": "2025-10-02",
-   "venue": "ICRA",
-   "why": "326 citations, among the most cited recent papers at the main robotics venues",
+   "date": "2026-01-29",
+   "venue": "RSS",
+   "why": "670 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Retargeting human motion to humanoids leaves artifacts like foot sliding and penetration, forcing heavy reward tuning for tracking policies."
+     "text": "Robot learning has relied on vision-language pretraining; video world models (models that predict future frames) were not established as an independent foundation."
     },
     {
      "label": "Idea",
-     "text": "General Motion Retargeting (GMR) produces cleaner reference trajectories so policies need little reward engineering."
+     "text": "LingBot-VA, an autoregressive diffusion model that learns frame prediction and policy together using a shared vision-action latent space, closed-loop rollouts, and async inference."
     },
     {
      "label": "Result",
-     "text": "GMR beats open-source retargeters PHC and ProtoMotions2 on tracking and motion fidelity, nearing a closed-source Unitree baseline."
+     "text": "The abstract reports promise in long-horizon manipulation, post-training data efficiency, and generalization to new configurations, but gives no numbers."
     },
     {
      "label": "Why it matters",
-     "text": "Humanoid researchers building teleoperation and motion tracking policies from human motion capture data."
+     "text": "Researchers exploring world-model-based robot policies and practitioners wanting data-efficient post-training."
     }
    ]
   },
@@ -198,57 +182,56 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "It was unclear how well agents execute tasks from abstract goals through visual interaction in 3D physics environments."
+     "text": "It was unclear how well agents execute tasks from abstract goals through visual interaction in physics-based 3D environments."
     },
     {
      "label": "Idea",
-     "text": "A benchmark pairs standard and abstract prompts across 12 scenes and 48 tasks, with high-level and native robot control tracks."
+     "text": "A benchmark of 12 scenes, 5 domains, and 48 tasks with standard versus abstract prompts, split into a cognitive High-Level track and a low-level Native robot control track."
     },
     {
      "label": "Result",
-     "text": "Top agent solves 45.8% of variants versus 88.1% for humans; emergencies are largely unsolved at 4/240."
+     "text": "Top agent solves 45.8% of variants versus 88.1% for humans; emergencies are largely unsolved at 4/240; privileged replay confirms all 48 tasks are solvable."
     },
     {
      "label": "Why it matters",
-     "text": "Embodied AI researchers and benchmark designers testing planning, memory, and visuomotor control."
+     "text": "Agent and robot researchers benchmarking abstract goal understanding, planning, and low-level control."
     }
    ]
   },
   {
-   "id": "10.1109/ICRA57385.2026.11695972",
-   "title": "GRAPE: Generalizing Robot Policy via Preference Alignment",
-   "url": "https://doi.org/10.1109/ICRA57385.2026.11695972",
+   "id": "2501.09747",
+   "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+   "url": "https://arxiv.org/abs/2501.09747",
    "authors": [
-    "Zijian Zhang",
-    "Kai-Yuan Zheng",
-    "Zhaorun Chen",
-    "Joel Jang",
-    "Yi Li",
-    "Siwei Han",
-    "Chao-Qi Wang",
-    "Ming-Yu Ding",
-    "D. Fox",
-    "Hua-Xiu Yao"
+    "Karl Pertsch",
+    "Kyle Stachowicz",
+    "Brian Ichter",
+    "Danny Driess",
+    "Suraj Nair",
+    "Q. Vuong",
+    "Oier Mees",
+    "C. Finn",
+    "S. Levine"
    ],
-   "date": "2026-06-01",
-   "venue": "ICRA",
-   "why": "149 citations, among the most cited recent papers at the main robotics venues",
+   "date": "2025-01-16",
+   "venue": "RSS",
+   "why": "1068 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Vision-language-action models trained only on successful demonstrations generalize poorly and ignore objectives like safety or efficiency."
+     "text": "Simple per-dimension, per-timestep binning of continuous robot actions performs poorly for dexterous, high-frequency data in autoregressive VLA policies."
     },
     {
      "label": "Idea",
-     "text": "GRAPE aligns policies on trajectories using preference modeling from successes and failures, guided by vision-language keypoint constraints."
+     "text": "FAST, a compression-based tokenizer using the discrete cosine transform to turn action sequences into compact tokens, released as the universal FAST+ tokenizer."
     },
     {
      "label": "Result",
-     "text": "Success rates rise 51.79% in-domain and 58.20% on unseen tasks; collisions drop 37.44% and rollout length 11.15%."
+     "text": "FAST+ is trained on 1M real trajectories; with pi0 it scales to 10k hours of robot data, matches diffusion VLAs, and cuts training time up to 5 times."
     },
     {
      "label": "Why it matters",
-     "text": "Robot policy developers wanting controllable, generalizable manipulation policies aligned to custom objectives."
+     "text": "Teams training autoregressive robot policies that need dexterous, high-frequency control across varied action spaces."
     }
    ]
   },
@@ -276,56 +259,58 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing collaboration benchmarks test robots without real humans, use scripted partners, or ignore inference latency."
+     "text": "Existing human-robot collaboration benchmarks use human-free settings, scripted partners, or simplified setups, and ignore inference latency."
     },
     {
      "label": "Idea",
-     "text": "COOK-E offers five long-horizon kitchen tasks with an adaptive vision-language-model human partner and latency-aware metrics."
+     "text": "COOK-E, five long-horizon kitchen tasks with an adaptive VLM-driven human partner and metrics for completion, efficiency, human burden, and robot response."
     },
     {
      "label": "Result",
-     "text": "Human-robot teams perform worse than humans alone in simulation and reality, due to imprecise manipulation, weak planning, and high latency."
+     "text": "Frontier agents and VLA models were tested; on average human-robot teams perform worse than humans alone, due to imprecise manipulation, weak planning, and high latency."
     },
     {
      "label": "Why it matters",
-     "text": "Human-robot collaboration researchers and teams evaluating embodied agents before real deployment."
+     "text": "Researchers and companies evaluating embodied agents for real collaborative work alongside people."
     }
    ]
   },
   {
-   "id": "2509.26633",
-   "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
-   "url": "https://arxiv.org/abs/2509.26633",
+   "id": "2501.15830",
+   "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
+   "url": "https://arxiv.org/abs/2501.15830",
    "authors": [
-    "Lu-Jie Yang",
-    "Xiao-Yu Huang",
-    "Zhen Wu",
-    "Angjoo Kanazawa",
-    "Pieter Abbeel",
-    "Carmelo Sferrazza",
-    "C. K. Liu",
-    "Rocky Duan",
-    "Guan-Ya Shi"
+    "De-Lin Qu",
+    "Hao-Ming Song",
+    "Qi-Zhi Chen",
+    "Yuan-Qi Yao",
+    "Xin-Yi Ye",
+    "Yani Ding",
+    "Zhi-Gang Wang",
+    "Jia-Yuan Gu",
+    "Bin Zhao",
+    "Dong Wang",
+    "Xue-Long Li"
    ],
-   "date": "2025-09-30",
-   "venue": "ICRA",
-   "why": "280 citations, among the most cited recent papers at the main robotics venues",
+   "date": "2025-01-27",
+   "venue": "RSS",
+   "why": "816 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Retargeting human motion for humanoids creates artifacts and ignores human-object and human-environment interactions."
+     "text": "Robot foundation models lacked explicit spatial understanding, which the authors argue is key for manipulation."
     },
     {
      "label": "Idea",
-     "text": "OmniRetarget uses an interaction mesh to preserve spatial and contact relationships while generating kinematically feasible robot trajectories."
+     "text": "SpatialVLA adds Ego3D position encoding for 3D input and Adaptive Action Grids that discretize movement adaptively, allowing re-discretization for new robots."
     },
     {
      "label": "Result",
-     "text": "Over 8 hours of retargeted trajectories; simple RL policies achieve up to 30-second parkour and loco-manipulation on a Unitree G1."
+     "text": "Pretrained on 1.1 million real robot episodes; the abstract reports strong zero-shot, multi-task, and cross-robot adaptation results without specific numbers."
     },
     {
      "label": "Why it matters",
-     "text": "Humanoid robotics researchers training whole-body locomotion and manipulation from human demonstrations."
+     "text": "Robot learning researchers wanting generalist policies that transfer across robot embodiments and setups."
     }
    ]
   },
@@ -345,19 +330,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Training robot-use agents with binary success rewards is costly and cannot distinguish near-misses from no progress or verbose reasoning."
+     "text": "Training robot-use agents (reasoning models that control robots) with a binary success reward is costly and cannot distinguish near-misses from no progress or brief from long reasoning."
     },
     {
      "label": "Idea",
-     "text": "PEAR-Go splits demos into atomic tasks, discounts success for excess thinking, and drops finished-subtask context at inference."
+     "text": "PEAR-Go: Atomic-Task Training on short verifiable subtasks, a Thinking Allowance Reward that discounts overly long reasoning, and Action-aware Context Dropping at inference."
     },
     {
      "label": "Result",
-     "text": "Training cost cut over 80%, inference tokens cut 78% to 80%; LIBERO success rises 73.4% to 76.5%, RoboLab 20.4% to 26.8%."
+     "text": "On LIBERO, training cost drops over 80% and inference tokens 78%, with success rising from 73.4% to 76.5%; zero-shot RoboLab tokens drop 80% and success rises from 20.4% to 26.8%."
     },
     {
      "label": "Why it matters",
-     "text": "Developers of reasoning-model robot agents seeking cheaper training and lower inference cost."
+     "text": "Teams post-training general-purpose reasoning models as robot controllers under tight compute and token budgets."
     }
    ]
   }
