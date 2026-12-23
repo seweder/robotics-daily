@@ -59,12 +59,6 @@ DLR Robotics and Mechatronics | https://www.dlr.de/en/rm/jobs/students | Munich,
 Robotics and AI (AIR), TU Munich | https://www.ce.cit.tum.de/en/air/thesis-proposals/ | Munich, Germany
 Cyber-Physical Systems, TU Munich | https://www.ce.cit.tum.de/en/cps/open-student-theses/ | Munich, Germany | robots only
 Autonomous Vehicles, TU Munich | https://www.mos.ed.tum.de/en/avs/our-student-projects/ | Munich, Germany
-Intelligent Autonomous Systems, TU Darmstadt | https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics | Darmstadt, Germany
-PEARL Lab, TU Darmstadt | https://pearl-lab.com/theses/offered-topics/ | Darmstadt, Germany
-Autonomous Learning Robots, KIT | https://alr-kit.de/theses/ | Karlsruhe, Germany
-Humanoid Robots Lab, Uni Bonn | https://www.hrl.uni-bonn.de/theses | Bonn, Germany
-Autonomous Multi-Robots, TU Delft | https://autonomousrobots.nl/student-projects/ | Delft, Netherlands
-Intelligent Robotics, Aalto | https://irobotics.aalto.fi/master-thesis/ | Espoo, Finland
 
 # Conferences and journals for the paper of the day, found through Semantic Scholar.
 # Short name | Full name exactly as Semantic Scholar writes it ; other spelling
