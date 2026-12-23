@@ -1,11 +1,11 @@
 // The Jobs page: open positions collected by scripts/jobs.py, filtered in the browser.
 let jobs = null, shown = 25;
 const jobPrefs = store.get("jobs", {});
-for (const id of ["jobtype", "jobplace"]) if (id in jobPrefs) $(id).value = jobPrefs[id];
+for (const id of ["jobtype", "jobplace"]) if ([...$(id).options].some(o => o.value === jobPrefs[id])) $(id).value = jobPrefs[id];
 
 function matching() {
   const words = $("jobq").value.toLowerCase().split(/[\s,]+/).filter(Boolean), type = $("jobtype").value, place = $("jobplace").value;
-  return jobs.filter(j => (!type || j.type === type) && (!place || j.region === place || place === "eu" && j.region === "ch")
+  return jobs.filter(j => (!type || j.type.split(" ").includes(type)) && (!place || j.region === place || place === "eu" && j.region === "ch")
     && words.every(w => `${j.title} ${j.company} ${j.place}`.toLowerCase().includes(w)));
 }
 async function drawJobs() {
@@ -17,7 +17,7 @@ async function drawJobs() {
     <button class="star" data-job="${esc(j.url)}" aria-pressed="${!!saved[j.url]?.later}" aria-label="Read later: ${esc(j.title)}" title="Read later">${icon}</button></div>
     <h3><a href="${link(j.url)}" ${ext}>${esc(j.title)}</a></h3>
     <span class="meta">${j.date >= fresh ? "<b>New</b>, posted" : "Posted"} ${day(j.date, { day: "numeric", month: "short", year: "numeric" })}</span></li>`).join("")
-    || "<li>Nothing matches. Try another type or place, or fewer words.</li>";
+    || `<li>${$("jobtype").value === "thesis" && !jobs.some(j => j.type.includes("thesis")) ? "None of these companies advertises a thesis right now. Many only offer them on request or through universities." : "Nothing matches. Try another type or place, or fewer words."}</li>`;
   $("jobmore").hidden = all.length <= shown;
 }
 $("jobform").oninput = () => { shown = 25; store.set("jobs", { jobtype: $("jobtype").value, jobplace: $("jobplace").value }); if (jobs) drawJobs() };

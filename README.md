@@ -21,7 +21,7 @@ If a run fails because of rate limits at Semantic Scholar, request a free key th
   - Hugging Face Papers: community upvotes in the last week
   - arXiv cs.RO: new preprints whose authors report an award, an oral or an acceptance
 
-Each day stores five papers, at most two from the same conference or journal. The first is the paper of the day, the others appear with "Show me another". A paper of the day never repeats.
+Each day stores five papers. The first is the paper of the day, the others appear with "Show me another". A paper of the day never repeats.
 
 The Papers page can also search by keyword (OpenAlex) and add a paper by link (DataCite, OpenAlex, Crossref). Both run in the browser, need no key and use no AI. OpenAlex allows about 100 free searches a day.
 

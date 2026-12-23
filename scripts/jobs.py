@@ -19,7 +19,8 @@ SERVICES = [
     ("personio", r"()([\w-]+)\.jobs\.personio\.(?:de|com)"),
     ("smartrecruiters", r"(?:careers|jobs|api)\.smartrecruiters\.com/(?:v1/companies/)?()([\w-]+)"),
 ]
-STUDENT = re.compile(r"\bintern(s|ship|ships)?\b|praktik|thesis|working student|werkstudent|\bstudents?\b|co-?op\b|studienarbeit|bachelorarbeit|masterarbeit", re.I)
+THESIS = re.compile(r"\bthes[ie]s\b|(bachelor|master|studien|diplom|abschluss|semester)arbeit|semester project", re.I)
+INTERN = re.compile(r"\bintern(s|ship|ships)?\b|praktik|working student|werkstudent|\bstudents?\b|co-?op\b", re.I)
 TECH = re.compile(r"engineer|ingenieur|research|scientist|developer|entwickler|robot|software|hardware|mechatronic|mechanical|electrical|firmware|embedded|perception|"
                   r"controls?\b|learning|\bAI\b|\bML\b|autonomy|simulation|vision|sensor|prototyp|technician|teleop", re.I)
 OFFICE = re.compile(r"sales|account|recruit|talent|people|human resources|\bHR\b|marketing|financ|legal|counsel|payroll|tax\b|communications|customer|office|administrat|"
@@ -103,10 +104,11 @@ def positions(b, url, company):
         if "PERM" in (place or ""):  # legal notices, not real openings
             continue
         title, place, link = b.clean(title), b.clean(place), b.https(link)
-        student = bool(STUDENT.search(f"{title} {kind or ''}"))
-        if not title or not link or OFFICE.search(title) or not (student or TECH.search(title)):
+        about = f"{title} {kind or ''}"
+        types = [t for t, pattern in (("thesis", THESIS), ("intern", INTERN)) if pattern.search(about)]  # an ad can be both
+        if not title or not link or OFFICE.search(title) or not (types or TECH.search(title)):
             continue
-        out.append({"title": title, "url": link, "company": company, "place": place, "region": region(place), "type": "student" if student else "job", "date": day(posted)})
+        out.append({"title": title, "url": link, "company": company, "place": place, "region": region(place), "type": " ".join(types) or "job", "date": day(posted)})
     return out
 
 
@@ -119,7 +121,7 @@ def collect(b):
         try:
             got = positions(b, s["url"], s["name"])
             b.STATUS["jobs"].append({**state, "ok": True, "recent": len(got)})
-            b.log(f"jobs: {s['name']}: {len(got)}, {sum(j['type'] == 'student' for j in got)} for students")
+            b.log(f"jobs: {s['name']}: {len(got)}, {sum('intern' in j['type'] for j in got)} internships, {sum('thesis' in j['type'] for j in got)} theses")
         except Exception as e:
             got = [j for j in old if j["company"] == s["name"]]  # keep the last known list for now
             why = "it no longer has a job list at this address" if getattr(e, "code", None) == 404 else b.reason(e)

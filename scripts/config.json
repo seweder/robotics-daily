@@ -2,7 +2,6 @@
   "news_per_day": 8,
   "news_per_source": 2,
   "papers_per_day": 5,
-  "papers_per_venue": 2,
   "llm": {
     "base_url": "https://inference.verda.com/v1",
     "model": "deepseek-4-1-flash-1214"

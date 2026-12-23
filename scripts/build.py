@@ -439,16 +439,13 @@ def collect_papers(seen):
     proven = sorted(pools["semanticscholar"], key=lambda p: -p["score"])
     # Alternate established and brand-new papers; which kind leads flips each day.
     lanes = [proven, fresh] if TODAY.toordinal() % 2 else [fresh, proven]
-    out, used, per = [], set(seen), {}
+    out, used = [], set(seen)
     while any(lanes) and len(out) < CFG["papers_per_day"]:
         for lane in lanes:
             while lane:
                 p = lane.pop(0)
                 url = f"https://arxiv.org/abs/{p['arxiv']}" if p.get("arxiv") else https("https://doi.org/" + p["doi"]) if p.get("doi") else https(p.get("link"))
-                if p["venue"] != "arXiv" and per.get(p["venue"], 0) >= CFG["papers_per_venue"]:
-                    continue
                 if key(p["title"]) not in used and url and len(p["abstract"]) > 200:
-                    per[p["venue"]] = per.get(p["venue"], 0) + 1
                     used.add(key(p["title"]))
                     out.append({**p, "url": url})
                     break

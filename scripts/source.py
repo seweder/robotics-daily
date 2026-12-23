@@ -68,8 +68,8 @@ def check_jobs(url, name):
         if isinstance(e, ValueError):
             raise Refused("no readable job list was found on this page. Open one of the company's job ads and enter that address instead.")
         raise Refused(f"{b.reason(e)}. " + ("Check the address for typing mistakes." if code == 404 else "This cannot be changed from here." if code in (401, 403) else "Try again later."))
-    n = sum(j["type"] == "student" for j in got)
-    return f"{name} | {url}", {"name": name, "url": b.https(url) or "https://" + url, "ok": True, "recent": len(got)}, f"{len(got)} technical position{'' if len(got) == 1 else 's'}, {n} for students."
+    n = sum(j["type"] != "job" for j in got)
+    return f"{name} | {url}", {"name": name, "url": b.https(url) or "https://" + url, "ok": True, "recent": len(got)}, f"{len(got)} technical position{'' if len(got) == 1 else 's'}, {n} internship{'' if n == 1 else 's'} or theses."
 
 
 def check_papers(venue, name):
