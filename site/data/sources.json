@@ -60,13 +60,13 @@
   {
    "name": "ICRA",
    "ok": true,
-   "recent": 234,
+   "recent": 226,
    "why": "no papers found, check the full name"
   },
   {
    "name": "IROS",
    "ok": true,
-   "recent": 159,
+   "recent": 149,
    "why": "no papers found, check the full name"
   },
   {
@@ -78,31 +78,61 @@
   {
    "name": "CoRL",
    "ok": true,
-   "recent": 2,
+   "recent": 77,
    "why": "no papers found, check the full name"
   },
   {
    "name": "T-RO",
    "ok": true,
-   "recent": 111,
+   "recent": 107,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 225,
+   "recent": 210,
    "why": "no papers found, check the full name"
   },
   {
    "name": "Science Robotics",
    "ok": true,
-   "recent": 80,
+   "recent": 76,
    "why": "no papers found, check the full name"
   },
   {
    "name": "IJRR",
    "ok": true,
-   "recent": 15,
+   "recent": 13,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "Humanoids",
+   "ok": true,
+   "recent": 6,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "RoboSoft",
+   "ok": true,
+   "recent": 1,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "HRI",
+   "ok": true,
+   "recent": 25,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "Journal of Field Robotics",
+   "ok": true,
+   "recent": 2,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "Nature Machine Intelligence",
+   "ok": true,
+   "recent": 12,
    "why": "no papers found, check the full name"
   }
  ],
@@ -237,7 +267,7 @@
    "name": "Waymo",
    "url": "https://boards.greenhouse.io/waymo",
    "ok": true,
-   "recent": 173
+   "recent": 172
   }
  ]
 }
