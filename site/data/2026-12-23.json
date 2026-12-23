@@ -1,29 +1,8 @@
 {
  "date": "2026-12-23",
- "built": "2026-12-23T16:05+00:00",
+ "built": "2026-12-23T16:09+00:00",
  "ai": false,
  "news": [
-  {
-   "title": "EU adopts around 800 harmonized machinery standards ahead of new regulations",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/eu-adopts-around-800-harmonized-machinery-standards-ahead-of-new-regulations/109371/",
-   "source": "Robotics & Automation News",
-   "date": "2026-12-23",
-   "summary": "The European Commission has adopted an implementing decision covering around 800 harmonized standards to help manufacturers meet the safety requirements of the European Union’s new Machinery Regulation. The decision was adopted on December…"
-  },
-  {
-   "title": "Munters to sell foodtech business to farm automation specialist Big Dutchman for SEK 2.7 billion",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/munters-to-sell-foodtech-business-to-farm-automation-specialist-big-dutchman-for-sek-2-7-billion/109370/",
-   "source": "Robotics & Automation News",
-   "date": "2026-12-23",
-   "summary": "Swedish climate control technology company Munters has signed a binding agreement to sell its foodtech business, operating under the Speria brand, to German farm automation specialist Big Dutchman at an enterprise value of SEK 2.7 billion…"
-  },
-  {
-   "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
-   "source": "Robotics & Automation News",
-   "date": "2026-12-23",
-   "summary": "What was once a distant dream of fully automated operations through lights-out manufacturing is fast becoming a viable option. But connected systems, autonomous decision-making and trusted data are pivotal to turning out the factory…"
-  },
   {
    "title": "The Top 5 Robotics Stories of 2026",
    "url": "https://spectrum.ieee.org/top-robots-stories-2026",
@@ -39,11 +18,32 @@
    "summary": "Thank you to everyone who sent in, or suggested, robot videos to celebrate the holidays. From a mini gingerbread to a dancing humanoid, share in the spirit of the season."
   },
   {
+   "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "What was once a distant dream of fully automated operations through lights-out manufacturing is fast becoming a viable option. But connected systems, autonomous decision-making and trusted data are pivotal to turning out the factory…"
+  },
+  {
    "title": "Robots in society, business and culture: December 2026",
    "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
    "source": "Robohub",
    "date": "2026-12-22",
    "summary": "Image taken from π₁: Expanding the Horizon of Physical Autonomy. By Emmet Cole In our monthly series, we showcase a selection of robotics stories from society, business, research and culture, as we track the field’s ongoing journey from…"
+  },
+  {
+   "title": "Interview: How Ras Al Khaimah is preparing for autonomous transport",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-how-ras-al-khaimah-is-preparing-for-autonomous-transport/109312/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "Ras Al Khaimah, one of the seven emirates of the United Arab Emirates, is exploring how autonomous vehicles could become part of its public transport network, beginning with controlled operations in waterfront communities. In October 2025…"
+  },
+  {
+   "title": "Interview: NODAL founder on bringing markerless motion capture into the workplace for robot training",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-nodal-founder-on-bringing-markerless-motion-capture-into-the-workplace-for-robot-training/109346/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "Training a humanoid robot to carry out practical work requires more than teaching it to recognize objects or understand spoken instructions. Developers also need data on how people move their bodies and hands when they perform tasks in…"
   }
  ],
  "papers": [
@@ -66,8 +66,8 @@
     "Shu Jiang"
    ],
    "date": "2025-03-09",
-   "venue": "IEEE/RJS International Conference on Intelligent RObots and Systems",
-   "why": "674 citations since 2025-03",
+   "venue": "IROS",
+   "why": "674 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "",
@@ -131,8 +131,8 @@
     "C. K. Liu"
    ],
    "date": "2025-10-02",
-   "venue": "IEEE International Conference on Robotics and Automation",
-   "why": "326 citations since 2025-10",
+   "venue": "ICRA",
+   "why": "326 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "",
@@ -201,8 +201,8 @@
     "Hua-Xiu Yao"
    ],
    "date": "2026-06-01",
-   "venue": "IEEE International Conference on Robotics and Automation",
-   "why": "149 citations since 2026-06",
+   "venue": "ICRA",
+   "why": "149 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "",
@@ -270,8 +270,8 @@
     "Guan-Ya Shi"
    ],
    "date": "2025-09-30",
-   "venue": "IEEE International Conference on Robotics and Automation",
-   "why": "280 citations since 2025-09",
+   "venue": "ICRA",
+   "why": "280 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "",
