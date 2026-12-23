@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "built": "2026-12-23T18:04+00:00",
+ "built": "2026-12-23T18:10+00:00",
  "ai": true,
  "news": [
   {
@@ -8,7 +8,7 @@
    "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
    "source": "Tech Xplore",
    "date": "2026-12-23",
-   "summary": "University of Michigan engineers built robot skin that detects the weight of a single Post-it note and adjusts grip force as a glass fills. It could give robots finer touch and force control."
+   "summary": "University of Michigan engineers built robot skin that senses the weight of a single Post-it note and adjusts grip force as a glass fills. This could enable robots to handle delicate and changing loads."
   },
   {
    "title": "Wing completes more than one million US drone deliveries in 2026",
@@ -22,28 +22,28 @@
    "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
    "source": "IEEE Spectrum",
    "date": "2026-12-16",
-   "summary": "Hong Kong and Kinetix researchers built a humanoid that plays table tennis using only onboard cameras, with sub-20-millisecond perception-to-action latency. It avoids costly motion capture rooms, which could cut humanoid deployment costs."
+   "summary": "University of Hong Kong and Kinetix researchers built SMASH, a humanoid that plays table tennis using only onboard cameras, with sub-20-millisecond perception-to-action latency. It avoids costly motion capture rooms, potentially cutting humanoid deployment costs."
   },
   {
    "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
    "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
    "source": "Tech Xplore",
    "date": "2026-12-19",
-   "summary": "Northwestern researchers made artificial muscles from liquid electrodes in silicone tubes, 3D printed in varied shapes and sizes. The simplified method allows customizable actuators for robots such as underwater fish-fin designs."
+   "summary": "Northwestern researchers created artificial muscles from transparent liquid-filled silicone tubes that can be 3D printed in many shapes. The simplified method lets robots, such as fish-finned underwater robots, be tailored to their environments."
   },
   {
    "title": "New artificial muscles could finally give robots a human touch",
    "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
    "source": "New Atlas",
    "date": "2026-12-18",
-   "summary": "Scientists developed artificial muscles that sense and regulate their own contractions. This could let robots perform delicate, coordinated movements, though the report gives few technical details."
+   "summary": "Scientists developed artificial muscles that sense and regulate their own contractions, from University of Pennsylvania work. This could give robots delicate, coordinated movement."
   },
   {
    "title": "Scientists give robots glowing skin that lights up with every move",
    "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
    "source": "ScienceDaily",
    "date": "2026-12-15",
-   "summary": "Researchers created flexible fibers that make soft robots glow as they move, enabling motion tracking without batteries or complex electronics. Applications include wearable tech, artificial skin, and medical or rescue robots."
+   "summary": "Researchers made flexible fibers that make soft robots glow as they move, allowing motion tracking without batteries or complex electronics. Applications include wearables, artificial skin, and medical or rescue robots."
   }
  ],
  "papers": [
@@ -71,19 +71,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Prior safety tests for embodied AI check robot motion and physical limits, not whether actions actually harm people, and ignore task and environment context."
+     "text": "Existing embodied AI safety tests are machine-centric, checking robot motion and physical limits, but physical compliance does not guarantee humans are actually safe."
     },
     {
      "label": "Idea",
-     "text": "A benchmark that generates hazardous worlds from safety concepts, then tests models on paired hazardous and safe tasks with adaptive red teaming."
+     "text": "A benchmark generating hazardous scenarios from safety concepts, with 21.6K hazardous and safe task pairs and a self-evolving red teaming module that probes model-specific weaknesses."
     },
     {
      "label": "Result",
-     "text": "21.6K task pairs, 9 risk categories, 6 task dimensions; evaluating 23 models from 4 families showed widespread human-centric safety gaps."
+     "text": "Covers 9 risk categories and 6 task dimensions; evaluating 23 models from 4 families found widespread human-centric safety deficiencies."
     },
     {
      "label": "Why it matters",
-     "text": "Robot safety researchers and deployers who need to check whether policies harm people before real-world use."
+     "text": "Robotics teams and safety evaluators preparing embodied agents for real-world deployment near people."
     }
    ]
   },
@@ -111,19 +111,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "No physics-based benchmark measured whether agents can turn abstract goals into visual 3D robot actions, including rule discovery and emergencies."
+     "text": "It was unclear how well agents execute abstract goals through visual interaction in physics-based 3D environments, especially under different control interfaces."
     },
     {
      "label": "Idea",
-     "text": "A 3D benchmark with standard and abstract prompts, plus a high-level cognitive track and a native low-level control track across simulated robots."
+     "text": "A benchmark of 12 scenes, 5 domains and 48 tasks with standard and abstract prompts, split into a High-Level cognitive track and a Native low-level robot control track."
     },
     {
      "label": "Result",
-     "text": "Top agent solved 45.8% of variants (44/96) versus 88.1% for humans (846/960); emergencies mostly unsolved (4/240); native track solvability confirmed 48/48."
+     "text": "Top agent solved 45.8% of variants (44/96) versus 88.1% for humans (846/960); emergencies mostly unsolved (4/240); Native track solvability confirmed 48/48."
     },
     {
      "label": "Why it matters",
-     "text": "Agent and robot-learning researchers comparing reasoning-driven control against low-level visuomotor policies."
+     "text": "Researchers benchmarking embodied agents on planning, memory and low-level visuomotor control."
     }
    ]
   },
@@ -151,19 +151,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing human-robot collaboration benchmarks use human-free settings, scripted partners, or simplified setups, and ignore inference latency."
+     "text": "Embodied policy benchmarks test manipulation and planning without real humans, use scripted partners, and ignore inference latency, so real collaboration ability is unknown."
     },
     {
      "label": "Idea",
-     "text": "Five long-horizon kitchen tasks with an adaptive VLM-driven human partner, measuring completion, efficiency, human burden, and robot response."
+     "text": "Five long-horizon kitchen tasks with an adaptive VLM-driven human partner, plus metrics for completion, team efficiency, human burden and robot response."
     },
     {
      "label": "Result",
-     "text": "Human-robot teams performed worse than humans alone in simulation and reality, due to imprecise manipulation, weak planning, and high latency."
+     "text": "Human-robot teams performed worse than humans alone in simulation and reality, due to imprecise manipulation, weak planning and high latency."
     },
     {
      "label": "Why it matters",
-     "text": "Teams building generalist embodied agents or VLA models for shared workspaces with real people."
+     "text": "Teams developing generalist embodied agents or VLA models for shared human workspaces."
     }
    ]
   },
@@ -183,19 +183,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Training robot-use agents with a binary success reward is costly and cannot distinguish near-misses from no progress, or brief from long reasoning."
+     "text": "Training robot-use agents with a binary success reward is costly and cannot distinguish near-miss failures from no progress, or brief from long reasoning."
     },
     {
      "label": "Idea",
-     "text": "Split demos into short verifiable atomic tasks, discount success for excessive thinking, and drop finished subtask context at inference."
+     "text": "Split demonstrations into short verifiable atomic tasks, discount success for thinking beyond a per-turn allowance, and drop finished subtask context at inference."
     },
     {
      "label": "Result",
-     "text": "Over 80% lower training cost, 78% fewer inference tokens, success up from 73.4% to 76.5% on LIBERO; zero-shot RoboLab 20.4% to 26.8%."
+     "text": "Over 80% lower training cost and 78% lower inference tokens on LIBERO, success 73.4% to 76.5%; RoboLab tokens down 80%, success 20.4% to 26.8%."
     },
     {
      "label": "Why it matters",
-     "text": "Engineers post-training VLM-based robot agents who want lower compute and token costs."
+     "text": "Engineers post-training VLM-based robot-use agents who want lower compute and token costs."
     }
    ]
   },
@@ -216,19 +216,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Synchronous VLM robot loops make the robot wait for each decoded command, breaking motion continuity, and controllers stop at intermediate targets."
+     "text": "Synchronous VLM robot-use loops make the robot wait for each decoded command, breaking motion continuity, and controllers may stop at intermediate targets."
     },
     {
      "label": "Idea",
-     "text": "The VLM forecasts the next command while the robot moves; new observations correct the forecast, and motion blending switches targets early."
+     "text": "An asynchronous framework where the VLM forecasts the next command during execution, corrects it with new observations via speculative decoding, and blends motions."
     },
     {
      "label": "Result",
-     "text": "Faster, smoother execution on LIBERO, LIBERO-Plus, and LIBERO-PRO with comparable success rates; no exact numbers given."
+     "text": "Faster and smoother execution on LIBERO, LIBERO-Plus and LIBERO-PRO with comparable success rates."
     },
     {
      "label": "Why it matters",
-     "text": "Developers of native robot-use agents who need responsive, smooth control from slow vision-language models."
+     "text": "Developers of native VLM robot-use agents needing smoother, higher-frequency control."
     }
    ]
   },
@@ -248,19 +248,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Real-world robot trial and error is expensive, so robots get little experience; simulated trials are hard to make realistic enough to transfer."
+     "text": "Real-world trial and error is expensive, limiting how much experience robots can gather before acting on real hardware."
     },
     {
      "label": "Idea",
-     "text": "A vision-language agent builds a 3D scene in simulation, physics produces proxy videos, and a video diffusion renderer makes them photorealistic."
+     "text": "A real-to-sim-to-real loop: a vision-language agent builds a 3D scene in code, physics simulation yields proxy videos, and a video diffusion renderer makes them photorealistic."
     },
     {
      "label": "Result",
-     "text": "Beat four baselines on six rollout metrics; interaction-aware proxy cut LPIPS 10.4%; simulation record cut action segments 62.0% and execution time 39.7%."
+     "text": "Beat four baselines on six rollout metrics; interaction-aware proxy cut LPIPS by 10.4%; simulation record reduced real action segments 62.0% and execution time 39.7%."
     },
     {
      "label": "Why it matters",
-     "text": "Manipulation researchers and engineers wanting cheap simulated experience that improves real robot policies."
+     "text": "Manipulation researchers who want cheap simulated experience to improve real robot policies."
     }
    ]
   },
@@ -287,19 +287,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "World-action models need large video generators, making training expensive and inference slow because they synthesize future frames iteratively."
+     "text": "World-action models need large video generators, making training costly and inference slow because they synthesize future video iteratively."
     },
     {
      "label": "Idea",
-     "text": "Train a small latent gateway into a frozen video world model, then learn actions from its latent states without generating any video."
+     "text": "Train a small latent gateway through a frozen video world model's generator, then let a lightweight action expert act on those latent states without generating video."
     },
     {
      "label": "Result",
-     "text": "88.1% on LIBERO-Plus perturbations, 99.1% LIBERO, 90.8% RoboTwin 2.0; 9B model beats 16B base with 2.7x fewer FLOPs and up to 5x lower latency; 81.0% real-world success."
+     "text": "88.1% on LIBERO-Plus, 99.1% on LIBERO, 90.8% on RoboTwin 2.0; 9B parameters beat a 16B base with 2.7x fewer FLOPs and up to 5x lower latency; 81.0% real-world success."
     },
     {
      "label": "Why it matters",
-     "text": "Robot policy researchers seeking strong manipulation performance without the cost of full video generation."
+     "text": "Robot learning teams seeking efficient policies that reuse video foundation model priors."
     }
    ]
   },
@@ -321,19 +321,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Recent world-action models rely on multi-billion-parameter pretrained backbones, too slow for high-frequency closed-loop control on consumer GPUs."
+     "text": "Robot-use agents generalize but run slowly, while world-action models rely on multi-billion-parameter pretrained backbones too slow for high-frequency control on consumer GPUs."
     },
     {
      "label": "Idea",
-     "text": "A minimal latent flow-matching world-action model trained from scratch on compact frozen visual features, with a language-blind inverse dynamics model and rolling horizons."
+     "text": "A minimal latent flow-matching world-action model trained from scratch on frozen compact visual features, with rolling near and far horizon slots and a language-blind inverse dynamics model."
     },
     {
      "label": "Result",
-     "text": "78.7% on RoboTwin 2.0 C2R; 0.85B model reaches 80.7% on paraphrased LIBERO; 55M memory model 66.4% on hidden-cue tasks versus 21.0%; 15-30 Hz on one RTX 4090."
+     "text": "78.7% on RoboTwin 2.0 C2R; 0.85B model reaches 80.7% on paraphrased LIBERO; 55M world model gets 66.4% on MIKASA-Robo-VLA versus 21.0% baseline; 15-30 Hz on one RTX 4090."
     },
     {
      "label": "Why it matters",
-     "text": "Engineers deploying fast, domain-specific manipulation policies on modest hardware."
+     "text": "Engineers deploying fast closed-loop manipulation policies on modest hardware."
     }
    ]
   }
