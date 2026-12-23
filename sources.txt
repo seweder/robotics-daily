@@ -1,0 +1,31 @@
+# Sources for Robotics Daily
+#
+# One source per line:   Name | Address
+#   The address can be the RSS feed or the normal website. The job looks for the feed itself.
+#   Add   | robots only   for sites that also cover other topics.
+#   Put # in front of a line to pause a source. Delete the line to remove it.
+#
+# Press "Commit changes" to save. The site updates about two minutes later.
+
+[News]
+IEEE Spectrum | https://spectrum.ieee.org/feeds/topic/robotics.rss
+Tech Xplore | https://techxplore.com/rss-feed/robotics-news/
+New Atlas | https://newatlas.com/robotics/index.rss
+Humanoid Robotics Technology | https://humanoidroboticstechnology.com/feed/
+TechCrunch | https://techcrunch.com/category/robotics/feed/
+MIT News | https://news.mit.edu/topic/mitrobotics-rss.xml
+Robohub | https://robohub.org/feed/
+ScienceDaily | https://www.sciencedaily.com/rss/computers_math/robotics.xml | robots only
+Robotics & Automation News | https://roboticsandautomationnews.com/feed/ | robots only
+
+# Conferences and journals, searched through Semantic Scholar.
+# Short name | Full name exactly as Semantic Scholar writes it
+[Papers]
+ICRA | IEEE International Conference on Robotics and Automation
+IROS | IEEE/RJS International Conference on Intelligent RObots and Systems
+RSS | Robotics: Science and Systems
+CoRL | Conference on Robot Learning
+T-RO | IEEE Transactions on robotics
+RA-L | IEEE Robotics and Automation Letters
+Science Robotics | Science Robotics
+IJRR | The international journal of robotics research

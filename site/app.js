@@ -83,6 +83,17 @@ function drawArchive() {
     ${q ? `<ul>${d.news.map(n => `<li><a href="${link(n.url)}" ${ext}>${esc(n.title)}</a> <span class="meta">${esc(n.source)}</span></li>`).join("")}</ul>` : `<span class="meta">${d.news.length} headlines</span>`}</li>`).join("") || "<li>No edition matches.</li>";
 }
 
+$("sources").ontoggle = async () => {
+  if (!$("sources").open || $("srcs").childElementCount) return;
+  const edit = `<p><a class="btn" href="https://github.com/seweder/robotics-daily/edit/main/sources.txt" ${ext}>Edit sources</a></p>
+    <p class="meta">Opens the list on GitHub. Only the owner can save changes. The site updates about two minutes later.</p>`;
+  try {
+    const s = await load("sources");
+    const row = x => `<li><span>${x.url ? `<a href="${link(x.url)}" ${ext}>${esc(x.name)}</a>` : esc(x.name)}</span>
+      <span class="meta${x.ok ? "" : " bad"}">${x.ok ? (x.url ? `${x.recent} recent article${x.recent === 1 ? "" : "s"}` : `${x.recent} papers`) : "Not working: " + esc(x.why)}</span></li>`;
+    $("srcs").innerHTML = `<div class="cols"><div><h3>News</h3><ul>${s.news.map(row).join("")}</ul></div><div><h3>Conferences and journals</h3><ul>${s.papers.map(row).join("")}</ul></div></div>${edit}<p class="meta">Last checked on ${day(s.checked)}.</p>`;
+  } catch { $("srcs").innerHTML = edit }
+};
 $("find").oninput = drawArchive;
 $("archive").oninput = $("paper").oninput = e => {
   const { id, k } = e.target.dataset; if (!id) return;

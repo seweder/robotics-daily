@@ -22,14 +22,34 @@ import xml.etree.ElementTree as ET
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 CFG = json.loads((ROOT / "scripts" / "config.json").read_text())
+
+
+def read_sources(text):
+    """Parse sources.txt: 'Name | Address | robots only' lines under [News] and [Papers]."""
+    out, section = {"news": [], "papers": []}, None
+    for line in text.splitlines():
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("["):
+            section = "papers" if "paper" in line.lower() else "news"
+            continue
+        parts = [p.strip() for p in line.split("|")]
+        if section and len(parts) > 1 and parts[0] and parts[1]:
+            out[section].append({"name": parts[0], "url": parts[1], "filter": len(parts) > 2 and "robot" in parts[2].lower()})
+        else:
+            print(f"::warning::sources.txt: could not read this line: {line}", file=sys.stderr)
+    return out
+
+
+SOURCES = read_sources((ROOT / "sources.txt").read_text())
+STATUS = {"news": [], "papers": []}
 NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = NOW.date()
 ROBOT = re.compile(r"\brobot|humanoid|quadruped|\bgrasp|legged|manipulator|dexterous|sim-to-real|vision-language-action|\bVLA\b", re.I)
 VENUE = re.compile(r"\b(ICRA|IROS|CoRL|RSS|Humanoids|RoboSoft|RA-L|T-RO|TRO|IJRR|Science Robotics)\b(?:\s*'?(20\d\d))?")
 
 
-SHORT = [("Intelligent RObots and Systems", "IROS"), ("Conference on Robotics and Automation", "ICRA"), ("Science and Systems", "RSS"),
-         ("Conference on Robot Learning", "CoRL"), ("Transactions on robotics", "T-RO"), ("Automation Letters", "RA-L"), ("journal of robotics research", "IJRR")]
 TOPIC = re.compile(ROBOT.pattern + r"|\bdrones?\b|autonomous|exoskeleton|cobot", re.I)
 
 
@@ -76,7 +96,7 @@ def key(title):
 
 
 def short_venue(name):
-    return next((s for full, s in SHORT if full.lower() in name.lower()), name)
+    return next((s["name"] for s in SOURCES["papers"] if s["url"].lower() == name.lower()), name)
 
 
 def sentences(text):
@@ -104,29 +124,73 @@ def history():
 
 # ---------- news ----------
 
-def parse_feed(raw, name):
-    for it in ET.fromstring(raw.strip()).iter("item"):
-        title, link = clean(it.findtext("title")), https(it.findtext("link"))
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def parse_date(text):
+    try:
+        when = email.utils.parsedate_to_datetime(text)
+    except (TypeError, ValueError):
         try:
-            when = email.utils.parsedate_to_datetime(it.findtext("pubDate"))
-            when = when if when.tzinfo else when.replace(tzinfo=dt.timezone.utc)
-        except (TypeError, ValueError):
-            continue
-        if title and link:
-            body = it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded") or it.findtext("description")
-            yield {"title": title, "url": link, "source": name, "when": when, "text": clean(body)[:2500],
-                   "blurb": clean(it.findtext("description"))}
+            when = dt.datetime.fromisoformat((text or "").strip().replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    return when if when.tzinfo else when.replace(tzinfo=dt.timezone.utc)
+
+
+def parse_feed(raw, name):
+    root = ET.fromstring(raw.strip())
+    for it in root.iter("item"):
+        yield make_item(name, it.findtext("title"), it.findtext("link"), it.findtext("pubDate"), it.findtext("description"),
+                        it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded"))
+    for it in root.iter(ATOM + "entry"):
+        href = next((l.get("href") for l in it.iter(ATOM + "link") if l.get("rel", "alternate") == "alternate"), "")
+        yield make_item(name, it.findtext(ATOM + "title"), href, it.findtext(ATOM + "published") or it.findtext(ATOM + "updated"),
+                        it.findtext(ATOM + "summary"), it.findtext(ATOM + "content"))
+
+
+def make_item(name, title, link, date, blurb, body):
+    title, link, when = clean(title), https(link), parse_date(date)
+    if title and link and when:
+        return {"title": title, "url": link, "source": name, "when": when, "text": clean(body or blurb)[:2500], "blurb": clean(blurb or body)}
+
+
+def read_feed(url, name):
+    """Read a feed. If the address is a normal web page, follow the feed it advertises."""
+    if not re.match(r"https?://", url):
+        url = "https://" + url
+    raw = get(url, tries=2)
+    if re.search(rb"<html|<!doctype html", raw[:2000], re.I):
+        for tag in re.findall(r"<link\b[^>]*>", raw.decode("utf-8", "replace"), re.I):
+            href = re.search(r"""href=["']([^"']+)""", tag, re.I)
+            if href and re.search(r"application/(rss|atom)\+xml", tag, re.I) and "comments" not in tag.lower():
+                raw = get(urllib.parse.urljoin(url, html.unescape(href[1])), tries=2)
+                break
+        else:
+            raise ValueError("this page has no RSS feed")
+    try:
+        return [i for i in parse_feed(raw, name) if i]
+    except ET.ParseError:
+        raise ValueError("this address is not a readable feed")
 
 
 def collect_news(seen):
     items = []
-    for f in CFG["feeds"]:
+    for f in SOURCES["news"]:
+        state = {"name": f["name"], "url": https(f["url"]) or "https://" + f["url"]}
         try:
-            got = [i for i in parse_feed(get(f["url"], tries=2), f["name"]) if not f.get("filter") or TOPIC.search(i["title"] + " " + i["blurb"])]
-            log(f"news: {f['name']}: {len(got)} items")
+            got = read_feed(f["url"], f["name"])
+            if f["filter"]:
+                got = [i for i in got if TOPIC.search(i["title"] + " " + i["blurb"])]
+            fresh = sum(NOW - i["when"] <= dt.timedelta(days=CFG["news_max_age_days"]) for i in got)
+            log(f"news: {f['name']}: {len(got)} items, {fresh} recent")
+            STATUS["news"].append({**state, "ok": True, "recent": fresh})
             items += got
         except Exception as e:
             log(f"::warning::news feed {f['name']} failed: {e}")
+            code = getattr(e, "code", None)
+            why = "blocks automatic reading" if code in (401, 403) else "address not found" if code == 404 else str(e) if isinstance(e, ValueError) else "not reachable"
+            STATUS["news"].append({**state, "ok": False, "why": why})
     items.sort(key=lambda i: i["when"], reverse=True)
     pool, used, per = [], set(seen), {}
     for i in items:
@@ -175,7 +239,7 @@ def select_news(pool):
             return limited(best)
         except Exception as e:
             log(f"::warning::news selection failed, using the plain mix: {e}")
-    rank, turn = {f["name"]: n for n, f in enumerate(CFG["feeds"])}, {}
+    rank, turn = {f["name"]: n for n, f in enumerate(SOURCES["news"])}, {}
     for i in pool:
         turn[i["source"]] = i["turn"] = turn.get(i["source"], 0) + 1
     return limited(sorted(pool, key=lambda i: (i["turn"], rank[i["source"]])))
@@ -224,13 +288,17 @@ def from_arxiv():
 def from_semantic_scholar():
     """Most cited papers of the last two years at the main robotics venues."""
     q = urllib.parse.urlencode({
-        "query": "robot | robotic | humanoid | manipulation | locomotion", "venue": ",".join(CFG["venues"]),
+        "query": "robot | robotic | humanoid | manipulation | locomotion", "venue": ",".join(s["url"] for s in SOURCES["papers"]),
         "publicationDateOrYear": f"{TODAY - dt.timedelta(days=730)}:", "sort": "citationCount:desc",
         "fields": "title,abstract,venue,publicationDate,citationCount,externalIds,authors,url"})
     head = {"x-api-key": os.environ["S2_API_KEY"]} if os.environ.get("S2_API_KEY") else {}
     raw = json.loads(get("https://api.semanticscholar.org/graph/v1/paper/search/bulk?" + q, head, tries=6))
+    rows = raw.get("data") or []
+    for s in SOURCES["papers"]:
+        n = sum((p.get("venue") or "").lower() == s["url"].lower() for p in rows)
+        STATUS["papers"].append({"name": s["name"], "ok": n > 0, "recent": n, "why": "no papers found, check the full name"})
     out = []
-    for p in raw.get("data") or []:
+    for p in rows:
         cites, ids = p.get("citationCount") or 0, p.get("externalIds") or {}
         if not p.get("abstract") or not p.get("publicationDate") or cites < 3:
             continue
@@ -342,6 +410,9 @@ def main():
         "news": [{"title": n["title"], "url": n["url"], "source": n["source"], "date": n["when"].date().isoformat(), "summary": n["summary"]} for n in news],
         "papers": [{"id": p.get("arxiv") or p.get("doi") or key(p["title"])[:60], "title": p["title"], "url": p["url"], "authors": p["authors"][:12],
                     "date": p["date"], "venue": p["venue"], "why": p["why"], "bullets": p["bullets"]} for p in papers]}
+    if not STATUS["papers"]:
+        STATUS["papers"] = [{"name": s["name"], "ok": False, "why": "Semantic Scholar did not answer"} for s in SOURCES["papers"]]
+    (DATA / "sources.json").write_text(json.dumps({"checked": str(TODAY), **STATUS}, ensure_ascii=False, indent=1))
     (DATA / f"{TODAY}.json").write_text(json.dumps(edition, ensure_ascii=False, indent=1))
     index = []
     for f in sorted(DATA.glob("20*.json"), reverse=True):

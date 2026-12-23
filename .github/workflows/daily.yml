@@ -23,8 +23,8 @@ jobs:
         with:
           ref: main
       - name: Build today's edition
-        # A push only redeploys the site, unless there is no edition yet.
-        if: github.event_name != 'push' || hashFiles('site/data/index.json') == ''
+        # A push only redeploys the site, unless the source list changed or there is no edition yet.
+        if: github.event_name != 'push' || hashFiles('site/data/index.json') == '' || contains(toJSON(github.event.commits.*.modified), 'sources.txt')
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}

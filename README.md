@@ -13,7 +13,8 @@ If a run fails because of rate limits at Semantic Scholar, request a free key th
 
 ## Where the content comes from
 
-- **News:** the RSS feeds in `scripts/config.json`. Add or remove feeds there. Their order sets the priority, and `"filter": true` keeps only items that mention robots. Roundups, interviews and similar are dropped by rule. With a key, the model then scores the rest against `news_focus`, and only items with at least `news_min_score` appear. Edit `news_focus` to change what counts as interesting.
+- **Sources:** all news sites, conferences and journals are listed in `sources.txt`. Edit it on GitHub, or use "Edit sources" at the bottom of the News page, which also shows what is working.
+- **News:** RSS feeds. Roundups, interviews and similar are dropped by rule. With a key, the model then scores the rest against `news_focus`, and only items with at least `news_min_score` appear. Edit `news_focus` to change what counts as interesting.
 - **Papers:** three sources, mixed so that established and brand-new work alternate:
   - Semantic Scholar: citations per month over the last two years at ICRA, IROS, RSS, CoRL, T-RO, RA-L, Science Robotics and IJRR
   - Hugging Face Papers: community upvotes in the last week
@@ -26,7 +27,8 @@ The Papers page can also search by keyword (OpenAlex) and add a paper by link (D
 ## Files
 
 - `scripts/build.py` builds an edition (Python standard library only)
-- `scripts/config.json` feeds, venues, amounts and model
+- `sources.txt` news sites, conferences and journals
+- `scripts/config.json` amounts, news criteria and model
 - `site/` the website, with one JSON file per day in `site/data/`
 
 Past editions stay in the repository. Items under Read later and My notes stay in your browser, so use "Back up my archive" in the archive to move them to another device.
