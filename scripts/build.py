@@ -27,6 +27,11 @@ ROBOT = re.compile(r"\brobot|humanoid|quadruped|\bgrasp|legged|manipulator|dexte
 VENUE = re.compile(r"\b(ICRA|IROS|CoRL|RSS|Humanoids|RoboSoft|RA-L|T-RO|TRO|IJRR|Science Robotics)\b(?:\s*'?(20\d\d))?")
 
 
+SHORT = [("Intelligent RObots and Systems", "IROS"), ("Conference on Robotics and Automation", "ICRA"), ("Science and Systems", "RSS"),
+         ("Conference on Robot Learning", "CoRL"), ("Transactions on robotics", "T-RO"), ("Automation Letters", "RA-L"), ("journal of robotics research", "IJRR")]
+TOPIC = re.compile(ROBOT.pattern + r"|\bdrones?\b|autonomous|exoskeleton|cobot", re.I)
+
+
 def log(msg):
     print(msg, file=sys.stderr)
 
@@ -59,6 +64,10 @@ def https(url):
 
 def key(title):
     return re.sub(r"[^a-z0-9]", "", title.lower())
+
+
+def short_venue(name):
+    return next((s for full, s in SHORT if full.lower() in name.lower()), name)
 
 
 def sentences(text):
@@ -104,7 +113,7 @@ def collect_news(seen):
     items = []
     for f in CFG["feeds"]:
         try:
-            got = list(parse_feed(get(f["url"], tries=2), f["name"]))
+            got = [i for i in parse_feed(get(f["url"], tries=2), f["name"]) if not f.get("filter") or TOPIC.search(i["title"] + " " + i["blurb"])]
             log(f"news: {f['name']}: {len(got)} items")
             items += got
         except Exception as e:
@@ -125,7 +134,11 @@ def collect_news(seen):
             out.append(i)
         if len(out) >= 5:
             break
-    return out
+    # Take turns between sources, in the order of config.json, so no single feed dominates.
+    rank, turn = {f["name"]: n for n, f in enumerate(CFG["feeds"])}, {}
+    for i in out:
+        turn[i["source"]] = i["turn"] = turn.get(i["source"], 0) + 1
+    return sorted(out, key=lambda i: (i["turn"], rank[i["source"]]))
 
 
 # ---------- papers ----------
@@ -184,8 +197,8 @@ def from_semantic_scholar():
         months = max(3, (TODAY - dt.date.fromisoformat(p["publicationDate"])).days / 30.4)
         out.append({"title": clean(p["title"]), "abstract": clean(p["abstract"]), "arxiv": ids.get("ArXiv"),
                     "doi": ids.get("DOI"), "link": p.get("url"), "authors": [a["name"] for a in p.get("authors") or []],
-                    "date": p["publicationDate"], "venue": p["venue"], "score": cites / months,
-                    "why": f"{cites} citations since {p['publicationDate'][:7]}"})
+                    "date": p["publicationDate"], "venue": short_venue(p["venue"]), "score": cites / months,
+                    "why": f"{cites} citations, among the most cited recent papers at the main robotics venues"})
     return out
 
 

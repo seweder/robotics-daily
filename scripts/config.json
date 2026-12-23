@@ -1,11 +1,31 @@
 {
   "feeds": [
-    {"name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss"},
-    {"name": "The Robot Report", "url": "https://www.therobotreport.com/feed/"},
-    {"name": "Robohub", "url": "https://robohub.org/feed/"},
-    {"name": "TechCrunch", "url": "https://techcrunch.com/category/robotics/feed/"},
-    {"name": "MIT News", "url": "https://news.mit.edu/rss/topic/robotics"},
-    {"name": "Robotics & Automation News", "url": "https://roboticsandautomationnews.com/feed/"}
+    {
+      "name": "IEEE Spectrum",
+      "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/category/robotics/feed/"
+    },
+    {
+      "name": "MIT News",
+      "url": "https://news.mit.edu/topic/mitrobotics-rss.xml"
+    },
+    {
+      "name": "Robohub",
+      "url": "https://robohub.org/feed/"
+    },
+    {
+      "name": "ScienceDaily",
+      "url": "https://www.sciencedaily.com/rss/computers_math/robotics.xml",
+      "filter": true
+    },
+    {
+      "name": "Robotics & Automation News",
+      "url": "https://roboticsandautomationnews.com/feed/",
+      "filter": true
+    }
   ],
   "venues": [
     "IEEE International Conference on Robotics and Automation",
