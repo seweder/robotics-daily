@@ -13,7 +13,7 @@ If a run fails because of rate limits at Semantic Scholar, request a free key th
 
 ## Where the content comes from
 
-- **Sources:** all news sites, conferences and journals are listed in `sources.txt`. Each page has a Sources section that shows what is working and lets the owner add or remove sources. That opens a prefilled GitHub issue; `scripts/source.py` checks the source, updates the list and answers in the issue. You can also edit the file directly.
+- **Sources:** all news sites, conferences and journals are listed in `sources.txt`. Edit that file on GitHub to add or remove sources; it explains what works. Each page has a Sources list that shows whether they do.
 - **News:** RSS feeds.
 - **Jobs:** the open job lists of the companies in `sources.txt`, read by `scripts/jobs.py`. Office roles are left out. Roundups, interviews and similar are dropped by rule. With a key, the model then scores the rest against `news_focus`, and only items with at least `news_min_score` appear. Edit `news_focus` to change what counts as interesting.
 - **Papers:** three sources, mixed so that established and brand-new work alternate:

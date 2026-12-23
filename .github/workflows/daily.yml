@@ -4,11 +4,6 @@ on:
   schedule:
     - cron: "23 4 * * *" # 05:23 in Zurich in winter, 06:23 in summer
   workflow_dispatch:
-    inputs:
-      build:
-        description: Collect new content (otherwise only publish the site)
-        type: boolean
-        default: true
   push:
     branches: [main]
 
@@ -36,7 +31,7 @@ jobs:
           if [ -n "$BEFORE" ] && git diff --name-only "$BEFORE" HEAD 2>/dev/null | grep -qx sources.txt; then echo "sources=yes" >> "$GITHUB_OUTPUT"; fi
       - name: Build today's edition
         # A push only redeploys the site, unless the source list changed or there is no edition yet.
-        if: github.event_name == 'schedule' || inputs.build || hashFiles('site/data/index.json') == '' || steps.changed.outputs.sources == 'yes'
+        if: github.event_name != 'push' || hashFiles('site/data/index.json') == '' || steps.changed.outputs.sources == 'yes'
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}

@@ -1,12 +1,13 @@
 # Sources for Robotics Daily
 #
-# One source per line:   Name | Address
-#   The address can be the RSS feed or the normal website. The job looks for the feed itself.
-#   Add   | robots only   for sites that also cover other topics.
-#   Put # in front of a line to pause a source. Delete the line to remove it.
-#
-# Press "Commit changes" to save. The site updates a few minutes later.
+# One source per line. Put # in front of a line to pause it, or delete the line.
+# Press "Commit changes" to save. The site updates a few minutes later, and the Sources
+# list at the bottom of each page shows whether every source works.
 
+# News:   Name | Website or RSS feed
+#   Works: most tech news sites and company blogs, Substack, YouTube channels.
+#   Does not work: LinkedIn, X, Instagram, Facebook, sites without a feed, sites that block automatic reading.
+#   Add   | robots only   for sites that also cover other topics.
 [News]
 IEEE Spectrum | https://spectrum.ieee.org/feeds/topic/robotics.rss
 Tech Xplore | https://techxplore.com/rss-feed/robotics-news/
@@ -18,8 +19,9 @@ Robohub | https://robohub.org/feed/
 ScienceDaily | https://www.sciencedaily.com/rss/computers_math/robotics.xml | robots only
 Robotics & Automation News | https://roboticsandautomationnews.com/feed/ | robots only
 
-# Companies whose open positions are collected.
-# Name | Careers page
+# Jobs:   Company | Careers page
+#   Works: companies that hire through Lever, Greenhouse, Ashby, Workable, Recruitee, Personio or SmartRecruiters.
+#   Does not work: LinkedIn, Indeed, Workday, university job boards.
 [Jobs]
 ANYbotics | https://jobs.lever.co/anybotics
 RAI Institute | https://jobs.lever.co/rai
