@@ -18,6 +18,32 @@ Robohub | https://robohub.org/feed/
 ScienceDaily | https://www.sciencedaily.com/rss/computers_math/robotics.xml | robots only
 Robotics & Automation News | https://roboticsandautomationnews.com/feed/ | robots only
 
+# Companies whose open positions are collected.
+# Name | Careers page
+[Jobs]
+ANYbotics | https://jobs.lever.co/anybotics
+RAI Institute | https://jobs.lever.co/rai
+RIVR | https://jobs.lever.co/rivr
+Loki Robotics | https://jobs.ashbyhq.com/loki
+Auterion | https://boards.greenhouse.io/auterion
+Flyability | https://apply.workable.com/flyability
+Gravis Robotics | https://jobs.lever.co/gravisrobotics
+Sereact | https://jobs.ashbyhq.com/sereact
+RobCo | https://jobs.ashbyhq.com/robco
+Agile Robots | https://apply.workable.com/agile-robots
+Humanoid | https://jobs.ashbyhq.com/humanoid
+Wayve | https://jobs.ashbyhq.com/wayve
+1X | https://jobs.ashbyhq.com/1x
+Figure | https://boards.greenhouse.io/figureai
+Physical Intelligence | https://jobs.ashbyhq.com/physicalintelligence
+Collaborative Robotics | https://jobs.ashbyhq.com/cobot
+Dyna Robotics | https://jobs.ashbyhq.com/dyna-robotics
+Generalist | https://jobs.ashbyhq.com/generalist
+Agility Robotics | https://boards.greenhouse.io/agilityrobotics
+Apptronik | https://boards.greenhouse.io/apptronik
+Neuralink | https://boards.greenhouse.io/neuralink
+Waymo | https://boards.greenhouse.io/waymo
+
 # Conferences and journals for the paper of the day, found through Semantic Scholar.
 # Short name | Full name exactly as Semantic Scholar writes it ; other spelling
 [Papers]

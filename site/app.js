@@ -69,12 +69,12 @@ function drawArchive() {
   const q = $("find").value.trim().toLowerCase(), hit = (...t) => !q || t.join(" ").toLowerCase().includes(q);
   const list = Object.entries(saved).filter(([, p]) => hit(p.title, p.venue, ...Object.values(p.notes || {}), ...(p.bullets || []).map(b => b.text))).sort((a, b) => b[1].at.localeCompare(a[1].at));
   const later = list.filter(([, p]) => p.later), notes = list.filter(([, p]) => noted(p));
-  const head = (p, verb) => `<span class="meta">${p.kind === "news" ? "News" : "Paper"}, ${esc(p.venue)}, ${verb} ${day(p.at, { day: "numeric", month: "short", year: "numeric" })}</span>
+  const head = (p, verb) => `<span class="meta">${{ news: "News", job: "Job" }[p.kind] || "Paper"}, ${esc(p.venue)}, ${verb} ${day(p.at, { day: "numeric", month: "short", year: "numeric" })}</span>
     <h3><a href="${link(p.url)}" ${ext}>${esc(p.title)}</a></h3>`;
   const summary = p => `<details><summary class="meta">Summary</summary><ul>${(p.bullets || []).map(b => `<li>${b.label ? `<b>${esc(b.label)}:</b> ` : ""}${esc(b.text)}</li>`).join("")}</ul></details>`;
   $("later").innerHTML = later.map(([id, p]) => `<li>${head(p, "saved")}${summary(p)}
     ${p.kind === "paper" && !noted(p) ? `<details ${drafts[id] ? "open" : ""}><summary class="meta">Add notes</summary>${fields(id, p)}</details>` : ""}
-    <button class="text" data-del="${esc(id)}" data-from="later">Remove from Read later</button></li>`).join("") || `<li>${q ? "Nothing here matches." : "Nothing saved yet. Tap the bookmark on an article or paper to keep it here."}</li>`;
+    <button class="text" data-del="${esc(id)}" data-from="later">Remove from Read later</button></li>`).join("") || `<li>${q ? "Nothing here matches." : "Nothing saved yet. Tap the bookmark on an article, job or paper to keep it here."}</li>`;
   $("notes").innerHTML = notes.map(([id, p]) => `<li>${head(p, "notes from")}${summary(p)}${fields(id, p)}
     <button class="text" data-del="${esc(id)}" data-from="notes">Delete notes</button></li>`).join("") || `<li>${q ? "No notes match." : "No notes yet. When you save notes on a paper, it appears here."}</li>`;
   const days = index.map(d => ({ ...d, news: d.news.filter(n => hit(n.title, n.source)), papers: d.papers.filter(p => hit(p.title, p.venue)) })).filter(d => d.news.length || d.papers.length);
@@ -119,7 +119,7 @@ $("file").onchange = async e => {
   try {
     const got = JSON.parse(await e.target.files[0].text());
     for (const [id, p] of Object.entries(got)) if (typeof p?.title === "string" && /^\d{4}-\d\d-\d\d$/.test(p.at) && !saved[id])
-      saved[id] = { kind: p.kind === "news" ? "news" : "paper", later: p.later ?? !noted(p), title: p.title, url: String(p.url), venue: String(p.venue), bullets: Array.isArray(p.bullets) ? p.bullets : [], at: p.at, notes: Object.fromEntries(FIELDS.map(([k]) => [k, String(p.notes?.[k] || "")])) };
+      saved[id] = { kind: ["news", "job"].includes(p.kind) ? p.kind : "paper", later: p.later ?? !noted(p), title: p.title, url: String(p.url), venue: String(p.venue), bullets: Array.isArray(p.bullets) ? p.bullets : [], at: p.at, notes: Object.fromEntries(FIELDS.map(([k]) => [k, String(p.notes?.[k] || "")])) };
     keep(); drawArchive();
   } catch { $("import").textContent = "That file is not a valid backup" }
   e.target.value = "";
@@ -128,9 +128,9 @@ $("file").onchange = async e => {
 const load = async f => { const r = await fetch(`data/${f}.json`, { cache: "no-cache" }); if (!r.ok) throw Error(r.status); return r.json() };
 async function route() {
   const h = location.hash.slice(1), arch = h === "archive";
-  const past = /^\d{4}-\d\d-\d\d$/.test(h), tab = arch || past ? "archive" : h === "papers" ? "papers" : "news";
+  const past = /^\d{4}-\d\d-\d\d$/.test(h), tab = arch || past ? "archive" : ["papers", "jobs"].includes(h) ? h : "news";
   $("archive").hidden = !arch; $("today").hidden = arch;
-  $("tools").hidden = tab !== "papers"; $("newsbox").hidden = tab === "papers"; $("srcbox").hidden = tab === "archive"; $("paperbox").hidden = tab === "news"; // a past edition shows both
+  $("tools").hidden = tab !== "papers"; $("newsbox").hidden = tab === "papers" || tab === "jobs"; $("srcbox").hidden = tab === "archive"; $("jobbox").hidden = tab !== "jobs"; $("paperbox").hidden = tab === "news" || tab === "jobs"; // a past edition shows both
   document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   try {
     if (!index.length) index = await load("index");
@@ -140,7 +140,7 @@ async function route() {
     $("date").textContent = day(d);
     const old = (Date.now() - new Date(index[0].date + "T12:00")) / 864e5 > 1.6;
     $("notice").textContent = d !== index[0].date ? "You are reading a past edition." : old ? "This is the latest edition. Today's has not arrived yet." : "";
-    drawNews(); drawPaper(); globalThis.drawResults?.(); globalThis.drawSources?.(tab); scrollTo(0, 0);
+    drawNews(); drawPaper(); globalThis.drawResults?.(); globalThis.drawSources?.(tab); if (tab === "jobs") globalThis.drawJobs?.(); scrollTo(0, 0);
     $("foot").textContent = edition.ai ? "Summaries are written by AI from the article feeds and paper abstracts. Check the source before you cite." : "Summaries are excerpts from the article feeds and paper abstracts.";
   } catch {
     if (arch) return drawArchive();

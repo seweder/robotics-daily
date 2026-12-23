@@ -5,6 +5,9 @@ const KINDS = {
   news: { title: "News sources", field: "Website address", hint: "https://example.com/blog", unit: ["recent article", "recent articles"],
     yes: ["Most tech news sites and company blogs", "Substack newsletters and YouTube channels", "Any other website with an RSS feed. You can enter the normal address, the feed is found for you."],
     no: ["LinkedIn, X, Instagram and Facebook, because posts need a login", "Websites that block automatic reading, such as The Robot Report", "Websites without an RSS feed"] },
+  jobs: { title: "Companies", field: "Careers page", hint: "https://jobs.lever.co/anybotics", unit: ["position", "positions"],
+    yes: ["Companies that hire through Lever, Greenhouse, Ashby, Workable, Recruitee, Personio or SmartRecruiters", "You can enter the company's normal careers page, the job list is found for you if possible.", "If that fails, open one of its job ads and enter that address"],
+    no: ["LinkedIn, Indeed and Glassdoor", "Companies with their own hiring system or Workday, such as most large corporations", "University job boards"] },
   papers: { title: "Conferences and journals", field: "Full name", hint: "IEEE-RAS International Conference on Humanoid Robots", unit: ["paper", "papers"],
     yes: ["Any conference or journal that Semantic Scholar knows", "Use the full official name, without the year", "arXiv and Hugging Face Papers are always included"],
     no: ["Web addresses", "Abbreviations alone, such as ICRA", "Single papers. Use \"Add a paper by link\" at the top instead."] }
@@ -26,11 +29,11 @@ function drawList() {
   const list = [...rows].sort((a, b) => a.ok - b.ok);
   $("srcs").innerHTML = `<ul class="srclist">${list.map(s => `<li><span>${name(s)}</span><span class="meta${s.ok ? "" : " bad"}">${state(s)}</span>
       <button class="text" data-drop="${esc(s.name)}" aria-label="Remove ${esc(s.name)}">Remove</button></li>`).join("")}</ul>
-    ${failed.length ? `<h3>Could not be added</h3><ul class="srclist">${failed.map(t => `<li><span>${name(t)}</span><span class="meta bad">${esc(t.why)}</span></li>`).join("")}</ul>` : ""}
+    ${failed.length ? `<h3>Could not be added</h3><ul class="srclist">${failed.map(t => `<li><span>${name(t)}</span><span class="meta bad">${esc(t.why[0].toUpperCase() + t.why.slice(1))}</span></li>`).join("")}</ul>` : ""}
     <h3>Add a source</h3>
     <div class="cols"><div><p class="ok">Works</p><ul>${k.yes.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div><div><p class="bad">Does not work</p><ul>${k.no.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div></div>
     <form id="addsrc"><label for="srcurl">${k.field}<input id="srcurl" required maxlength="300" autocapitalize="off" placeholder="${esc(k.hint)}"></label>
-      <label for="srcname">Short name<input id="srcname" required maxlength="60" placeholder="${kind === "news" ? "Example Blog" : "Humanoids"}"></label>
+      <label for="srcname">Short name<input id="srcname" required maxlength="60" placeholder="${{ news: "Example Blog", jobs: "ANYbotics", papers: "Humanoids" }[kind]}"></label>
       <button class="btn">Check and add</button></form>
     <p id="srcmsg" role="status"></p>
     <p class="meta">GitHub opens with everything filled in. Press Create there and come back: the result appears here after about a minute. Only the owner of this site can change sources.
@@ -43,7 +46,7 @@ function refuse(address) {
   let host; try { host = new URL(/^https?:/i.test(address) ? address : "https://" + address).hostname.replace(/^www\./, "") } catch { host = "" }
   if (!host.includes(".") || /\s/.test(address)) return "That is not a web address. It should look like https://example.com/blog.";
   const m = /(?:^|\.)(linkedin|instagram|facebook|threads|tiktok|twitter|x)\.(com|net)$/.exec(host);
-  return m ? "This cannot work: the site only shows posts to people who are logged in. Try the company's own blog or news page." : "";
+  return m ? `This cannot work: the site only shows its content to people who are logged in. Try the company's own ${kind === "jobs" ? "careers" : "blog or news"} page.` : "";
 }
 
 function ask(action, name, address = "") {

@@ -12,7 +12,7 @@
 <body>
 <header class="wrap top">
   <a class="name" href="#news">Robotics Daily</a>
-  <nav><a href="#news">News</a><a href="#papers">Papers</a><a href="#archive">Archive</a></nav>
+  <nav><a href="#news">News</a><a href="#jobs">Jobs</a><a href="#papers">Papers</a><a href="#archive">Archive</a></nav>
 </header>
 <main>
   <div id="today">
@@ -32,6 +32,14 @@
         <ul id="results" class="items"></ul><button class="btn" id="more" hidden>Show more</button></div>
     </section>
     <section class="paper" id="paperbox" aria-labelledby="ph"><div class="wrap" id="paper" aria-live="polite"></div></section>
+    <section class="wrap" id="jobbox" aria-label="Jobs" hidden>
+      <form id="jobform"><label for="jobq">Search<input id="jobq" type="search" maxlength="100" placeholder="perception, Zurich, ANYbotics"></label>
+        <label for="jobtype">Type<select id="jobtype"><option value="student">Internships and theses</option><option value="job">Full-time jobs</option><option value="">All</option></select></label>
+        <label for="jobplace">Place<select id="jobplace"><option value="">Anywhere</option><option value="ch">Switzerland</option><option value="eu">Europe</option><option value="us">USA</option></select></label></form>
+      <p class="meta" id="jobcount" role="status"></p>
+      <ul id="joblist" class="items"></ul>
+      <button class="btn" id="jobmore" hidden>Show more</button>
+    </section>
     <section class="wrap" id="srcbox" aria-label="Sources"><details id="sources"><summary id="srchead">Sources</summary><div id="srcs"></div></details></section>
   </div>
   <div id="archive" class="wrap" hidden>
@@ -52,5 +60,6 @@
 <script src="app.js"></script>
 <script src="papers.js"></script>
 <script src="sources.js"></script>
+<script src="jobs.js"></script>
 </body>
 </html>

@@ -19,21 +19,27 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
+import jobs
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "site" / "data"
 CACHE = ROOT / "cache" / "cited.json"
 CFG = json.loads((ROOT / "scripts" / "config.json").read_text())
 
 
+def section_of(line):
+    return next((k for k in ("papers", "jobs") if k[:-1] in line.lower()), "news")
+
+
 def read_sources(text):
-    """Parse sources.txt: 'Name | Address | robots only' lines under [News] and [Papers]."""
-    out, section = {"news": [], "papers": []}, None
+    """Parse sources.txt: 'Name | Address | robots only' lines under [News], [Jobs] and [Papers]."""
+    out, section = {"news": [], "papers": [], "jobs": []}, None
     for line in text.splitlines():
         line = line.strip()
         if not line or line.startswith("#"):
             continue
         if line.startswith("["):
-            section = "papers" if "paper" in line.lower() else "news"
+            section = section_of(line)
             continue
         parts = [p.strip() for p in line.split("|")]
         if section and len(parts) > 1 and parts[0] and parts[1]:
@@ -44,7 +50,7 @@ def read_sources(text):
 
 
 SOURCES = read_sources((ROOT / "sources.txt").read_text())
-STATUS = {"news": [], "papers": []}
+STATUS = {"news": [], "papers": [], "jobs": []}
 NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = NOW.date()
 ROBOT = re.compile(r"\brobot|humanoid|quadruped|\bgrasp|legged|manipulator|dexterous|sim-to-real|vision-language-action|\bVLA\b", re.I)
@@ -454,6 +460,10 @@ def summarise(news, papers):
 
 def main():
     DATA.mkdir(parents=True, exist_ok=True)
+    try:
+        jobs.collect(sys.modules[__name__])
+    except Exception as e:
+        log(f"::warning::jobs failed: {e!r}")
     seen_news, seen_papers = history()
     news, papers = select_news(collect_news(seen_news)), collect_papers(seen_papers)
     if not news and not papers:
