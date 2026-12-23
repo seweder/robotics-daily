@@ -1,0 +1,24 @@
+{
+  "feeds": [
+    {"name": "IEEE Spectrum", "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss"},
+    {"name": "The Robot Report", "url": "https://www.therobotreport.com/feed/"},
+    {"name": "Robohub", "url": "https://robohub.org/feed/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/category/robotics/feed/"},
+    {"name": "MIT News", "url": "https://news.mit.edu/rss/topic/robotics"},
+    {"name": "Robotics & Automation News", "url": "https://roboticsandautomationnews.com/feed/"}
+  ],
+  "venues": [
+    "IEEE International Conference on Robotics and Automation",
+    "IEEE/RJS International Conference on Intelligent RObots and Systems",
+    "Robotics: Science and Systems",
+    "Conference on Robot Learning",
+    "IEEE Transactions on robotics",
+    "IEEE Robotics and Automation Letters",
+    "Science Robotics",
+    "The international journal of robotics research"
+  ],
+  "news_per_day": 8,
+  "news_per_source": 3,
+  "papers_per_day": 8,
+  "model": "claude-haiku-5-5"
+}

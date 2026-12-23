@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Robotics Daily</title>
+<meta name="description" content="Robotics news and one influential paper, every morning.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23123c3a'/%3E%3Cpath d='M9 24V13l9-5 5 6' fill='none' stroke='%23ff8a5c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap top">
+  <a class="name" href="#today">Robotics Daily</a>
+  <nav><a href="#today">Today</a><a href="#archive">Archive</a></nav>
+</header>
+<main>
+  <div id="today">
+    <div class="wrap intro"><h1 id="date">Loading today's edition</h1><p id="notice" role="status"></p></div>
+    <section class="wrap" aria-label="News"><ol id="news"></ol></section>
+    <section class="paper" aria-labelledby="ph"><div class="wrap" id="paper" aria-live="polite"></div></section>
+  </div>
+  <div id="archive" class="wrap" hidden>
+    <h1>Archive</h1>
+    <label for="find" class="sr">Search the archive</label>
+    <input id="find" type="search" placeholder="Search papers, headlines and your notes">
+    <h2>Saved papers</h2>
+    <ul id="saved"></ul>
+    <p class="tools"><button class="text" id="export">Back up saved papers</button><button class="text" id="import">Restore a backup</button><input id="file" type="file" accept=".json" hidden></p>
+    <h2>Past editions</h2>
+    <ul id="days"></ul>
+  </div>
+</main>
+<footer class="wrap" id="foot"></footer>
+<script src="app.js"></script>
+</body>
+</html>

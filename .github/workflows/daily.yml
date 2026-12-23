@@ -1,0 +1,45 @@
+name: Daily edition
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # 05:23 in Zurich in winter, 06:23 in summer
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Build today's edition
+        # A push only redeploys the site, unless there is no edition yet.
+        if: github.event_name != 'push' || hashFiles('site/data/index.json') == ''
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          S2_API_KEY: ${{ secrets.S2_API_KEY }}
+        run: python3 scripts/build.py
+      - name: Save the edition
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data
+          git diff --cached --quiet || { git commit -m "Edition $(date -u +%F)"; git push; }
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4

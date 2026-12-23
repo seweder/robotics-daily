@@ -1,0 +1,32 @@
+# Robotics Daily
+
+A static site that rebuilds itself every morning with robotics news and one influential paper. GitHub Actions collects and summarises, GitHub Pages hosts.
+
+## Setup
+
+1. Create a **public** repository and push this folder to the `main` branch. (Pages on private repositories needs a paid GitHub plan.)
+2. Settings > Pages > Build and deployment > Source: **GitHub Actions**.
+3. Actions > Daily edition > **Run workflow**. The site appears at `https://<user>.github.io/<repository>/`.
+4. Optional, for AI summaries: Settings > Secrets and variables > Actions > New repository secret, name `ANTHROPIC_API_KEY`. Create the key at https://platform.claude.com. API use is billed separately from a Claude subscription. Without a key, the site shows excerpts from the feeds and abstracts.
+
+If a run fails because of rate limits at Semantic Scholar, request a free key there and add it as `S2_API_KEY`.
+
+## Where the content comes from
+
+- **News:** the RSS feeds in `scripts/config.json`. Add or remove feeds there.
+- **Papers:** three sources, mixed so that established and brand-new work alternate:
+  - Semantic Scholar: citations per month over the last two years at ICRA, IROS, RSS, CoRL, T-RO, RA-L, Science Robotics and IJRR
+  - Hugging Face Papers: community upvotes in the last week
+  - arXiv cs.RO: new preprints whose authors report an award, an oral or an acceptance
+
+Each day stores eight papers. The first is the paper of the day, the others appear with "Show me another". A paper of the day never repeats.
+
+## Files
+
+- `scripts/build.py` builds an edition (Python standard library only)
+- `scripts/config.json` feeds, venues, amounts and model
+- `site/` the website, with one JSON file per day in `site/data/`
+
+Past editions stay in the repository. Saved papers and notes stay in your browser, so use "Back up saved papers" in the archive to move them to another device.
+
+Run it locally: `python3 scripts/build.py && python3 -m http.server -d site`
