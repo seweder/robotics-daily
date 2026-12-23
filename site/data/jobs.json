@@ -34,7 +34,7 @@
 "company": "Waymo",
 "place": "Mountain View, California",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-22"
 },
 {
@@ -70,7 +70,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-22"
 },
 {
@@ -385,7 +385,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -394,7 +394,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -403,7 +403,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -412,7 +412,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -421,7 +421,7 @@
 "company": "Collaborative Robotics",
 "place": "Seattle",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -430,7 +430,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -439,7 +439,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -448,7 +448,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -457,7 +457,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -466,7 +466,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -475,7 +475,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -484,7 +484,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-16"
 },
 {
@@ -520,7 +520,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-15"
 },
 {
@@ -529,7 +529,7 @@
 "company": "Collaborative Robotics",
 "place": "Santa Clara",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-15"
 },
 {
@@ -574,7 +574,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-14"
 },
 {
@@ -745,7 +745,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-10"
 },
 {
@@ -808,7 +808,7 @@
 "company": "1X",
 "place": "San Carlos, CA",
 "region": "us",
-"type": "student",
+"type": "job",
 "date": "2026-12-10"
 },
 {
@@ -907,7 +907,7 @@
 "company": "Waymo",
 "place": "Mountain View, California",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-08"
 },
 {
@@ -997,7 +997,7 @@
 "company": "Flyability",
 "place": "Paudex, Switzerland",
 "region": "ch",
-"type": "student",
+"type": "intern",
 "date": "2026-12-07"
 },
 {
@@ -1168,7 +1168,7 @@
 "company": "Wayve",
 "place": "London, United Kingdom",
 "region": "eu",
-"type": "student",
+"type": "intern",
 "date": "2026-12-02"
 },
 {
@@ -1258,7 +1258,7 @@
 "company": "Wayve",
 "place": "Sunnyvale, California USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-12-01"
 },
 {
@@ -1267,7 +1267,7 @@
 "company": "Wayve",
 "place": "Vancouver, Canada",
 "region": "other",
-"type": "student",
+"type": "intern",
 "date": "2026-12-01"
 },
 {
@@ -1330,7 +1330,7 @@
 "company": "Waymo",
 "place": "Mountain View, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-30"
 },
 {
@@ -1339,7 +1339,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-30"
 },
 {
@@ -1366,7 +1366,7 @@
 "company": "Sereact",
 "place": "Stuttgart Schockenriedstr. 17",
 "region": "eu",
-"type": "student",
+"type": "intern",
 "date": "2026-11-30"
 },
 {
@@ -1438,7 +1438,7 @@
 "company": "Auterion",
 "place": "Munich, Germany",
 "region": "eu",
-"type": "student",
+"type": "intern",
 "date": "2026-11-27"
 },
 {
@@ -1447,7 +1447,7 @@
 "company": "Waymo",
 "place": "Mountain View, California, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-25"
 },
 {
@@ -1510,7 +1510,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-24"
 },
 {
@@ -1870,7 +1870,7 @@
 "company": "Sereact",
 "place": "St. Gallen, Switzerland",
 "region": "ch",
-"type": "student",
+"type": "intern",
 "date": "2026-11-17"
 },
 {
@@ -2248,7 +2248,7 @@
 "company": "Waymo",
 "place": "San Francisco, California, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-06"
 },
 {
@@ -2257,7 +2257,7 @@
 "company": "Waymo",
 "place": "Mountain View, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-06"
 },
 {
@@ -2266,7 +2266,7 @@
 "company": "Waymo",
 "place": "Mountain View, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-06"
 },
 {
@@ -2536,7 +2536,7 @@
 "company": "Auterion",
 "place": "Zurich, Switzerland",
 "region": "ch",
-"type": "student",
+"type": "intern",
 "date": "2026-11-03"
 },
 {
@@ -2554,7 +2554,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-11-02"
 },
 {
@@ -2599,7 +2599,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-30"
 },
 {
@@ -2806,7 +2806,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-27"
 },
 {
@@ -2914,7 +2914,7 @@
 "company": "Waymo",
 "place": "San Francisco, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-23"
 },
 {
@@ -2923,7 +2923,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-23"
 },
 {
@@ -2977,7 +2977,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-22"
 },
 {
@@ -2986,7 +2986,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-22"
 },
 {
@@ -2995,7 +2995,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-22"
 },
 {
@@ -3148,7 +3148,7 @@
 "company": "Waymo",
 "place": "Mountain View, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-19"
 },
 {
@@ -3157,7 +3157,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA; San Francisco, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-19"
 },
 {
@@ -3166,7 +3166,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-19"
 },
 {
@@ -3175,7 +3175,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-19"
 },
 {
@@ -3238,7 +3238,7 @@
 "company": "Waymo",
 "place": "Mountain View, California, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-15"
 },
 {
@@ -3436,7 +3436,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-13"
 },
 {
@@ -3607,7 +3607,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-08"
 },
 {
@@ -3616,7 +3616,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-08"
 },
 {
@@ -3643,7 +3643,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-07"
 },
 {
@@ -3931,7 +3931,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-05"
 },
 {
@@ -4165,7 +4165,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-02"
 },
 {
@@ -4210,7 +4210,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-10-01"
 },
 {
@@ -4318,7 +4318,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-28"
 },
 {
@@ -4354,7 +4354,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-25"
 },
 {
@@ -4363,7 +4363,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-25"
 },
 {
@@ -4399,7 +4399,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-24"
 },
 {
@@ -4471,7 +4471,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA; San Francisco, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-22"
 },
 {
@@ -4516,7 +4516,7 @@
 "company": "Waymo",
 "place": "Mountain View, California, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-21"
 },
 {
@@ -4561,7 +4561,7 @@
 "company": "Waymo",
 "place": "Mountain View, California",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-17"
 },
 {
@@ -4579,7 +4579,7 @@
 "company": "Physical Intelligence",
 "place": "San Francisco",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-17"
 },
 {
@@ -4633,7 +4633,7 @@
 "company": "Waymo",
 "place": "San Francisco, California",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-14"
 },
 {
@@ -4642,7 +4642,7 @@
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-14"
 },
 {
@@ -4714,7 +4714,7 @@
 "company": "Sereact",
 "place": "Stuttgart Schockenriedstr. 17",
 "region": "eu",
-"type": "student",
+"type": "intern",
 "date": "2026-09-04"
 },
 {
@@ -4777,7 +4777,7 @@
 "company": "Waymo",
 "place": "San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-09-01"
 },
 {
@@ -5380,7 +5380,7 @@
 "company": "Sereact",
 "place": "Stuttgart Schockenriedstr. 17",
 "region": "eu",
-"type": "student",
+"type": "intern",
 "date": "2026-07-20"
 },
 {
@@ -5632,7 +5632,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-07-06"
 },
 {
@@ -5956,7 +5956,7 @@
 "company": "Dyna Robotics",
 "place": "Redwood City, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-06-09"
 },
 {
@@ -6334,7 +6334,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-04-15"
 },
 {
@@ -6406,7 +6406,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-03-19"
 },
 {
@@ -6478,7 +6478,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2026-02-18"
 },
 {
@@ -6595,7 +6595,7 @@
 "company": "Sereact",
 "place": "Stuttgart Schockenriedstr. 17",
 "region": "eu",
-"type": "student",
+"type": "intern",
 "date": "2026-02-05"
 },
 {
@@ -6604,7 +6604,7 @@
 "company": "Sereact",
 "place": "Stuttgart Schockenriedstr. 17",
 "region": "eu",
-"type": "student",
+"type": "intern",
 "date": "2026-02-05"
 },
 {
@@ -6955,7 +6955,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-10-27"
 },
 {
@@ -7009,7 +7009,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-09-30"
 },
 {
@@ -7018,7 +7018,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-09-30"
 },
 {
@@ -7027,7 +7027,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-09-12"
 },
 {
@@ -7099,7 +7099,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-07-15"
 },
 {
@@ -7108,7 +7108,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-06-13"
 },
 {
@@ -7135,7 +7135,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-05-30"
 },
 {
@@ -7144,7 +7144,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-05-30"
 },
 {
@@ -7171,7 +7171,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-05-14"
 },
 {
@@ -7189,7 +7189,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-05-07"
 },
 {
@@ -7225,7 +7225,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-04-15"
 },
 {
@@ -7243,7 +7243,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-03-28"
 },
 {
@@ -7297,7 +7297,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2025-01-14"
 },
 {
@@ -7315,7 +7315,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2024-12-13"
 },
 {
@@ -7324,7 +7324,7 @@
 "company": "Neuralink",
 "place": "Austin, Texas, United States; South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2024-11-26"
 },
 {
@@ -7360,7 +7360,7 @@
 "company": "Physical Intelligence",
 "place": "San Francisco",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2024-08-24"
 },
 {
@@ -7378,7 +7378,7 @@
 "company": "Neuralink",
 "place": "South San Francisco, California, United States",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2024-06-13"
 },
 {
@@ -7450,7 +7450,7 @@
 "company": "Figure",
 "place": "San Jose, CA",
 "region": "us",
-"type": "student",
+"type": "intern",
 "date": "2023-11-09"
 },
 {
