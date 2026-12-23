@@ -7,7 +7,7 @@ A static site that rebuilds itself every morning with robotics news and one infl
 1. Create a **public** repository and push this folder to the `main` branch. (Pages on private repositories needs a paid GitHub plan.)
 2. Settings > Pages > Build and deployment > Source: **GitHub Actions**.
 3. Actions > Daily edition > **Run workflow**. The site appears at `https://<user>.github.io/<repository>/`.
-4. Optional, for AI summaries: Settings > Secrets and variables > Actions > New repository secret, name `ANTHROPIC_API_KEY`. Create the key at https://platform.claude.com. API use is billed separately from a Claude subscription. Without a key, the site shows excerpts from the feeds and abstracts.
+4. Optional, for AI summaries: enter `base_url` and `model` of any OpenAI-compatible provider under `llm` in `scripts/config.json`. Then add the key under Settings > Secrets and variables > Actions > New repository secret, name `LLM_API_KEY`. Never put the key in a file. Without a key, the site shows excerpts from the feeds and abstracts.
 
 If a run fails because of rate limits at Semantic Scholar, request a free key there and add it as `S2_API_KEY`.
 

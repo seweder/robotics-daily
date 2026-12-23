@@ -26,7 +26,7 @@ jobs:
         # A push only redeploys the site, unless there is no edition yet.
         if: github.event_name != 'push' || hashFiles('site/data/index.json') == ''
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
         run: python3 scripts/build.py
       - name: Save the edition

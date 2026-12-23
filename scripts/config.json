@@ -40,5 +40,8 @@
   "news_per_day": 8,
   "news_per_source": 3,
   "papers_per_day": 8,
-  "model": "claude-haiku-5-5"
+  "llm": {
+    "base_url": "https://inference.verda.com/v1",
+    "model": "deepseek-4-1-flash-1214"
+  }
 }
