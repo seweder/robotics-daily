@@ -11,7 +11,7 @@
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 15
+   "recent": 14
   },
   {
    "name": "New Atlas",
@@ -90,13 +90,13 @@
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 226,
+   "recent": 225,
    "why": "no papers found, check the full name"
   },
   {
    "name": "Science Robotics",
    "ok": true,
-   "recent": 79,
+   "recent": 80,
    "why": "no papers found, check the full name"
   },
   {
@@ -104,6 +104,140 @@
    "ok": true,
    "recent": 15,
    "why": "no papers found, check the full name"
+  }
+ ],
+ "jobs": [
+  {
+   "name": "ANYbotics",
+   "url": "https://jobs.lever.co/anybotics",
+   "ok": true,
+   "recent": 12
+  },
+  {
+   "name": "RAI Institute",
+   "url": "https://jobs.lever.co/rai",
+   "ok": true,
+   "recent": 0
+  },
+  {
+   "name": "RIVR",
+   "url": "https://jobs.lever.co/rivr",
+   "ok": true,
+   "recent": 0
+  },
+  {
+   "name": "Loki Robotics",
+   "url": "https://jobs.ashbyhq.com/loki",
+   "ok": true,
+   "recent": 1
+  },
+  {
+   "name": "Auterion",
+   "url": "https://boards.greenhouse.io/auterion",
+   "ok": true,
+   "recent": 17
+  },
+  {
+   "name": "Flyability",
+   "url": "https://apply.workable.com/flyability",
+   "ok": true,
+   "recent": 4
+  },
+  {
+   "name": "Gravis Robotics",
+   "url": "https://jobs.lever.co/gravisrobotics",
+   "ok": true,
+   "recent": 9
+  },
+  {
+   "name": "Sereact",
+   "url": "https://jobs.ashbyhq.com/sereact",
+   "ok": true,
+   "recent": 20
+  },
+  {
+   "name": "RobCo",
+   "url": "https://jobs.ashbyhq.com/robco",
+   "ok": true,
+   "recent": 7
+  },
+  {
+   "name": "Agile Robots",
+   "url": "https://apply.workable.com/agile-robots",
+   "ok": true,
+   "recent": 3
+  },
+  {
+   "name": "Humanoid",
+   "url": "https://jobs.ashbyhq.com/humanoid",
+   "ok": true,
+   "recent": 55
+  },
+  {
+   "name": "Wayve",
+   "url": "https://jobs.ashbyhq.com/wayve",
+   "ok": true,
+   "recent": 101
+  },
+  {
+   "name": "1X",
+   "url": "https://jobs.ashbyhq.com/1x",
+   "ok": true,
+   "recent": 108
+  },
+  {
+   "name": "Figure",
+   "url": "https://boards.greenhouse.io/figureai",
+   "ok": true,
+   "recent": 66
+  },
+  {
+   "name": "Physical Intelligence",
+   "url": "https://jobs.ashbyhq.com/physicalintelligence",
+   "ok": true,
+   "recent": 27
+  },
+  {
+   "name": "Collaborative Robotics",
+   "url": "https://jobs.ashbyhq.com/cobot",
+   "ok": true,
+   "recent": 21
+  },
+  {
+   "name": "Dyna Robotics",
+   "url": "https://jobs.ashbyhq.com/dyna-robotics",
+   "ok": true,
+   "recent": 20
+  },
+  {
+   "name": "Generalist",
+   "url": "https://jobs.ashbyhq.com/generalist",
+   "ok": true,
+   "recent": 27
+  },
+  {
+   "name": "Agility Robotics",
+   "url": "https://boards.greenhouse.io/agilityrobotics",
+   "ok": true,
+   "recent": 36
+  },
+  {
+   "name": "Apptronik",
+   "url": "https://boards.greenhouse.io/apptronik",
+   "ok": true,
+   "recent": 67
+  },
+  {
+   "name": "Neuralink",
+   "url": "https://boards.greenhouse.io/neuralink",
+   "ok": true,
+   "recent": 56
+  },
+  {
+   "name": "Waymo",
+   "url": "https://boards.greenhouse.io/waymo",
+   "ok": true,
+   "recent": 183
   }
  ]
 }

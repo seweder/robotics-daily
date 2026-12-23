@@ -34,13 +34,13 @@
 {
 "name": "RA-L",
 "ok": true,
-"recent": 226,
+"recent": 225,
 "why": "no papers found, check the full name"
 },
 {
 "name": "Science Robotics",
 "ok": true,
-"recent": 79,
+"recent": 80,
 "why": "no papers found, check the full name"
 },
 {
@@ -64,8 +64,8 @@
 ],
 "date": "2025-02-27",
 "venue": "RSS",
-"score": 73.16144578313252,
-"why": "1598 citations, among the most cited recent papers at the main robotics venues"
+"score": 73.25301204819276,
+"why": "1600 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Causal World Modeling for Robot Control",
@@ -89,8 +89,8 @@
 ],
 "date": "2026-01-29",
 "venue": "RSS",
-"score": 62.09756097560975,
-"why": "670 citations, among the most cited recent papers at the main robotics venues"
+"score": 62.190243902439015,
+"why": "671 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
@@ -261,8 +261,8 @@
 ],
 "date": "2025-03-09",
 "venue": "IROS",
-"score": 31.32966360856269,
-"why": "674 citations, among the most cited recent papers at the main robotics venues"
+"score": 31.469113149847093,
+"why": "677 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets",
@@ -280,8 +280,8 @@
 ],
 "date": "2025-04-03",
 "venue": "RSS",
-"score": 23.875357710651826,
-"why": "494 citations, among the most cited recent papers at the main robotics venues"
+"score": 23.923688394276628,
+"why": "495 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
@@ -342,8 +342,8 @@
 ],
 "date": "2025-12-17",
 "venue": "RSS",
-"score": 19.583827493261456,
-"why": "239 citations, among the most cited recent papers at the main robotics venues"
+"score": 19.66576819407008,
+"why": "240 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
@@ -444,8 +444,8 @@
 ],
 "date": "2025-02-28",
 "venue": "RSS",
-"score": 17.65309200603318,
-"why": "385 citations, among the most cited recent papers at the main robotics venues"
+"score": 17.744796380090495,
+"why": "387 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
@@ -590,8 +590,8 @@
 ],
 "date": "2025-05-24",
 "venue": "IROS",
-"score": 14.253287197231833,
-"why": "271 citations, among the most cited recent papers at the main robotics venues"
+"score": 14.305882352941175,
+"why": "272 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos",
@@ -714,8 +714,8 @@
 ],
 "date": "2025-05-15",
 "venue": "Science Robotics",
-"score": 11.289948892674616,
-"why": "218 citations, among the most cited recent papers at the main robotics venues"
+"score": 11.341737649063031,
+"why": "219 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ConRFT: A Reinforced Fine-tuning Method for VLA Models via Consistency Policy",
@@ -2167,6 +2167,29 @@
 "why": "48 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation",
+"abstract": "From loco-motion to dextrous manipulation, humanoid robots have made remarkable strides in demonstrating complex full-body capabilities. However, the majority of current robot learning datasets and benchmarks mainly focus on stationary robot arms, and the few existing humanoid datasets are either confined to fixed environments or limited in task diversity, often lacking human-humanoid interaction and lower-body locomotion. Moreover, there are a few standardized evaluation platforms for benchmarking learning-based policies on humanoid data. In this work, we present Humanoid Everyday, a large-scale and diverse humanoid manipulation dataset characterized by extensive task variety involving dextrous object manipulation, human-humanoid interaction, locomotion-integrated actions, and more. Leveraging a highly efficient human-supervised teleoperation pipeline, Humanoid Everyday aggregates high-quality multimodal sensory data—including RGB, depth, LiDAR, and tactile inputs—together with natural language annotations, comprising 10.3k trajectories and over 3 million frames of data across 260 tasks across 7 broad categories. In addition, we conduct an analysis of representative policy learning methods on our dataset, providing insights into their strengths and limitations across different task categories. For standardized evaluation, we introduce a cloud-based evaluation platform that allows researchers to seamlessly deploy their policies in our controlled setting and receive performance feedback. By releasing Humanoid Everyday along with our policy learning analysis and a standardized cloud-based evaluation platform, we intend to advance research in general-purpose humanoid manipulation and lay the groundwork for more capable and embodied robotic agents in real-world scenarios. Our dataset, data collection code, and cloud evaluation website are made publicly available on our project website: https://humanoideveryday.github.io",
+"arxiv": "2510.08807",
+"doi": "10.1109/ICRA57385.2026.11696267",
+"link": "https://www.semanticscholar.org/paper/355cdb7fde5ff6748dfa62f01e71e062b3a02227",
+"authors": [
+"Zhen-Yu Zhao",
+"Hong-Yi Jing",
+"Xia-Wei Liu",
+"Jia-Geng Mao",
+"Abha Jha",
+"Han-Wen Yang",
+"Rong Xue",
+"Sergey Zakharov",
+"V. Guizilini",
+"Yue Wang"
+],
+"date": "2025-10-09",
+"venue": "ICRA",
+"score": 4.629090909090909,
+"why": "67 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames",
 "abstract": "Many robot tasks require attending to the history of past observations. For example, finding an item in a room requires remembering which places have already been searched. However, the best-performing robot policies typically condition only on the current observation, limiting their applicability to such tasks. Naively conditioning on past observations often fails due to spurious correlations: policies latch onto incidental features of training histories that do not generalize to out-of-distribution trajectories upon deployment. We analyze why policies latch onto these spurious correlations and find that this problem stems from limited coverage over the space of possible histories during training, which grows exponentially with horizon. Existing regularization techniques provide inconsistent benefits across tasks, as they do not fundamentally address this coverage problem. Motivated by these findings, we propose Big Picture Policies (BPP), an approach that conditions on a minimal set of meaningful keyframes detected by a vision-language model. By projecting diverse rollouts onto a compact set of task-relevant events, BPP substantially reduces distribution shift between training and deployment, without sacrificing expressivity. We evaluate BPP on four challenging real-world manipulation tasks and three simulation tasks, all requiring history conditioning. BPP achieves 70% higher success rates than the best comparison on real-world evaluations. Videos are available at https://bigpicturepolicies.github.io/",
 "arxiv": "2602.15010",
@@ -2204,29 +2227,6 @@
 "venue": "T-RO",
 "score": 4.6060606060606055,
 "why": "75 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation",
-"abstract": "From loco-motion to dextrous manipulation, humanoid robots have made remarkable strides in demonstrating complex full-body capabilities. However, the majority of current robot learning datasets and benchmarks mainly focus on stationary robot arms, and the few existing humanoid datasets are either confined to fixed environments or limited in task diversity, often lacking human-humanoid interaction and lower-body locomotion. Moreover, there are a few standardized evaluation platforms for benchmarking learning-based policies on humanoid data. In this work, we present Humanoid Everyday, a large-scale and diverse humanoid manipulation dataset characterized by extensive task variety involving dextrous object manipulation, human-humanoid interaction, locomotion-integrated actions, and more. Leveraging a highly efficient human-supervised teleoperation pipeline, Humanoid Everyday aggregates high-quality multimodal sensory data—including RGB, depth, LiDAR, and tactile inputs—together with natural language annotations, comprising 10.3k trajectories and over 3 million frames of data across 260 tasks across 7 broad categories. In addition, we conduct an analysis of representative policy learning methods on our dataset, providing insights into their strengths and limitations across different task categories. For standardized evaluation, we introduce a cloud-based evaluation platform that allows researchers to seamlessly deploy their policies in our controlled setting and receive performance feedback. By releasing Humanoid Everyday along with our policy learning analysis and a standardized cloud-based evaluation platform, we intend to advance research in general-purpose humanoid manipulation and lay the groundwork for more capable and embodied robotic agents in real-world scenarios. Our dataset, data collection code, and cloud evaluation website are made publicly available on our project website: https://humanoideveryday.github.io",
-"arxiv": "2510.08807",
-"doi": "10.1109/ICRA57385.2026.11696267",
-"link": "https://www.semanticscholar.org/paper/355cdb7fde5ff6748dfa62f01e71e062b3a02227",
-"authors": [
-"Zhen-Yu Zhao",
-"Hong-Yi Jing",
-"Xia-Wei Liu",
-"Jia-Geng Mao",
-"Abha Jha",
-"Han-Wen Yang",
-"Rong Xue",
-"Sergey Zakharov",
-"V. Guizilini",
-"Yue Wang"
-],
-"date": "2025-10-09",
-"venue": "ICRA",
-"score": 4.56,
-"why": "66 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models",
