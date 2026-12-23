@@ -13,7 +13,7 @@ If a run fails because of rate limits at Semantic Scholar, request a free key th
 
 ## Where the content comes from
 
-- **News:** the RSS feeds in `scripts/config.json`. Add or remove feeds there. Their order sets the priority, and `"filter": true` keeps only items that mention robots.
+- **News:** the RSS feeds in `scripts/config.json`. Add or remove feeds there. Their order sets the priority, and `"filter": true` keeps only items that mention robots. Roundups, interviews and similar are dropped by rule. With a key, the model then scores the rest against `news_focus`, and only items with at least `news_min_score` appear. Edit `news_focus` to change what counts as interesting.
 - **Papers:** three sources, mixed so that established and brand-new work alternate:
   - Semantic Scholar: citations per month over the last two years at ICRA, IROS, RSS, CoRL, T-RO, RA-L, Science Robotics and IJRR
   - Hugging Face Papers: community upvotes in the last week

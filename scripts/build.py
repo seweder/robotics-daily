@@ -33,6 +33,14 @@ SHORT = [("Intelligent RObots and Systems", "IROS"), ("Conference on Robotics an
 TOPIC = re.compile(ROBOT.pattern + r"|\bdrones?\b|autonomous|exoskeleton|cobot", re.I)
 
 
+GENERIC = re.compile(r"video friday|robot videos|\btop \d+|\b\d+ (best|ways|things|reasons|tips)|round-?up|this week in|weekly|interview:|podcast|webinar|"
+                     r"sponsored|happy holidays|year in review|in society, business and culture|call for (papers|proposals)|market (size|report)", re.I)
+
+
+def has_llm():
+    return bool(os.environ.get("LLM_API_KEY") and CFG["llm"]["base_url"] and CFG["llm"]["model"])
+
+
 def log(msg):
     print(msg, file=sys.stderr)
 
@@ -120,26 +128,57 @@ def collect_news(seen):
         except Exception as e:
             log(f"::warning::news feed {f['name']} failed: {e}")
     items.sort(key=lambda i: i["when"], reverse=True)
-    out, used, per = [], set(seen), {}
-    for days in (2, 4, 8):  # widen the window only on quiet days
-        for i in items:
-            k = key(i["title"])
-            if len(out) >= CFG["news_per_day"]:
-                break
-            if k in used or not dt.timedelta(0) <= NOW - i["when"] <= dt.timedelta(days=days):
-                continue
-            if per.get(i["source"], 0) >= CFG["news_per_source"]:
-                continue
+    pool, used, per = [], set(seen), {}
+    for i in items:
+        k = key(i["title"])
+        if k in used or not dt.timedelta(0) <= NOW - i["when"] <= dt.timedelta(days=5) or GENERIC.search(i["title"]):
+            continue
+        if per.get(i["source"], 0) < 12:
             used.add(k)
             per[i["source"]] = per.get(i["source"], 0) + 1
+            pool.append(i)
+    return pool[:45]
+
+
+def limited(items):
+    """Keep the given order, but cap the total and the share of any one source."""
+    out, per = [], {}
+    for i in items:
+        if len(out) < CFG["news_per_day"] and per.get(i["source"], 0) < CFG["news_per_source"]:
+            per[i["source"]] = per.get(i["source"], 0) + 1
             out.append(i)
-        if len(out) >= 5:
-            break
-    # Take turns between sources, in the order of config.json, so no single feed dominates.
+    return out
+
+
+def select_news(pool):
+    """Let the model score every candidate; without it, take turns between sources."""
+    if has_llm() and pool:
+        try:
+            src = json.dumps([{"id": n, "source": i["source"], "headline": i["title"], "text": i["text"][:600]} for n, i in enumerate(pool)])
+            rows = ask("Act as a strict news editor. Score each item from 0 to 10 for this reader. " + CFG["news_focus"] +
+                       " Use the full range; most items deserve less than 6. In 'event', name the underlying event in two to four words, "
+                       "with identical wording when two items cover the same event. Give the score as text, for example \"7\".\n" + src, ["score", "event"])
+            scored = {}
+            for row in rows:
+                m = re.match(r"\s*(\d+(?:\.\d+)?)", row["score"])
+                if m and 0 <= row["id"] < len(pool):
+                    scored[row["id"]] = (float(m[1]), key(row["event"]))
+            if len(scored) < len(pool) / 2:
+                raise ValueError("too few items were scored")
+            events, best = set(), []
+            for n in sorted(scored, key=lambda n: -scored[n][0]):
+                score, event = scored[n]
+                log(f"  {score:4} {pool[n]['source']}: {pool[n]['title'][:90]}")
+                if event not in events and (score >= CFG["news_min_score"] or len(best) < 3):
+                    events.add(event)
+                    best.append(pool[n])
+            return limited(best)
+        except Exception as e:
+            log(f"::warning::news selection failed, using the plain mix: {e}")
     rank, turn = {f["name"]: n for n, f in enumerate(CFG["feeds"])}, {}
-    for i in out:
+    for i in pool:
         turn[i["source"]] = i["turn"] = turn.get(i["source"], 0) + 1
-    return sorted(out, key=lambda i: (i["turn"], rank[i["source"]]))
+    return limited(sorted(pool, key=lambda i: (i["turn"], rank[i["source"]])))
 
 
 # ---------- papers ----------
@@ -267,7 +306,7 @@ def summarise(news, papers):
         n["summary"] = shorten(" ".join(sentences(n["blurb"])[:2]) or n["blurb"], 240)
     for p in papers:
         p["bullets"] = fallback_bullets(p["abstract"])
-    if not (os.environ.get("LLM_API_KEY") and CFG["llm"]["base_url"] and CFG["llm"]["model"]):
+    if not has_llm():
         log("no LLM_API_KEY, base_url or model: using excerpts instead of AI summaries")
         return False
     try:
@@ -294,7 +333,7 @@ def summarise(news, papers):
 def main():
     DATA.mkdir(parents=True, exist_ok=True)
     seen_news, seen_papers = history()
-    news, papers = collect_news(seen_news), collect_papers(seen_papers)
+    news, papers = select_news(collect_news(seen_news)), collect_papers(seen_papers)
     if not news and not papers:
         sys.exit("Every source failed; keeping yesterday's edition.")
     ai = summarise(news, papers)

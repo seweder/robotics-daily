@@ -43,5 +43,7 @@
   "llm": {
     "base_url": "https://inference.verda.com/v1",
     "model": "deepseek-4-1-flash-1214"
-  }
+  },
+  "news_min_score": 6,
+  "news_focus": "The reader is a robotics engineer who wants concrete, specific developments. Score high: new robots or hardware with real capabilities, research results, new models, datasets or open-source tools, real deployments with numbers, major funding or acquisitions of robotics companies, regulation that directly affects robots. Score low: roundups, opinion, interviews, trend pieces, event or award announcements, product marketing, general automation, AI or business news without a robot at its centre."
 }
