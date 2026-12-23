@@ -18,7 +18,7 @@ Robohub | https://robohub.org/feed/
 ScienceDaily | https://www.sciencedaily.com/rss/computers_math/robotics.xml | robots only
 Robotics & Automation News | https://roboticsandautomationnews.com/feed/ | robots only
 
-# Conferences and journals, searched through Semantic Scholar.
+# Conferences and journals for the paper of the day, found through Semantic Scholar.
 # Short name | Full name exactly as Semantic Scholar writes it
 [Papers]
 ICRA | IEEE International Conference on Robotics and Automation
