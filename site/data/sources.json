@@ -1,0 +1,101 @@
+{
+ "checked": "2026-12-23",
+ "news": [
+  {
+   "name": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+   "ok": true,
+   "recent": 4
+  },
+  {
+   "name": "Tech Xplore",
+   "url": "https://techxplore.com/rss-feed/robotics-news/",
+   "ok": true,
+   "recent": 15
+  },
+  {
+   "name": "New Atlas",
+   "url": "https://newatlas.com/robotics/index.rss",
+   "ok": true,
+   "recent": 2
+  },
+  {
+   "name": "Humanoid Robotics Technology",
+   "url": "https://humanoidroboticstechnology.com/feed/",
+   "ok": true,
+   "recent": 7
+  },
+  {
+   "name": "TechCrunch",
+   "url": "https://techcrunch.com/category/robotics/feed/",
+   "ok": true,
+   "recent": 2
+  },
+  {
+   "name": "MIT News",
+   "url": "https://news.mit.edu/topic/mitrobotics-rss.xml",
+   "ok": true,
+   "recent": 1
+  },
+  {
+   "name": "Robohub",
+   "url": "https://robohub.org/feed/",
+   "ok": true,
+   "recent": 5
+  },
+  {
+   "name": "ScienceDaily",
+   "url": "https://www.sciencedaily.com/rss/computers_math/robotics.xml",
+   "ok": true,
+   "recent": 1
+  },
+  {
+   "name": "Robotics & Automation News",
+   "url": "https://roboticsandautomationnews.com/feed/",
+   "ok": true,
+   "recent": 8
+  }
+ ],
+ "papers": [
+  {
+   "name": "ICRA",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  },
+  {
+   "name": "IROS",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  },
+  {
+   "name": "RSS",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  },
+  {
+   "name": "CoRL",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  },
+  {
+   "name": "T-RO",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  },
+  {
+   "name": "RA-L",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  },
+  {
+   "name": "Science Robotics",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  },
+  {
+   "name": "IJRR",
+   "ok": false,
+   "why": "Semantic Scholar did not answer"
+  }
+ ]
+}

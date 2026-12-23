@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "built": "2026-12-23T17:02+00:00",
+ "built": "2026-12-23T18:04+00:00",
  "ai": true,
  "news": [
   {
@@ -8,85 +8,45 @@
    "url": "https://techxplore.com/news/2026-12-pliant-robot-fingertips-sticky-weight.html",
    "source": "Tech Xplore",
    "date": "2026-12-23",
-   "summary": "University of Michigan researchers built robot skin that senses the weight of a single Post-it note and adjusts grip force as a glass fills. It could give robots finer touch control."
+   "summary": "University of Michigan engineers built robot skin that detects the weight of a single Post-it note and adjusts grip force as a glass fills. It could give robots finer touch and force control."
   },
   {
    "title": "Wing completes more than one million US drone deliveries in 2026",
    "url": "https://roboticsandautomationnews.com/2026/12/23/wing-completes-more-than-one-million-us-drone-deliveries-in-2026/109318/",
    "source": "Robotics & Automation News",
    "date": "2026-12-23",
-   "summary": "Wing says it made over one million US drone deliveries in 2026, with 118,000 active households, about 9.8 times the prior year. It signals rapid growth in routine drone delivery."
+   "summary": "Wing reports over one million US drone deliveries in 2026, with 118,000 active households, about 9.8 times the prior year. The figures suggest drone delivery is scaling beyond trials."
   },
   {
    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
    "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
    "source": "IEEE Spectrum",
    "date": "2026-12-16",
-   "summary": "University of Hong Kong and Kinetix researchers built SMASH, a humanoid that plays table tennis using only onboard cameras, with sub-20-millisecond latency. It avoids costly motion capture rooms, which could cut humanoid deployment costs."
+   "summary": "Hong Kong and Kinetix researchers built a humanoid that plays table tennis using only onboard cameras, with sub-20-millisecond perception-to-action latency. It avoids costly motion capture rooms, which could cut humanoid deployment costs."
   },
   {
    "title": "Liquid electrodes in silicone tubes offer new opportunities for soft, self-sensing artificial muscles",
    "url": "https://techxplore.com/news/2026-12-liquid-electrodes-silicone-tubes-opportunities.html",
    "source": "Tech Xplore",
    "date": "2026-12-19",
-   "summary": "Northwestern researchers created artificial muscles from liquid electrodes in silicone tubes, 3D printed in varied shapes and sizes. The simplified method could let robots like fish-finned underwater machines fit their environments better."
+   "summary": "Northwestern researchers made artificial muscles from liquid electrodes in silicone tubes, 3D printed in varied shapes and sizes. The simplified method allows customizable actuators for robots such as underwater fish-fin designs."
   },
   {
    "title": "New artificial muscles could finally give robots a human touch",
    "url": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
    "source": "New Atlas",
    "date": "2026-12-18",
-   "summary": "Scientists developed artificial muscles that sense and regulate their own contractions, enabling delicate, coordinated robot movement. The work, linked to University of Pennsylvania, could give robots a more human-like touch."
+   "summary": "Scientists developed artificial muscles that sense and regulate their own contractions. This could let robots perform delicate, coordinated movements, though the report gives few technical details."
   },
   {
    "title": "Scientists give robots glowing skin that lights up with every move",
    "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
    "source": "ScienceDaily",
    "date": "2026-12-15",
-   "summary": "Researchers made flexible fibers that make soft robots glow as they move, letting motion be tracked without batteries or complex electronics. Applications include wearable tech, artificial skin, and medical or rescue robots."
+   "summary": "Researchers created flexible fibers that make soft robots glow as they move, enabling motion tracking without batteries or complex electronics. Applications include wearable tech, artificial skin, and medical or rescue robots."
   }
  ],
  "papers": [
-  {
-   "id": "2503.06669",
-   "title": "AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
-   "url": "https://arxiv.org/abs/2503.06669",
-   "authors": [
-    "AgiBot World Contributors",
-    "Qingwen Bu",
-    "Ji-Song Cai",
-    "Li Chen",
-    "Xi Cui",
-    "Yan Ding",
-    "Si-Yuan Feng",
-    "Shen-Yuan Gao",
-    "Xin-Dong He",
-    "Xuan Hu",
-    "Xu Huang",
-    "Shu Jiang"
-   ],
-   "date": "2025-03-09",
-   "venue": "IROS",
-   "why": "674 citations, among the most cited recent papers at the main robotics venues",
-   "bullets": [
-    {
-     "label": "Problem",
-     "text": "Robot manipulation lacks large, high-quality datasets, so generalist policies generalize poorly to new tasks and settings."
-    },
-    {
-     "label": "Idea",
-     "text": "AgiBot World: over 1 million trajectories, 217 tasks, five scenarios, standardized collection with human verification; GO-1 policy uses latent action representations."
-    },
-    {
-     "label": "Result",
-     "text": "Policies pre-trained on it beat Open X-Embodiment-trained ones by 30% on average; GO-1 exceeds 60% success on complex tasks, 32% above RDT."
-    },
-    {
-     "label": "Why it matters",
-     "text": "Robotics researchers and developers needing open data, tools, and models for general-purpose manipulation."
-    }
-   ]
-  },
   {
    "id": "2612.21936",
    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
@@ -111,52 +71,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing safety evaluations are machine-centric, checking motion and physical limits but not whether robot behavior actually harms people."
+     "text": "Prior safety tests for embodied AI check robot motion and physical limits, not whether actions actually harm people, and ignore task and environment context."
     },
     {
      "label": "Idea",
-     "text": "Embodied-SafeWorld benchmark: generates hazardous scenarios from safety concepts, with ESW-Vista for behavior generation and ESW-Arena for simulated execution, plus self-evolving red teaming."
+     "text": "A benchmark that generates hazardous worlds from safety concepts, then tests models on paired hazardous and safe tasks with adaptive red teaming."
     },
     {
      "label": "Result",
-     "text": "21.6K hazardous and safe task pairs across 9 risk categories and 6 task dimensions; evaluation of 23 models from 4 families shows widespread human-centric safety gaps."
+     "text": "21.6K task pairs, 9 risk categories, 6 task dimensions; evaluating 23 models from 4 families showed widespread human-centric safety gaps."
     },
     {
      "label": "Why it matters",
-     "text": "Embodied AI developers and safety evaluators who need to test policies for real-world human harm before deployment."
-    }
-   ]
-  },
-  {
-   "id": "2510.02252",
-   "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
-   "url": "https://arxiv.org/abs/2510.02252",
-   "authors": [
-    "João Pedro Araújo",
-    "Yanjie Ze",
-    "Pei Xu",
-    "Jia-Jun Wu",
-    "C. K. Liu"
-   ],
-   "date": "2025-10-02",
-   "venue": "ICRA",
-   "why": "326 citations, among the most cited recent papers at the main robotics venues",
-   "bullets": [
-    {
-     "label": "Problem",
-     "text": "Retargeting human motion to humanoid robots leaves artifacts like foot sliding and self-penetration, forcing heavy reward tuning for tracking policies."
-    },
-    {
-     "label": "Idea",
-     "text": "General Motion Retargeting (GMR), a new retargeter evaluated against PHC, ProtoMotions2, and a closed-source Unitree dataset with reward tuning suppressed."
-    },
-    {
-     "label": "Result",
-     "text": "Artifacts significantly reduce policy robustness, especially on dynamic or long sequences; GMR beats open-source methods in tracking and source fidelity, close to the closed-source baseline."
-    },
-    {
-     "label": "Why it matters",
-     "text": "Humanoid robotics teams building teleoperation and motion-tracking controllers who want reliable reference data."
+     "text": "Robot safety researchers and deployers who need to check whether policies harm people before real-world use."
     }
    ]
   },
@@ -184,57 +111,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "It was unclear how well agents can execute tasks from abstract goals through visual interaction in physics-based 3D environments."
+     "text": "No physics-based benchmark measured whether agents can turn abstract goals into visual 3D robot actions, including rule discovery and emergencies."
     },
     {
      "label": "Idea",
-     "text": "ARC-AGI-3D benchmark: 12 scenes, 48 tasks, paired standard and abstract prompts, with a High-Level cognitive track and a Native robot-control track."
+     "text": "A 3D benchmark with standard and abstract prompts, plus a high-level cognitive track and a native low-level control track across simulated robots."
     },
     {
      "label": "Result",
-     "text": "Top agent solves 45.8% of independent variants versus 88.1% for humans; emergencies remain largely unsolved (4/240); privileged replay confirms 48/48 task solvability."
+     "text": "Top agent solved 45.8% of variants (44/96) versus 88.1% for humans (846/960); emergencies mostly unsolved (4/240); native track solvability confirmed 48/48."
     },
     {
      "label": "Why it matters",
-     "text": "Embodied AI researchers benchmarking reasoning, planning, and control in simulated 3D worlds."
-    }
-   ]
-  },
-  {
-   "id": "10.1109/ICRA57385.2026.11695972",
-   "title": "GRAPE: Generalizing Robot Policy via Preference Alignment",
-   "url": "https://doi.org/10.1109/ICRA57385.2026.11695972",
-   "authors": [
-    "Zijian Zhang",
-    "Kai-Yuan Zheng",
-    "Zhaorun Chen",
-    "Joel Jang",
-    "Yi Li",
-    "Siwei Han",
-    "Chao-Qi Wang",
-    "Ming-Yu Ding",
-    "D. Fox",
-    "Hua-Xiu Yao"
-   ],
-   "date": "2026-06-01",
-   "venue": "ICRA",
-   "why": "149 citations, among the most cited recent papers at the main robotics venues",
-   "bullets": [
-    {
-     "label": "Problem",
-     "text": "Vision-language-action models rely on behavior cloning from successful expert rollouts, so they generalize poorly and cannot target goals like safety or efficiency."
-    },
-    {
-     "label": "Idea",
-     "text": "GRAPE aligns policies at trajectory level, learns implicit reward from successes and failures, and uses vision-language-model keypoints with customizable spatiotemporal constraints."
-    },
-    {
-     "label": "Result",
-     "text": "Success rates rise 51.79% in-domain and 58.20% on unseen tasks; collision rates drop 37.44% and rollout step length drops 11.15%."
-    },
-    {
-     "label": "Why it matters",
-     "text": "Robot learning researchers and practitioners wanting VLA policies tuned to varied objectives beyond task success."
+     "text": "Agent and robot-learning researchers comparing reasoning-driven control against low-level visuomotor policies."
     }
    ]
   },
@@ -262,56 +151,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing collaboration benchmarks test robots without humans, with scripted partners, or in simplified setups, and ignore inference latency."
+     "text": "Existing human-robot collaboration benchmarks use human-free settings, scripted partners, or simplified setups, and ignore inference latency."
     },
     {
      "label": "Idea",
-     "text": "COOK-E: five long-horizon kitchen tasks with an adaptive VLM-based human partner and a state engine, measuring completion, efficiency, human burden, and latency."
+     "text": "Five long-horizon kitchen tasks with an adaptive VLM-driven human partner, measuring completion, efficiency, human burden, and robot response."
     },
     {
      "label": "Result",
-     "text": "Human-robot teams perform worse than humans alone in simulation and reality, due to imprecise manipulation, weak planning, and high inference latency."
+     "text": "Human-robot teams performed worse than humans alone in simulation and reality, due to imprecise manipulation, weak planning, and high latency."
     },
     {
      "label": "Why it matters",
-     "text": "Teams developing embodied agents for real human-robot collaboration who need realistic evaluation."
-    }
-   ]
-  },
-  {
-   "id": "2509.26633",
-   "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
-   "url": "https://arxiv.org/abs/2509.26633",
-   "authors": [
-    "Lu-Jie Yang",
-    "Xiao-Yu Huang",
-    "Zhen Wu",
-    "Angjoo Kanazawa",
-    "Pieter Abbeel",
-    "Carmelo Sferrazza",
-    "C. K. Liu",
-    "Rocky Duan",
-    "Guan-Ya Shi"
-   ],
-   "date": "2025-09-30",
-   "venue": "ICRA",
-   "why": "280 citations, among the most cited recent papers at the main robotics venues",
-   "bullets": [
-    {
-     "label": "Problem",
-     "text": "Retargeting human motion for humanoids produces artifacts and ignores human-object and human-environment interactions needed for loco-manipulation."
-    },
-    {
-     "label": "Idea",
-     "text": "OmniRetarget uses an interaction mesh to preserve spatial and contact relationships, minimizing Laplacian deformation while enforcing kinematic constraints."
-    },
-    {
-     "label": "Result",
-     "text": "Over 8 hours of trajectories with better constraint satisfaction and contact preservation; proprioceptive RL policies run 30-second parkour and loco-manipulation on a Unitree G1 with 5 reward terms."
-    },
-    {
-     "label": "Why it matters",
-     "text": "Humanoid robotics researchers and engineers training whole-body locomotion and manipulation skills from human demonstrations."
+     "text": "Teams building generalist embodied agents or VLA models for shared workspaces with real people."
     }
    ]
   },
@@ -331,19 +183,157 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Training robot-use agents with a binary success reward is costly and cannot distinguish near-misses from no progress or brief from long reasoning."
+     "text": "Training robot-use agents with a binary success reward is costly and cannot distinguish near-misses from no progress, or brief from long reasoning."
     },
     {
      "label": "Idea",
-     "text": "PEAR-Go: Atomic-Task Training splits demos into short verifiable tasks, Thinking Allowance Reward discounts overlong reasoning, and Action-aware Context Dropping trims finished subtasks at inference."
+     "text": "Split demos into short verifiable atomic tasks, discount success for excessive thinking, and drop finished subtask context at inference."
     },
     {
      "label": "Result",
-     "text": "Training costs cut over 80% and inference tokens 78% on LIBERO, success rising 73.4% to 76.5%; zero-shot RoboLab tokens cut 80%, success 20.4% to 26.8%."
+     "text": "Over 80% lower training cost, 78% fewer inference tokens, success up from 73.4% to 76.5% on LIBERO; zero-shot RoboLab 20.4% to 26.8%."
     },
     {
      "label": "Why it matters",
-     "text": "Developers of robot-use agents who want cheaper training and inference without losing task success."
+     "text": "Engineers post-training VLM-based robot agents who want lower compute and token costs."
+    }
+   ]
+  },
+  {
+   "id": "2612.35234",
+   "title": "Keep Moving, Robot",
+   "url": "https://arxiv.org/abs/2612.35234",
+   "authors": [
+    "Shihua Zhang",
+    "Zhenxiong Tan",
+    "Shizun Wang",
+    "Qiuhong Shen",
+    "Xinchao Wang"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "43 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Synchronous VLM robot loops make the robot wait for each decoded command, breaking motion continuity, and controllers stop at intermediate targets."
+    },
+    {
+     "label": "Idea",
+     "text": "The VLM forecasts the next command while the robot moves; new observations correct the forecast, and motion blending switches targets early."
+    },
+    {
+     "label": "Result",
+     "text": "Faster, smoother execution on LIBERO, LIBERO-Plus, and LIBERO-PRO with comparable success rates; no exact numbers given."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Developers of native robot-use agents who need responsive, smooth control from slow vision-language models."
+    }
+   ]
+  },
+  {
+   "id": "2612.34071",
+   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.34071",
+   "authors": [
+    "Yongwei Chen",
+    "Zexin He",
+    "Zhi Hou",
+    "Xingang Pan"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "39 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Real-world robot trial and error is expensive, so robots get little experience; simulated trials are hard to make realistic enough to transfer."
+    },
+    {
+     "label": "Idea",
+     "text": "A vision-language agent builds a 3D scene in simulation, physics produces proxy videos, and a video diffusion renderer makes them photorealistic."
+    },
+    {
+     "label": "Result",
+     "text": "Beat four baselines on six rollout metrics; interaction-aware proxy cut LPIPS 10.4%; simulation record cut action segments 62.0% and execution time 39.7%."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Manipulation researchers and engineers wanting cheap simulated experience that improves real robot policies."
+    }
+   ]
+  },
+  {
+   "id": "2612.23913",
+   "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+   "url": "https://arxiv.org/abs/2612.23913",
+   "authors": [
+    "Ziyu Shan",
+    "Xiao Ma",
+    "Gaoyuan Wu",
+    "Dikai Liu",
+    "Yatian Pang",
+    "Lu Shi",
+    "Daquan Zhou",
+    "Ruihua Zhang",
+    "Duomin Wang",
+    "Ming-Yu Liu",
+    "Ziwei Wang"
+   ],
+   "date": "2026-12-15",
+   "venue": "arXiv",
+   "why": "38 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "World-action models need large video generators, making training expensive and inference slow because they synthesize future frames iteratively."
+    },
+    {
+     "label": "Idea",
+     "text": "Train a small latent gateway into a frozen video world model, then learn actions from its latent states without generating any video."
+    },
+    {
+     "label": "Result",
+     "text": "88.1% on LIBERO-Plus perturbations, 99.1% LIBERO, 90.8% RoboTwin 2.0; 9B model beats 16B base with 2.7x fewer FLOPs and up to 5x lower latency; 81.0% real-world success."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot policy researchers seeking strong manipulation performance without the cost of full video generation."
+    }
+   ]
+  },
+  {
+   "id": "2612.29342",
+   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+   "url": "https://arxiv.org/abs/2612.29342",
+   "authors": [
+    "Hao Chen",
+    "Guodong Lv",
+    "Kewei Zhang",
+    "Wenbo Huang",
+    "Yintianrun Zhang",
+    "Daquan Zhou"
+   ],
+   "date": "2026-12-17",
+   "venue": "arXiv",
+   "why": "35 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Recent world-action models rely on multi-billion-parameter pretrained backbones, too slow for high-frequency closed-loop control on consumer GPUs."
+    },
+    {
+     "label": "Idea",
+     "text": "A minimal latent flow-matching world-action model trained from scratch on compact frozen visual features, with a language-blind inverse dynamics model and rolling horizons."
+    },
+    {
+     "label": "Result",
+     "text": "78.7% on RoboTwin 2.0 C2R; 0.85B model reaches 80.7% on paraphrased LIBERO; 55M memory model 66.4% on hidden-cue tasks versus 21.0%; 15-30 Hz on one RTX 4090."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Engineers deploying fast, domain-specific manipulation policies on modest hardware."
     }
    ]
   }
