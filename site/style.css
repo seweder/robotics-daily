@@ -109,3 +109,4 @@ select{font:600 15px Schibsted,sans-serif;color:var(--ink);background:var(--bg);
 #jobbox .btn{color:var(--ink);border-color:var(--soft);font-size:16px;padding:12px 20px}#jobbox{padding-bottom:30px}
 @media(max-width:720px){#jobform{grid-template-columns:repeat(2,minmax(0,1fr))}#jobform label:first-child{grid-column:1/-1}nav a{padding-inline:10px}}
 #joblist li p{margin:4px 0 6px;max-width:70ch}
+#thesisnote{max-width:75ch;margin:0 0 14px}#thesisnote a{text-decoration:underline}

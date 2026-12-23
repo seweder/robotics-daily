@@ -11,6 +11,7 @@ function matching() {
 async function drawJobs() {
   try { jobs ??= (await load("jobs")).jobs } catch { $("jobcount").textContent = "No job list yet. It appears after the next daily run."; return }
   const all = matching(), fresh = new Date(Date.now() - 7 * 864e5).toLocaleDateString("sv");
+  $("thesisnote").hidden = $("jobtype").value !== "thesis";
   const firms = new Set(all.map(j => j.company)).size;
   $("jobcount").textContent = `${all.length} position${all.length === 1 ? "" : "s"} from ${firms} ${firms === 1 ? "company or lab" : "companies and labs"}, newest first`;
   $("joblist").innerHTML = all.slice(0, shown).map(j => `<li><div class="line"><span class="meta">${esc(j.company)}${j.place ? ", " + esc(j.place) : ""}</span>

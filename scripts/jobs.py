@@ -137,6 +137,6 @@ def collect(b):
     except Exception as e:
         b.log(f"::warning::theses failed: {e!r}")
         labs = [j for j in old if "id" in j]
-    rows = sorted([*jobs.values(), *labs], key=lambda j: (j["date"], j["company"]), reverse=True)
+    rows = sorted([*jobs.values(), *labs], key=lambda j: (j["date"], -j.pop("turn", 0), j["company"]), reverse=True)
     f.write_text(json.dumps({"date": str(b.TODAY), "jobs": rows}, ensure_ascii=False, indent=0))
     b.log(f"jobs: {len(rows)} in total")

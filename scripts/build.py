@@ -45,7 +45,7 @@ def read_sources(text):
         if section and len(parts) > 1 and parts[0] and parts[1]:
             pmlr = re.search(r";\s*PMLR:\s*([\w-]+)", parts[1])
             out[section].append({"name": parts[0], "url": parts[1].replace(pmlr[0], "") if pmlr else parts[1], "pmlr": pmlr[1] if pmlr else "",
-                                 "place": parts[2] if len(parts) > 2 else "", "filter": len(parts) > 2 and "robot" in parts[2].lower()})
+                                 "place": parts[2] if len(parts) > 2 else "", "filter": any("robots only" in p.lower() for p in parts[2:])})
         else:
             print(f"::warning::sources.txt: could not read this line: {line}", file=sys.stderr)
     return out

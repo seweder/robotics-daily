@@ -76,6 +76,15 @@ def read_lab(b, source, cache):
     return {"digest": digest, "first": (old or {}).get("first", str(b.TODAY)), "items": items}
 
 
+def tidy(title):
+    """Drop numbering and labels such as "785 - (New!)" or "Master Thesis Project:" around the real title."""
+    title = re.sub(r"^\d+\s*[–-]\s*", "", title)
+    title = re.sub(r"\((new!?|\d+ posi[^)]*)\)|\[(new!?|active|high priority)\]", "", title, flags=re.I).strip()
+    label = r"(?:(?:master|semester|bachelor)(?:['’]?s)?\s*(?:thesis|theses|project)?\s*/?\s*)+(?:thesis|project)?\s*(?:topic)?"
+    short = re.sub(rf"^\({label}\)\s*|^{label}\s*(?::|[–-] |on\s+)\s*", "", title, flags=re.I).strip(" “”\"")
+    return short if len(short) > 11 else title
+
+
 def collect(b, region):
     f = b.CACHE.parent / "theses.json"
     cache, new, out = json.loads(f.read_text()) if f.exists() else {}, {}, []
@@ -92,9 +101,18 @@ def collect(b, region):
         if not lab:
             continue
         new[url] = lab
+        turn, used = 0, set()
         for i in lab["items"]:
-            out.append({"id": f"{url}#{b.key(i['title'])[:60]}", "title": i["title"], "url": i["url"], "company": s["name"], "place": s["place"], "region": region(s["place"]),
+            i = {**i, "title": tidy(i["title"]), "level": ", ".join(x for x in ("bachelor", "semester", "master") if x in i["level"])}
+            if b.key(i["title"]) in used or s["filter"] and not b.TOPIC.search(i["title"] + " " + i["summary"]):
+                continue
+            used.add(b.key(i["title"]))
+            turn += 1
+            out.append({"turn": turn, "id": f"{url}#{b.key(i['title'])[:60]}", "title": i["title"], "url": i["url"], "company": s["name"], "place": s["place"], "region": region(s["place"]),
                         "type": "thesis", "date": i["since"], "fresh": i["since"] > lab["first"], "level": i["level"], "summary": i["summary"]})
+    for state in b.STATUS["theses"]:
+        if state["ok"]:
+            state["recent"] = sum(x["company"] == state["name"] for x in out)
     f.parent.mkdir(exist_ok=True)
     f.write_text(json.dumps(new, ensure_ascii=False, indent=0))
     return out
