@@ -1,49 +1,28 @@
 {
  "date": "2026-12-23",
- "built": "2026-12-23T16:11+00:00",
- "ai": false,
+ "built": "2026-12-23T16:59+00:00",
+ "ai": true,
  "news": [
   {
-   "title": "The Top 5 Robotics Stories of 2026",
-   "url": "https://spectrum.ieee.org/top-robots-stories-2026",
-   "source": "IEEE Spectrum",
-   "date": "2026-12-23",
-   "summary": "For better or worse (pretty sure it’s better, actually), 2026 was a somewhat less absolutely bonkers year for robotics compared to recent years. Don’t get me wrong—there’s still an uncomfortable amount of money being bet on robots solving…"
-  },
-  {
-   "title": "Happy holidays robot videos",
-   "url": "https://robohub.org/happy-holidays-robot-videos/",
-   "source": "Robohub",
-   "date": "2026-12-23",
-   "summary": "Thank you to everyone who sent in, or suggested, robot videos to celebrate the holidays. From a mini gingerbread to a dancing humanoid, share in the spirit of the season."
-  },
-  {
-   "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+   "title": "Wing completes more than one million US drone deliveries in 2026",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/wing-completes-more-than-one-million-us-drone-deliveries-in-2026/109318/",
    "source": "Robotics & Automation News",
    "date": "2026-12-23",
-   "summary": "What was once a distant dream of fully automated operations through lights-out manufacturing is fast becoming a viable option. But connected systems, autonomous decision-making and trusted data are pivotal to turning out the factory…"
+   "summary": "Wing says it completed over one million US drone deliveries in 2026, with 118,000 active households, about 9.8 times the prior year. The figures suggest drone delivery is moving from trials to repeat use."
   },
   {
-   "title": "Robots in society, business and culture: December 2026",
-   "url": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
-   "source": "Robohub",
-   "date": "2026-12-22",
-   "summary": "Image taken from π₁: Expanding the Horizon of Physical Autonomy. By Emmet Cole In our monthly series, we showcase a selection of robotics stories from society, business, research and culture, as we track the field’s ongoing journey from…"
-  },
-  {
-   "title": "Interview: How Ras Al Khaimah is preparing for autonomous transport",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-how-ras-al-khaimah-is-preparing-for-autonomous-transport/109312/",
+   "title": "WeRide and Uber select London as sixth city in autonomous taxi partnership",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/weride-and-uber-select-london-as-sixth-city-in-autonomous-taxi-partnership/109327/",
    "source": "Robotics & Automation News",
    "date": "2026-12-23",
-   "summary": "Ras Al Khaimah, one of the seven emirates of the United Arab Emirates, is exploring how autonomous vehicles could become part of its public transport network, beginning with controlled operations in waterfront communities. In October 2025…"
+   "summary": "WeRide and Uber plan to bring self-driving vehicles to London, the sixth city in their partnership, with road mapping and testing expected soon. It extends their robotaxi push into a major European market."
   },
   {
-   "title": "Interview: NODAL founder on bringing markerless motion capture into the workplace for robot training",
-   "url": "https://roboticsandautomationnews.com/2026/12/23/interview-nodal-founder-on-bringing-markerless-motion-capture-into-the-workplace-for-robot-training/109346/",
+   "title": "The Vitamin Shoppe selects Robust.AI robots for warehouse automation",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/the-vitamin-shoppe-selects-robust-ai-robots-for-warehouse-automation/109317/",
    "source": "Robotics & Automation News",
    "date": "2026-12-23",
-   "summary": "Training a humanoid robot to carry out practical work requires more than teaching it to recognize objects or understand spoken instructions. Developers also need data on how people move their bodies and hands when they perform tasks in…"
+   "summary": "The Vitamin Shoppe chose Robust.AI's Carter collaborative mobile robots for its Arizona distribution center, handling both online order picking and store replenishment. The deployment shows robots serving two warehouse workflows at once."
   }
  ],
  "papers": [
@@ -70,16 +49,20 @@
    "why": "674 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
-     "label": "",
-     "text": "We explore how scalable robot data can address real-world challenges for generalized robotic manipulation."
+     "label": "Problem",
+     "text": "Robot manipulation lacks large, high-quality datasets, so generalist policies generalize poorly and scale slowly."
     },
     {
-     "label": "",
-     "text": "Building on top of data, we introduce Genie Operator-1 (GO-1), a novel generalist policy that leverages latent action representations to maximize data utilization, demonstrating predictable performance scaling with increased data volume."
+     "label": "Idea",
+     "text": "A standardized collection pipeline with human verification builds AgiBot World, plus GO-1, a policy using latent action representations."
     },
     {
-     "label": "",
-     "text": "GO-1 exhibits exceptional capability in real-world dexterous and long-horizon tasks, achieving over 60% success rate on complex tasks and outperforming prior RDT approach by 32%."
+     "label": "Result",
+     "text": "Over 1 million trajectories, 217 tasks; 30% average gain over Open X-Embodiment training; over 60% success on complex tasks, 32% above RDT."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers and companies needing scalable, open data and pretrained manipulation policies."
     }
    ]
   },
@@ -106,16 +89,20 @@
    "why": "263 upvotes on Hugging Face Papers this week",
    "bullets": [
     {
-     "label": "",
-     "text": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment."
+     "label": "Problem",
+     "text": "Existing safety evaluations are machine-centric, checking motion and physical limits but not whether robots actually harm people."
     },
     {
-     "label": "",
-     "text": "Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI."
+     "label": "Idea",
+     "text": "A benchmark generating hazardous scenarios from safety concepts, with behavior generation, simulated execution, and self-evolving red teaming."
     },
     {
-     "label": "",
-     "text": "Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies."
+     "label": "Result",
+     "text": "21.6K hazardous and safe task pairs across 9 risk categories; evaluation of 23 models from 4 families found widespread human-centric safety gaps."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Embodied AI developers and safety reviewers who need to test robots for real-world human harm before deployment."
     }
    ]
   },
@@ -135,16 +122,20 @@
    "why": "326 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
-     "label": "",
-     "text": "Humanoid motion tracking policies are central to building teleoperation pipelines and hierarchical controllers, yet they face a fundamental challenge: the embodiment gap between humans and humanoid robots."
+     "label": "Problem",
+     "text": "Retargeting human motion to humanoids leaves artifacts like foot sliding and penetration, forcing heavy reward tuning to fix."
     },
     {
-     "label": "",
-     "text": "In this paper, we systematically evaluate how retargeting quality affects policy performance when excessive reward tuning is suppressed."
+     "label": "Idea",
+     "text": "General Motion Retargeting (GMR), a new retargeter evaluated with reward tuning suppressed to isolate retargeting quality effects."
     },
     {
-     "label": "",
-     "text": "Website: jaraujo98.github.io/retargeting matters."
+     "label": "Result",
+     "text": "GMR beat open-source PHC and ProtoMotions2 on tracking and motion faithfulness, approaching a closed-source Unitree baseline."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid researchers building motion tracking and teleoperation policies who want cleaner reference data."
     }
    ]
   },
@@ -171,16 +162,20 @@
    "why": "90 upvotes on Hugging Face Papers this week",
    "bullets": [
     {
-     "label": "",
-     "text": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments?"
+     "label": "Problem",
+     "text": "It was unclear how well agents execute tasks from abstract goals through visual interaction in physics-based 3D worlds."
     },
     {
-     "label": "",
-     "text": "We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control."
+     "label": "Idea",
+     "text": "A benchmark with 12 scenes and 48 tasks, pairing standard and abstract prompts, plus high-level and native robot control tracks."
     },
     {
-     "label": "",
-     "text": "For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track."
+     "label": "Result",
+     "text": "Top agent solved 45.8% of variants versus 88.1% for humans; emergencies largely unsolved at 4/240; native track solvability confirmed 48/48."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Agent and robotics researchers measuring reasoning, planning, and control in simulated 3D environments."
     }
    ]
   },
@@ -205,16 +200,20 @@
    "why": "149 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
-     "label": "",
-     "text": "Despite the recent advancements of vision-language-action (VLA) models on a variety of robotics tasks, they suffer from critical issues such as poor generalizability to unseen tasks, due to their reliance on behavior cloning exclusively from successful…"
+     "label": "Problem",
+     "text": "Vision-language-action models trained only on expert successes generalize poorly and cannot target goals like safety or efficiency."
     },
     {
-     "label": "",
-     "text": "To bridge this gap, we introduce GRAPE: Generalizing Robot Policy via Preference Alignment."
+     "label": "Idea",
+     "text": "GRAPE aligns policies on trajectories using preference modeling from successes and failures, guided by vision-language-model keypoint constraints."
     },
     {
-     "label": "",
-     "text": "Additionally, GRAPE can be aligned with various objectives, such as safety and efficiency, reducing collision rates by 37.44% and rollout step-length by 11.15%, respectively."
+     "label": "Result",
+     "text": "Success rates rose 51.79% in-domain and 58.20% on unseen tasks; collisions fell 37.44% and rollout length 11.15%."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot policy developers who want adaptable VLA models aligned to custom objectives."
     }
    ]
   },
@@ -241,16 +240,20 @@
    "why": "51 upvotes on Hugging Face Papers this week",
    "bullets": [
     {
-     "label": "",
-     "text": "Are current embodied policies ready to collaborate with real humans?"
+     "label": "Problem",
+     "text": "Benchmarks test embodied policies alone or with scripted partners, ignoring latency, so real human-robot collaboration readiness is unknown."
     },
     {
-     "label": "",
-     "text": "We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained…"
+     "label": "Idea",
+     "text": "COOK-E, five long-horizon kitchen tasks with an adaptive vision-language-model human partner and metrics for burden and latency."
     },
     {
-     "label": "",
-     "text": "Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone…"
+     "label": "Result",
+     "text": "Human-robot teams performed worse than humans alone in simulation and reality, due to imprecise manipulation, weak planning, and high latency."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Teams building collaborative robots and anyone evaluating embodied agents for shared human workspaces."
     }
    ]
   },
@@ -274,16 +277,20 @@
    "why": "280 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
-     "label": "",
-     "text": "A dominant paradigm for teaching humanoid robots complex skills is to retarget human motions as kinematic references to train reinforcement learning (RL) policies."
+     "label": "Problem",
+     "text": "Retargeting human motion to humanoids creates artifacts and ignores human-object and environment interactions needed for loco-manipulation."
     },
     {
-     "label": "",
-     "text": "To address this, we introduce OmniRetarget, an interaction-preserving data generation engine based on an interaction mesh that explicitly models and preserves the crucial spatial and contact relationships between an agent, the terrain, and manipulated objects."
+     "label": "Idea",
+     "text": "An interaction mesh preserves spatial and contact relationships, minimizing Laplacian deformation between human and robot meshes under kinematic constraints."
     },
     {
-     "label": "",
-     "text": "Such high-quality data enables proprioceptive RL policies to successfully execute long-horizon (up to 30 seconds) parkour and loco-manipulation skills on a Unitree G1 humanoid, trained with only 5 reward terms and simple domain randomization shared by all…"
+     "label": "Result",
+     "text": "Over 8 hours of retargeted trajectories; proprioceptive RL policies with 5 reward terms performed 30-second parkour and loco-manipulation on a Unitree G1."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid researchers needing high-quality motion data and simple training recipes for whole-body skills."
     }
    ]
   },
@@ -302,16 +309,20 @@
    "why": "49 upvotes on Hugging Face Papers this week",
    "bullets": [
     {
-     "label": "",
-     "text": "Robot-use agents (RUAs) control robots with general-purpose reasoning models."
+     "label": "Problem",
+     "text": "Training robot-use agents with binary success rewards is costly and cannot distinguish near-misses from no progress or brief from long reasoning."
     },
     {
-     "label": "",
-     "text": "To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs."
+     "label": "Idea",
+     "text": "PEAR-Go splits demos into atomic tasks, discounts success for excess thinking, and drops finished subtask context at inference."
     },
     {
-     "label": "",
-     "text": "On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%."
+     "label": "Result",
+     "text": "Training cost cut over 80%, inference tokens cut 78 to 80%; LIBERO success rose 73.4% to 76.5%, RoboLab 20.4% to 26.8%."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Developers training reasoning-model robot agents who need lower training and inference costs."
     }
    ]
   }
