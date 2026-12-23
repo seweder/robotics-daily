@@ -43,7 +43,9 @@ def read_sources(text):
             continue
         parts = [p.strip() for p in line.split("|")]
         if section and len(parts) > 1 and parts[0] and parts[1]:
-            out[section].append({"name": parts[0], "url": parts[1], "filter": len(parts) > 2 and "robot" in parts[2].lower()})
+            pmlr = re.search(r";\s*PMLR:\s*([\w-]+)", parts[1])
+            out[section].append({"name": parts[0], "url": parts[1].replace(pmlr[0], "") if pmlr else parts[1], "pmlr": pmlr[1] if pmlr else "",
+                                 "filter": len(parts) > 2 and "robot" in parts[2].lower()})
         else:
             print(f"::warning::sources.txt: could not read this line: {line}", file=sys.stderr)
     return out
@@ -337,18 +339,65 @@ def from_arxiv():
     return out
 
 
+def ask_scholar(pages=1, **params):
+    """Robotics papers of the last two years from Semantic Scholar, most cited first."""
+    head = {"x-api-key": os.environ["S2_API_KEY"]} if os.environ.get("S2_API_KEY") else {}
+    query = {"query": "robot | robotic | humanoid | manipulation | locomotion", "publicationDateOrYear": f"{TODAY - dt.timedelta(days=730)}:",
+             "sort": "citationCount:desc", "fields": "title,abstract,venue,publicationDate,citationCount,externalIds,authors,url", **params}
+    rows = []
+    for _ in range(pages):
+        raw = json.loads(get("https://api.semanticscholar.org/graph/v1/paper/search/bulk?" + urllib.parse.urlencode(query), head, tries=6))
+        rows += raw.get("data") or []
+        if not raw.get("token"):
+            break
+        query["token"] = raw["token"]
+        time.sleep(2)
+    return rows
+
+
+def proceedings(conference):
+    """Titles in the two newest official PMLR volumes of a conference, for example CoRL."""
+    site = "https://proceedings.mlr.press/"
+    index = clean(re.sub(r'<a href="/?(v\d+)/?"[^>]*>', r" [\1] ", get(site, tries=2).decode("utf-8", "replace")))
+    volumes = re.findall(r"\[(v\d+)\] Volume \d+ Proceedings of " + re.escape(conference) + r" (20\d\d)", index)
+    titles = set()
+    for volume, _ in sorted(volumes, key=lambda v: v[1], reverse=True)[:2]:
+        page = get(f"{site}{volume}/", tries=2).decode("utf-8", "replace")
+        titles |= {key(clean(x)) for x in re.findall(r'<p class="title">(.*?)</p>', page, re.S)}
+    if not titles:
+        raise ValueError(f"no PMLR volume found for {conference}")
+    return titles
+
+
 def from_semantic_scholar():
     """Most cited papers of the last two years at the main robotics venues."""
-    q = urllib.parse.urlencode({
-        "query": "robot | robotic | humanoid | manipulation | locomotion", "venue": ",".join(v for s in SOURCES["papers"] for v in spellings(s)),
-        "publicationDateOrYear": f"{TODAY - dt.timedelta(days=730)}:", "sort": "citationCount:desc",
-        "fields": "title,abstract,venue,publicationDate,citationCount,externalIds,authors,url"})
-    head = {"x-api-key": os.environ["S2_API_KEY"]} if os.environ.get("S2_API_KEY") else {}
-    raw = json.loads(get("https://api.semanticscholar.org/graph/v1/paper/search/bulk?" + q, head, tries=6))
+    names = [v for s in SOURCES["papers"] for v in spellings(s)]
     # The MDPI journal "Robotics" shares its name with RSS there, so leave it out.
-    rows = [p for p in raw.get("data") or [] if not str((p.get("externalIds") or {}).get("DOI")).startswith("10.3390/")]
+    real = lambda rows: [p for p in rows if p.get("title") and not str((p.get("externalIds") or {}).get("DOI")).startswith("10.3390/")]
+    found = {}
+    for p in real(ask_scholar(venue=",".join(names))):
+        found[key(p["title"])] = {**p, "venue": short_venue(p.get("venue") or "")}
     for s in SOURCES["papers"]:
-        n = sum(short_venue(p.get("venue") or "") == s["name"] for p in rows)
+        if s["pmlr"]:  # Semantic Scholar files few of these under the conference, so match the official title list
+            try:
+                titles, hits = proceedings(s["pmlr"]), 0
+                for p in ask_scholar(pages=4):
+                    if p.get("title") and key(p["title"]) in titles:
+                        found[key(p["title"])] = {**p, "venue": s["name"]}
+                        hits += 1
+                log(f"papers: {s['name']}: {hits} of {len(titles)} official papers matched")
+            except Exception as e:
+                log(f"::warning::official list of {s['name']} failed: {e}")
+        if not any(p["venue"] == s["name"] for p in found.values()):  # crowded out by more cited venues, so ask on its own
+            try:
+                time.sleep(2)
+                for p in real(ask_scholar(venue=",".join(spellings(s)))):
+                    found.setdefault(key(p["title"]), {**p, "venue": s["name"]})
+            except Exception as e:
+                log(f"::warning::{s['name']} on its own failed: {e}")
+    rows = list(found.values())
+    for s in SOURCES["papers"]:
+        n = sum(p["venue"] == s["name"] for p in rows)
         STATUS["papers"].append({"name": s["name"], "ok": n > 0, "recent": n, "why": "no papers found, check the full name"})
     out = []
     for p in rows:
@@ -358,11 +407,11 @@ def from_semantic_scholar():
         months = max(3, (TODAY - dt.date.fromisoformat(p["publicationDate"])).days / 30.4)
         out.append({"title": clean(p["title"]), "abstract": clean(p["abstract"]), "arxiv": ids.get("ArXiv"),
                     "doi": ids.get("DOI"), "link": p.get("url"), "authors": [a["name"] for a in p.get("authors") or []],
-                    "date": p["publicationDate"], "venue": short_venue(p["venue"]), "score": cites / months,
+                    "date": p["publicationDate"], "venue": p["venue"], "score": cites / months,
                     "why": f"{cites} citations, among the most cited recent papers at the main robotics venues"})
     out.sort(key=lambda p: -p["score"])
     CACHE.parent.mkdir(exist_ok=True)
-    CACHE.write_text(json.dumps({"date": str(TODAY), "status": STATUS["papers"], "papers": out[:120]}, ensure_ascii=False, indent=0))
+    CACHE.write_text(json.dumps({"date": str(TODAY), "status": STATUS["papers"], "papers": out[:200]}, ensure_ascii=False, indent=0))
     return out
 
 

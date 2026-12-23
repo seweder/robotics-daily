@@ -46,12 +46,18 @@ Waymo | https://boards.greenhouse.io/waymo
 
 # Conferences and journals for the paper of the day, found through Semantic Scholar.
 # Short name | Full name exactly as Semantic Scholar writes it ; other spelling
+# "PMLR: CoRL" also uses the official list of papers at proceedings.mlr.press.
 [Papers]
 ICRA | IEEE International Conference on Robotics and Automation
 IROS | IEEE/RJS International Conference on Intelligent RObots and Systems
 RSS | Robotics: Science and Systems ; Robotics
-CoRL | Conference on Robot Learning
+CoRL | Conference on Robot Learning ; PMLR: CoRL
 T-RO | IEEE Transactions on robotics
 RA-L | IEEE Robotics and Automation Letters
 Science Robotics | Science Robotics ; Sci. Robotics
 IJRR | The international journal of robotics research
+Humanoids | IEEE-RAS International Conference on Humanoid Robots
+RoboSoft | International Conference on Soft Robotics
+HRI | IEEE/ACM International Conference on Human-Robot Interaction
+Journal of Field Robotics | Journal of Field Robotics
+Nature Machine Intelligence | Nature Machine Intelligence

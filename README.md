@@ -17,7 +17,7 @@ If a run fails because of rate limits at Semantic Scholar, request a free key th
 - **News:** RSS feeds.
 - **Jobs:** the open job lists of the companies in `sources.txt`, read by `scripts/jobs.py`. Office roles are left out. Roundups, interviews and similar are dropped by rule. With a key, the model then scores the rest against `news_focus`, and only items with at least `news_min_score` appear. Edit `news_focus` to change what counts as interesting.
 - **Papers:** three sources, mixed so that established and brand-new work alternate:
-  - Semantic Scholar: citations per month over the last two years at ICRA, IROS, RSS, CoRL, T-RO, RA-L, Science Robotics and IJRR
+  - Semantic Scholar: citations per month over the last two years at ICRA, IROS, RSS, CoRL, and the other venues in `sources.txt`. CoRL papers are matched against the official PMLR title list
   - Hugging Face Papers: community upvotes in the last week
   - arXiv cs.RO: new preprints whose authors report an award, an oral or an acceptance
 
