@@ -90,7 +90,7 @@ footer{padding-block:28px 40px;font-size:14px;color:var(--soft)}
 .forms .sort{font-weight:400;font-size:15px;color:var(--soft);margin-top:10px}
 select{font:600 15px Schibsted,sans-serif;color:var(--ink);background:var(--bg);border:0;padding:10px 4px;cursor:pointer}
 #manual{margin-top:12px}#manual input{margin-top:8px}#added{margin:12px 0 0}#added a{color:var(--ink);text-decoration:underline}
-#found{margin-top:34px}#found .line .text{margin:0}
+#found{margin-top:34px}#found .line .text{margin:0;flex:none}
 #results h3{font-size:20px;font-weight:700;margin:3px 0}
 #results .star{color:var(--soft);width:44px;justify-content:center;margin:-8px -12px -8px 0}#results .star[aria-pressed=true]{color:light-dark(#d4521f,#ff8a5c)}
 #results details summary{cursor:pointer;padding:6px 0}#results details li{padding:3px 0;max-width:70ch}
