@@ -22,8 +22,8 @@
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
-   "ok": false,
-   "why": "this page has no RSS feed"
+   "ok": true,
+   "recent": 7
   },
   {
    "name": "TechCrunch",
@@ -59,14 +59,14 @@
  "papers": [
   {
    "name": "ICRA",
-   "ok": true,
-   "recent": 300,
+   "ok": false,
+   "recent": 0,
    "why": "no papers found, check the full name"
   },
   {
    "name": "IROS",
-   "ok": true,
-   "recent": 205,
+   "ok": false,
+   "recent": 0,
    "why": "no papers found, check the full name"
   },
   {
@@ -78,19 +78,19 @@
   {
    "name": "CoRL",
    "ok": true,
-   "recent": 2,
+   "recent": 6,
    "why": "no papers found, check the full name"
   },
   {
    "name": "T-RO",
-   "ok": true,
-   "recent": 131,
+   "ok": false,
+   "recent": 0,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RA-L",
-   "ok": true,
-   "recent": 340,
+   "ok": false,
+   "recent": 0,
    "why": "no papers found, check the full name"
   },
   {
@@ -101,8 +101,56 @@
   },
   {
    "name": "IJRR",
+   "ok": false,
+   "recent": 0,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "ICRA",
+   "ok": false,
+   "recent": 0,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "IROS",
+   "ok": false,
+   "recent": 0,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "RSS",
+   "ok": false,
+   "recent": 0,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "CoRL",
    "ok": true,
-   "recent": 22,
+   "recent": 6,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "T-RO",
+   "ok": false,
+   "recent": 0,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "RA-L",
+   "ok": false,
+   "recent": 0,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "Science Robotics",
+   "ok": false,
+   "recent": 0,
+   "why": "no papers found, check the full name"
+  },
+  {
+   "name": "IJRR",
+   "ok": false,
+   "recent": 0,
    "why": "no papers found, check the full name"
   }
  ]
