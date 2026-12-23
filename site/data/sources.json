@@ -201,7 +201,7 @@
    "name": "Humanoid",
    "url": "https://jobs.ashbyhq.com/humanoid",
    "ok": true,
-   "recent": 55
+   "recent": 56
   },
   {
    "name": "Wayve",
@@ -282,7 +282,7 @@
    "name": "CREATE Lab, EPFL",
    "url": "https://www.epfl.ch/labs/create/create-lab/student-projects/",
    "ok": true,
-   "recent": 14
+   "recent": 13
   },
   {
    "name": "LASA, EPFL",
@@ -297,16 +297,10 @@
    "recent": 2
   },
   {
-   "name": "Intelligent Systems (LIS), EPFL",
-   "url": "https://inside.epfl.ch/lis/available-projects",
-   "ok": true,
-   "recent": 0
-  },
-  {
    "name": "Idiap, EPFL",
    "url": "https://www.epfl.ch/labs/idiap/student-projects/",
    "ok": true,
-   "recent": 37
+   "recent": 6
   },
   {
    "name": "DLR Robotics and Mechatronics",
@@ -324,7 +318,7 @@
    "name": "Cyber-Physical Systems, TU Munich",
    "url": "https://www.ce.cit.tum.de/en/cps/open-student-theses/",
    "ok": true,
-   "recent": 26
+   "recent": 20
   },
   {
    "name": "Autonomous Vehicles, TU Munich",
