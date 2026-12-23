@@ -12,7 +12,7 @@ const store = {
 let saved = store.get("saved", {}), edition = null, index = [], pick = 0;
 const keep = () => { if (!store.set("saved", saved)) $("foot").textContent = "This browser blocks storage, so saved papers will be lost when you close the page." };
 
-const FIELDS = [["problem", "Problem", "What did not work before?"], ["solution", "Solution", "What is the trick, in one sentence?"], ["useful", "Useful for", "Where could I use this?"]];
+const FIELDS = [["problem", "Problem", "What did not work before?"], ["solution", "Solution", "What is the trick, in one sentence?"], ["useful", "Personal use", "Where could I use this?"]];
 const noted = p => FIELDS.some(([k]) => p?.notes?.[k]);
 // Unsaved text is kept as a draft, so it survives a reload or switching papers.
 let drafts = store.get("drafts", {});
