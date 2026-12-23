@@ -10,6 +10,8 @@ import re
 import urllib.parse
 import xml.etree.ElementTree as ET
 
+import theses
+
 SERVICES = [
     ("lever", r"(?:jobs|api)\.(eu\.)?lever\.co/(?:v0/postings/)?([\w.-]+)"),
     ("greenhouse", r"greenhouse\.io/(?:v1/boards/)?(?:embed/job_board(?:/js)?\?for=)?()([\w-]+)"),
@@ -123,13 +125,18 @@ def collect(b):
             b.STATUS["jobs"].append({**state, "ok": True, "recent": len(got)})
             b.log(f"jobs: {s['name']}: {len(got)}, {sum('intern' in j['type'] for j in got)} internships, {sum('thesis' in j['type'] for j in got)} theses")
         except Exception as e:
-            got = [j for j in old if j["company"] == s["name"]]  # keep the last known list for now
+            got = [j for j in old if j["company"] == s["name"] and "id" not in j]  # keep the last known list for now
             why = "it no longer has a job list at this address" if getattr(e, "code", None) == 404 else b.reason(e)
             b.STATUS["jobs"].append({**state, "ok": False, "why": why})
             b.log(f"::warning::jobs {s['name']} failed: {e!r}")
         for j in got:
             j["date"] = j["date"] or seen.get(j["url"]) or str(b.TODAY)
             jobs[j["url"]] = j
-    rows = sorted(jobs.values(), key=lambda j: (j["date"], j["company"]), reverse=True)
+    try:
+        labs = theses.collect(b, region)
+    except Exception as e:
+        b.log(f"::warning::theses failed: {e!r}")
+        labs = [j for j in old if "id" in j]
+    rows = sorted([*jobs.values(), *labs], key=lambda j: (j["date"], j["company"]), reverse=True)
     f.write_text(json.dumps({"date": str(b.TODAY), "jobs": rows}, ensure_ascii=False, indent=0))
     b.log(f"jobs: {len(rows)} in total")

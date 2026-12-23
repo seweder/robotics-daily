@@ -15,6 +15,7 @@ If a run fails because of rate limits at Semantic Scholar, request a free key th
 
 - **Sources:** all news sites, conferences and journals are listed in `sources.txt`. Edit that file on GitHub to add or remove sources; it explains what works. Each page has a Sources list that shows whether they do.
 - **News:** RSS feeds.
+- **Theses:** the project pages of the labs in `sources.txt`. `scripts/theses.py` lets the model pick out open projects, keeps only titles that appear on the page, and reads a page again only when it changes.
 - **Jobs:** the open job lists of the companies in `sources.txt`, read by `scripts/jobs.py`. Office roles are left out. Roundups, interviews and similar are dropped by rule. With a key, the model then scores the rest against `news_focus`, and only items with at least `news_min_score` appear. Edit `news_focus` to change what counts as interesting.
 - **Papers:** three sources, mixed so that established and brand-new work alternate:
   - Semantic Scholar: citations per month over the last two years at ICRA, IROS, RSS, CoRL, and the other venues in `sources.txt`. CoRL papers are matched against the official PMLR title list

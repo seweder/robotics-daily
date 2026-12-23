@@ -46,6 +46,27 @@ Apptronik | https://boards.greenhouse.io/apptronik
 Neuralink | https://boards.greenhouse.io/neuralink
 Waymo | https://boards.greenhouse.io/waymo
 
+# Theses:   Lab | Page that lists the open projects | City, Country
+#   Works: pages that show the project titles as text.
+#   Does not work: SiROP (does not allow automatic reading), pages behind a login.
+[Theses]
+Robotics and Perception Group, UZH | https://rpg.ifi.uzh.ch/student_projects.php | Zurich, Switzerland
+CREATE Lab, EPFL | https://www.epfl.ch/labs/create/create-lab/student-projects/ | Lausanne, Switzerland
+LASA, EPFL | https://www.epfl.ch/labs/lasa/student-projects/ | Lausanne, Switzerland
+BioRob, EPFL | https://biorob.epfl.ch/students/projects/ | Lausanne, Switzerland
+Intelligent Systems (LIS), EPFL | https://inside.epfl.ch/lis/available-projects | Lausanne, Switzerland
+Idiap, EPFL | https://www.epfl.ch/labs/idiap/student-projects/ | Martigny, Switzerland
+DLR Robotics and Mechatronics | https://www.dlr.de/en/rm/jobs/students | Munich, Germany
+Robotics and AI (AIR), TU Munich | https://www.ce.cit.tum.de/en/air/thesis-proposals/ | Munich, Germany
+Cyber-Physical Systems, TU Munich | https://www.ce.cit.tum.de/en/cps/open-student-theses/ | Munich, Germany
+Autonomous Vehicles, TU Munich | https://www.mos.ed.tum.de/en/avs/our-student-projects/ | Munich, Germany
+Intelligent Autonomous Systems, TU Darmstadt | https://www.ias.informatik.tu-darmstadt.de/Theses/OpenTopics | Darmstadt, Germany
+PEARL Lab, TU Darmstadt | https://pearl-lab.com/theses/offered-topics/ | Darmstadt, Germany
+Autonomous Learning Robots, KIT | https://alr-kit.de/theses/ | Karlsruhe, Germany
+Humanoid Robots Lab, Uni Bonn | https://www.hrl.uni-bonn.de/theses | Bonn, Germany
+Autonomous Multi-Robots, TU Delft | https://autonomousrobots.nl/student-projects/ | Delft, Netherlands
+Intelligent Robotics, Aalto | https://irobotics.aalto.fi/master-thesis/ | Espoo, Finland
+
 # Conferences and journals for the paper of the day, found through Semantic Scholar.
 # Short name | Full name exactly as Semantic Scholar writes it ; other spelling
 # "PMLR: CoRL" also uses the official list of papers at proceedings.mlr.press.
