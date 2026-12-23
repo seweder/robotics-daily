@@ -14,7 +14,10 @@ const keep = () => { if (!store.set("saved", saved)) $("foot").textContent = "Th
 
 const FIELDS = [["problem", "Problem", "What did not work before?"], ["solution", "Solution", "What is the trick, in one sentence?"], ["useful", "Useful for", "Where could I use this?"]];
 const noted = p => FIELDS.some(([k]) => p?.notes?.[k]);
-const fields = (id, p) => `<div class="notes">${FIELDS.map(([k, l, h]) => `<label>${l}<textarea data-id="${esc(id)}" data-k="${k}" placeholder="${h}">${esc(p?.notes?.[k])}</textarea></label>`).join("")}</div>`;
+// Unsaved text is kept as a draft, so it survives a reload or switching papers.
+let drafts = store.get("drafts", {});
+const fields = (id, p) => `<div class="notes">${FIELDS.map(([k, l, h]) => `<label>${l}<textarea data-id="${esc(id)}" data-k="${k}" placeholder="${h}">${esc((drafts[id] || p?.notes)?.[k])}</textarea></label>`).join("")}</div>
+  <div class="act save"><button class="btn" data-save="${esc(id)}" ${drafts[id] ? "" : "disabled"}>Save notes</button><span class="meta" role="status">${drafts[id] ? "Not saved yet" : noted(p) ? "Saved in your archive" : ""}</span></div>`;
 const entry = p => ({ title: p.title, url: p.url, venue: p.venue, bullets: p.bullets, at: new Date().toLocaleDateString("sv"), notes: {} });
 
 function drawNews() {
@@ -34,7 +37,7 @@ function drawPaper() {
     <div class="act"><a class="btn go" href="${link(p.url)}" ${ext}>Read the paper</a>
     ${all.length > 1 ? `<button class="btn" id="next">${pick < all.length - 1 ? "Show me another" : "Back to the first"}</button>` : ""}
     <span class="meta">${pick + 1} of ${all.length} picks today</span></div>
-    <h4>Your notes</h4>${fields(p.id, saved[p.id])}<p class="meta">Writing a note saves the paper to your archive.</p>`;
+    <h4>Your notes</h4>${fields(p.id, saved[p.id])}`;
   $("star").onclick = () => {
     if (saved[p.id]) { if (noted(saved[p.id])) { location.hash = "archive"; return } delete saved[p.id] }
     else saved[p.id] = entry(p);
@@ -60,13 +63,20 @@ function drawArchive() {
 $("find").oninput = drawArchive;
 $("saved").oninput = $("paper").oninput = e => {
   const { id, k } = e.target.dataset; if (!id) return;
-  if (!saved[id]) { saved[id] = entry(edition.papers[pick]); $("star").setAttribute("aria-pressed", true); $("star").lastChild.data = "Saved" }
-  saved[id].notes = { ...saved[id].notes, [k]: e.target.value }; keep();
+  drafts[id] = { ...saved[id]?.notes, ...drafts[id], [k]: e.target.value }; store.set("drafts", drafts);
+  const bar = e.target.closest(".notes").nextElementSibling;
+  bar.firstChild.disabled = false; bar.lastChild.textContent = "Not saved yet";
 };
+document.addEventListener("click", e => {
+  const id = e.target.dataset?.save; if (!id || !drafts[id]) return;
+  if (!saved[id]) { saved[id] = entry(edition.papers[pick]); $("star").setAttribute("aria-pressed", true); $("star").lastChild.data = "Saved" }
+  saved[id].notes = drafts[id]; delete drafts[id]; store.set("drafts", drafts); keep();
+  e.target.disabled = true; e.target.nextElementSibling.textContent = "Saved in your archive";
+});
 $("saved").onclick = e => {
   const b = e.target, id = b.dataset.del; if (!id) return;
   if (noted(saved[id]) && !b.dataset.sure) { b.dataset.sure = 1; b.textContent = "Remove with your notes?"; return }
-  delete saved[id]; keep(); drawArchive();
+  delete saved[id]; delete drafts[id]; store.set("drafts", drafts); keep(); drawArchive();
 };
 $("export").onclick = () => {
   const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(saved, null, 1)], { type: "application/json" }));

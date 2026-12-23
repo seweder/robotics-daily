@@ -71,3 +71,5 @@ footer{padding-block:28px 40px;font-size:14px;color:var(--soft)}
 .paper h4{font:700 18px Schibsted,sans-serif;margin:40px 0 0;padding-top:22px;border-top:1px solid var(--online)}
 .paper textarea{color:var(--on);border-color:var(--online)}.paper textarea::placeholder{color:var(--onsoft)}
 @media(max-width:720px){.notes{grid-template-columns:minmax(0,1fr)}}
+.save{margin-top:14px}.save .btn{padding:12px 20px;font-size:16px}.btn:disabled{opacity:.45;cursor:default}
+#archive .btn{color:var(--ink);border-color:var(--soft)}
