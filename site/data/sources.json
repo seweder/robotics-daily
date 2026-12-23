@@ -22,8 +22,9 @@
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
-   "ok": true,
-   "recent": 7
+   "ok": false,
+   "why": "this website has no RSS feed",
+   "since": "2026-12-23"
   },
   {
    "name": "TechCrunch",
@@ -237,7 +238,7 @@
    "name": "Waymo",
    "url": "https://boards.greenhouse.io/waymo",
    "ok": true,
-   "recent": 183
+   "recent": 182
   }
  ]
 }
