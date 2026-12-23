@@ -160,23 +160,59 @@ def make_item(name, title, link, date, blurb, body):
         return {"title": title, "url": link, "source": name, "when": when, "text": clean(body or blurb)[:2500], "blurb": clean(blurb or body)}
 
 
-def read_feed(url, name):
-    """Read a feed. If the address is a normal web page, follow the feed it advertises."""
+def is_page(raw):
+    return re.search(rb"<html|<!doctype html", raw[:2000], re.I)
+
+
+def find_feed(url):
+    """Return (feed address, content). For a normal web page, look for its feed."""
     if not re.match(r"https?://", url):
         url = "https://" + url
     raw = get(url, tries=2)
-    if re.search(rb"<html|<!doctype html", raw[:2000], re.I):
-        for tag in re.findall(r"<link\b[^>]*>", raw.decode("utf-8", "replace"), re.I):
-            href = re.search(r"""href=["']([^"']+)""", tag, re.I)
-            if href and re.search(r"application/(rss|atom)\+xml", tag, re.I) and "comments" not in tag.lower():
-                raw = get(urllib.parse.urljoin(url, html.unescape(href[1])), tries=2)
-                break
-        else:
-            raise ValueError("this page has no RSS feed")
+    if not is_page(raw):
+        return url, raw
+    tries = []
+    for tag in re.findall(r"<link\b[^>]*>", raw.decode("utf-8", "replace"), re.I):
+        href = re.search(r"""href=["']([^"']+)""", tag, re.I)
+        if href and re.search(r"application/(rss|atom)\+xml", tag, re.I) and "comments" not in tag.lower():
+            tries.append(urllib.parse.urljoin(url, html.unescape(href[1])))
+    base = url.split("?")[0].rstrip("/") + "/"
+    for guess in ("feed", "rss", "rss.xml", "feed.xml", "atom.xml", "index.xml"):
+        tries.append(urllib.parse.urljoin(base, guess))
+    for feed in dict.fromkeys(tries):
+        try:
+            raw = get(feed, tries=1, timeout=20)
+            if not is_page(raw) and any(parse_feed(raw, "")):
+                return feed, raw
+        except Exception:
+            continue
+    raise ValueError("this website has no RSS feed")
+
+
+def read_feed(url, name):
     try:
-        return [i for i in parse_feed(raw, name) if i]
+        return [i for i in parse_feed(find_feed(url)[1], name) if i]
     except ET.ParseError:
         raise ValueError("this address is not a readable feed")
+
+
+def reason(e):
+    """Say in plain words why a source failed."""
+    code = getattr(e, "code", None)
+    if code in (401, 403):
+        return "the website blocks automatic reading"
+    if code == 404:
+        return "there is no page at this address"
+    if code == 429:
+        return "the website is limiting requests right now"
+    if code:
+        return f"the website reported an error ({code})"
+    return str(e) if isinstance(e, ValueError) else "the website did not answer"
+
+
+def previous_status():
+    f = DATA / "sources.json"
+    return json.loads(f.read_text()) if f.exists() else {}
 
 
 def collect_news(seen):
@@ -193,9 +229,7 @@ def collect_news(seen):
             items += got
         except Exception as e:
             log(f"::warning::news feed {f['name']} failed: {e}")
-            code = getattr(e, "code", None)
-            why = "blocks automatic reading" if code in (401, 403) else "address not found" if code == 404 else str(e) if isinstance(e, ValueError) else "not reachable"
-            STATUS["news"].append({**state, "ok": False, "why": why})
+            STATUS["news"].append({**state, "ok": False, "why": reason(e)})
     items.sort(key=lambda i: i["when"], reverse=True)
     pool, used, per = [], set(seen), {}
     for i in items:
@@ -432,6 +466,12 @@ def main():
                     "date": p["date"], "venue": p["venue"], "why": p["why"], "bullets": p["bullets"]} for p in papers]}
     if not STATUS["papers"]:
         STATUS["papers"] = [{"name": s["name"], "ok": False, "why": "Semantic Scholar did not answer"} for s in SOURCES["papers"]]
+    old = previous_status()
+    for kind, rows in STATUS.items():
+        before = {s["name"]: s for s in old.get(kind, [])}
+        for s in rows:
+            if not s["ok"]:  # remember since when it has been failing
+                s["since"] = before.get(s["name"], {}).get("since") or str(TODAY)
     (DATA / "sources.json").write_text(json.dumps({"checked": str(TODAY), **STATUS}, ensure_ascii=False, indent=1))
     (DATA / f"{TODAY}.json").write_text(json.dumps(edition, ensure_ascii=False, indent=1))
     index = []

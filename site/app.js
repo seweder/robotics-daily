@@ -83,17 +83,6 @@ function drawArchive() {
     ${q ? `<ul>${d.news.map(n => `<li><a href="${link(n.url)}" ${ext}>${esc(n.title)}</a> <span class="meta">${esc(n.source)}</span></li>`).join("")}</ul>` : `<span class="meta">${d.news.length} headlines</span>`}</li>`).join("") || "<li>No edition matches.</li>";
 }
 
-$("sources").ontoggle = async () => {
-  if (!$("sources").open || $("srcs").childElementCount) return;
-  const edit = `<p><a class="btn" href="https://github.com/seweder/robotics-daily/edit/main/sources.txt" ${ext}>Edit sources</a></p>
-    <p class="meta">Opens the list on GitHub. Only the owner can save changes. The site updates a few minutes later.</p>`;
-  try {
-    const s = await load("sources");
-    const row = x => `<li><span>${x.url ? `<a href="${link(x.url)}" ${ext}>${esc(x.name)}</a>` : esc(x.name)}</span>
-      <span class="meta${x.ok ? "" : " bad"}">${x.ok ? (x.url ? `${x.recent} recent article${x.recent === 1 ? "" : "s"}` : `${x.recent} papers`) : "Not working: " + esc(x.why)}</span></li>`;
-    $("srcs").innerHTML = `<div class="cols"><div><h3>News</h3><ul>${s.news.map(row).join("")}</ul></div><div><h3>Conferences and journals</h3><ul>${s.papers.map(row).join("")}</ul></div></div>${edit}<p class="meta">Last checked on ${day(s.checked)}.</p>`;
-  } catch { $("srcs").innerHTML = edit }
-};
 $("find").oninput = drawArchive;
 $("archive").oninput = $("paper").oninput = e => {
   const { id, k } = e.target.dataset; if (!id) return;
@@ -141,7 +130,7 @@ async function route() {
   const h = location.hash.slice(1), arch = h === "archive";
   const past = /^\d{4}-\d\d-\d\d$/.test(h), tab = arch || past ? "archive" : h === "papers" ? "papers" : "news";
   $("archive").hidden = !arch; $("today").hidden = arch;
-  $("tools").hidden = tab !== "papers"; $("newsbox").hidden = tab === "papers"; $("paperbox").hidden = tab === "news"; // a past edition shows both
+  $("tools").hidden = tab !== "papers"; $("newsbox").hidden = tab === "papers"; $("srcbox").hidden = tab === "archive"; $("paperbox").hidden = tab === "news"; // a past edition shows both
   document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   try {
     if (!index.length) index = await load("index");
@@ -151,7 +140,7 @@ async function route() {
     $("date").textContent = day(d);
     const old = (Date.now() - new Date(index[0].date + "T12:00")) / 864e5 > 1.6;
     $("notice").textContent = d !== index[0].date ? "You are reading a past edition." : old ? "This is the latest edition. Today's has not arrived yet." : "";
-    drawNews(); drawPaper(); globalThis.drawResults?.(); scrollTo(0, 0);
+    drawNews(); drawPaper(); globalThis.drawResults?.(); globalThis.drawSources?.(tab); scrollTo(0, 0);
     $("foot").textContent = edition.ai ? "Summaries are written by AI from the article feeds and paper abstracts. Check the source before you cite." : "Summaries are excerpts from the article feeds and paper abstracts.";
   } catch {
     if (arch) return drawArchive();

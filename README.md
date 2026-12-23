@@ -13,7 +13,7 @@ If a run fails because of rate limits at Semantic Scholar, request a free key th
 
 ## Where the content comes from
 
-- **Sources:** all news sites, conferences and journals are listed in `sources.txt`. Edit it on GitHub, or use "Edit sources" at the bottom of the News page, which also shows what is working.
+- **Sources:** all news sites, conferences and journals are listed in `sources.txt`. Each page has a Sources section that shows what is working and lets the owner add or remove sources. That opens a prefilled GitHub issue; `scripts/source.py` checks the source, updates the list and answers in the issue. You can also edit the file directly.
 - **News:** RSS feeds. Roundups, interviews and similar are dropped by rule. With a key, the model then scores the rest against `news_focus`, and only items with at least `news_min_score` appear. Edit `news_focus` to change what counts as interesting.
 - **Papers:** three sources, mixed so that established and brand-new work alternate:
   - Semantic Scholar: citations per month over the last two years at ICRA, IROS, RSS, CoRL, T-RO, RA-L, Science Robotics and IJRR

@@ -17,8 +17,7 @@
 <main>
   <div id="today">
     <div class="wrap intro"><h1 id="date">Loading today's edition</h1><p id="notice" role="status"></p></div>
-    <section class="wrap" id="newsbox" aria-label="News"><ol id="headlines"></ol>
-      <details id="sources"><summary>Sources</summary><div id="srcs"></div></details></section>
+    <section class="wrap" id="newsbox" aria-label="News"><ol id="headlines"></ol></section>
     <section class="wrap" id="tools" aria-label="Find and add papers" hidden>
       <div class="forms">
         <form id="search"><label for="q">Search papers</label>
@@ -33,6 +32,7 @@
         <ul id="results" class="items"></ul><button class="btn" id="more" hidden>Show more</button></div>
     </section>
     <section class="paper" id="paperbox" aria-labelledby="ph"><div class="wrap" id="paper" aria-live="polite"></div></section>
+    <section class="wrap" id="srcbox" aria-label="Sources"><details id="sources"><summary id="srchead">Sources</summary><div id="srcs"></div></details></section>
   </div>
   <div id="archive" class="wrap" hidden>
     <h1>Archive</h1>
@@ -51,5 +51,6 @@
 <footer class="wrap" id="foot"></footer>
 <script src="app.js"></script>
 <script src="papers.js"></script>
+<script src="sources.js"></script>
 </body>
 </html>

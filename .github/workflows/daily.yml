@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "23 4 * * *" # 05:23 in Zurich in winter, 06:23 in summer
   workflow_dispatch:
+    inputs:
+      build:
+        description: Collect new content (otherwise only publish the site)
+        type: boolean
+        default: true
   push:
     branches: [main]
 
@@ -31,7 +36,7 @@ jobs:
           if [ -n "$BEFORE" ] && git diff --name-only "$BEFORE" HEAD 2>/dev/null | grep -qx sources.txt; then echo "sources=yes" >> "$GITHUB_OUTPUT"; fi
       - name: Build today's edition
         # A push only redeploys the site, unless the source list changed or there is no edition yet.
-        if: github.event_name != 'push' || hashFiles('site/data/index.json') == '' || steps.changed.outputs.sources == 'yes'
+        if: github.event_name == 'schedule' || inputs.build || hashFiles('site/data/index.json') == '' || steps.changed.outputs.sources == 'yes'
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
@@ -41,10 +46,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data cache
-          git diff --cached --quiet || { git commit -m "Edition $(date -u +%F)"; git push; }
+          git diff --cached --quiet || { git commit -m "Edition $(date -u +%F)"; git pull --rebase; git push; }
       - name: Version the files so browsers never mix old and new ones
         run: |
-          sed -i -E "s/(href|src)=\"(style\.css|app\.js|papers\.js)\"/\1=\"\2?v=${GITHUB_SHA::8}\"/" site/index.html
+          sed -i -E "s/(href|src)=\"(style\.css|app\.js|papers\.js|sources\.js)\"/\1=\"\2?v=${GITHUB_SHA::8}\"/" site/index.html
           grep -c "?v=" site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
