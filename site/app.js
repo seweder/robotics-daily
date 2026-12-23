@@ -38,20 +38,30 @@ $("headlines").onclick = e => {
   b.setAttribute("aria-pressed", !!saved[n.url]?.later);
 };
 
+// Papers you add by link join the picks of that day.
+let own = store.get("own", {});
+const picks = () => [...edition.papers, ...(own[edition.date] || []).filter(o => !edition.papers.some(p => p.id === o.id))];
+
 function drawPaper() {
-  const all = edition.papers, p = all[pick];
+  const all = picks(), p = all[pick], base = edition.papers.length;
   if (!p) { $("paper").innerHTML = '<h2 id="ph">Paper of the day</h2><p>No paper was found today. The next edition comes tomorrow.</p>'; return }
   const who = p.authors.length > 3 ? `${p.authors[0]} and ${p.authors.length - 1}${p.authors.length > 11 ? "+" : ""} others` : p.authors.join(", ");
-  $("paper").innerHTML = `<div class="head"><h2 id="ph">Paper of the day</h2>
+  $("paper").innerHTML = `<div class="head"><h2 id="ph">${p.own ? "Added by you" : pick ? "Another pick" : "Paper of the day"}</h2>
     <button class="star" id="star" aria-pressed="${!!saved[p.id]?.later}">${icon}${saved[p.id]?.later ? "Saved for later" : "Read later"}</button></div>
-    <h3>${esc(p.title)}</h3><div class="meta">${esc(who)}. ${esc(p.venue)}, ${day(p.date, { month: "long", year: "numeric" })}</div>
-    <p class="why">${esc(p.why)}</p>
+    <h3>${esc(p.title)}</h3><div class="meta">${who ? esc(who) + ". " : ""}${esc(p.venue)}${p.date ? ", " + day(p.date, { month: "long", year: "numeric" }) : ""}</div>
+    ${p.why ? `<p class="why">${esc(p.why)}</p>` : ""}
     <ul class="points">${p.bullets.map(b => `<li>${b.label ? `<b>${esc(b.label)}</b>` : ""}${esc(b.text)}</li>`).join("")}</ul>
     <div class="act"><a class="btn go" href="${link(p.url)}" ${ext}>Read the paper</a>
     ${all.length > 1 ? `<button class="btn" id="next">${pick < all.length - 1 ? "Show me another" : "Back to the first"}</button>` : ""}
-    <span class="meta">${pick + 1} of ${all.length} picks today</span></div>
+    <span class="meta">Pick ${p.own ? "+" + (pick + 1 - base) : pick + 1} of ${base}${all.length > base ? "+" + (all.length - base) : ""}</span>
+    ${p.own ? `<button class="text" id="drop">Remove from picks</button>` : ""}</div>
     <h4>Your notes</h4>${fields(p.id, saved[p.id])}`;
   $("star").onclick = () => { toggle(p.id, () => entry(p)); drawPaper(); $("star").focus() };
+  if ($("drop")) $("drop").onclick = () => {
+    own[edition.date] = own[edition.date].filter(o => o.id !== p.id); store.set("own", own);
+    if (saved[p.id]?.later) toggle(p.id);
+    pick = 0; store.set("pick", { date: edition.date, id: 0 }); drawPaper();
+  };
   if ($("next")) $("next").onclick = () => { pick = (pick + 1) % all.length; store.set("pick", { date: edition.date, id: pick }); drawPaper(); $("next").focus({ preventScroll: true }) };
 }
 
@@ -82,7 +92,7 @@ $("archive").oninput = $("paper").oninput = e => {
 };
 document.addEventListener("click", e => {
   const id = e.target.dataset?.save; if (!id || !drafts[id]) return;
-  saved[id] ??= entry(edition.papers[pick]);
+  saved[id] ??= entry(picks()[pick]);
   const p = saved[id], first = !noted(p);
   p.notes = drafts[id]; delete drafts[id]; store.set("drafts", drafts);
   if (noted(p) && first) { p.later = false; p.at = now() } // read, so it moves from Read later to My notes
@@ -126,7 +136,7 @@ async function route() {
     if (!index.length) index = await load("index");
     if (arch) { drawArchive(); scrollTo(0, 0); return }
     const d = index.some(x => x.date === h) ? h : index[0].date;
-    if (edition?.date !== d) { edition = await load(d); const c = store.get("pick", {}); pick = c.date === d && edition.papers[c.id] ? c.id : 0 }
+    if (edition?.date !== d) { edition = await load(d); const c = store.get("pick", {}); pick = c.date === d && picks()[c.id] ? c.id : 0 }
     $("date").textContent = day(d);
     const old = (Date.now() - new Date(index[0].date + "T12:00")) / 864e5 > 1.6;
     $("notice").textContent = d !== index[0].date ? "You are reading a past edition." : old ? "This is the latest edition. Today's has not arrived yet." : "";

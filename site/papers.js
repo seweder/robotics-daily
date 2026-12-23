@@ -77,7 +77,8 @@ async function lookup(url) {
   const ax = arxivId(url) || /(?:huggingface\.co\/papers|alphaxiv\.org\/\w+)\/(\d{4}\.\d{4,5})/.exec(url)?.[1] || /^(?:https:\/\/)?(?:arxiv:)?(\d{4}\.\d{4,5})(?:v\d+)?$/i.exec(url)?.[1];
   if (ax) {
     const a = (await getJSON(`https://api.datacite.org/dois/10.48550/arXiv.${ax}`)).data.attributes;
-    return { id: ax, title: clean(a.titles[0].title), url: `https://arxiv.org/abs/${ax}`, venue: "arXiv", bullets: excerpt(a.descriptions?.find(d => d.descriptionType === "Abstract")?.description) };
+    return { id: ax, title: clean(a.titles[0].title), url: `https://arxiv.org/abs/${ax}`, venue: "arXiv", authors: (a.creators || []).map(c => [c.givenName, c.familyName].filter(Boolean).join(" ") || c.name),
+      date: a.dates?.find(d => d.dateType === "Submitted")?.date.slice(0, 10), bullets: excerpt(a.descriptions?.find(d => d.descriptionType === "Abstract")?.description) };
   }
   let doi = /10\.\d{4,9}\/[^\s?#&]+/.exec(url)?.[0] ?? (/nature\.com\/articles\/([\w-]+)/.exec(url) ? "10.1038/" + RegExp.$1 : null);
   if (!doi) return null;
@@ -85,23 +86,32 @@ async function lookup(url) {
   try { return fromOpenAlex(await getJSON(`https://api.openalex.org/works/doi:${encodeURI(doi)}`)) }
   catch {
     const m = (await getJSON(`https://api.crossref.org/works/${encodeURIComponent(doi)}`)).message;
-    return { id: doi, title: clean(m.title?.[0]), url: `https://doi.org/${doi}`, venue: venue(m["container-title"]?.[0]), bullets: excerpt(m.abstract) };
+    return { id: doi, title: clean(m.title?.[0]), url: `https://doi.org/${doi}`, venue: venue(m["container-title"]?.[0]), bullets: excerpt(m.abstract),
+      authors: (m.author || []).map(a => [a.given, a.family].filter(Boolean).join(" ")), date: m.issued?.["date-parts"]?.[0]?.[0] ? m.issued["date-parts"][0].concat(1, 1).slice(0, 3).map(n => String(n).padStart(2, "0")).join("-") : null };
   }
 }
 $("url").oninput = () => { $("manual").hidden = true; $("title").value = ""; $("added").textContent = "" };
 $("add").onsubmit = async e => {
   e.preventDefault();
   const btn = e.submitter ?? $("add").querySelector("button"), typed = $("title").value.trim();
+  if (!edition) return;
   let url = $("url").value.trim().replace(/^http:/i, "https:"), p = null;
   if (!/^https:\/\//i.test(url)) url = "https://" + url;
   try { url = decodeURI(new URL(url).href) } catch { $("added").textContent = "That does not look like a link."; return }
   btn.disabled = true; $("added").textContent = "Looking it up…";
-  if (!$("manual").hidden && typed) p = { id: url, title: typed, url: encodeURI(url), venue: new URL(url).hostname.replace(/^www\./, ""), bullets: [] };
+  if (!$("manual").hidden && typed) p = { id: url, title: typed, url: encodeURI(url), venue: new URL(url).hostname.replace(/^www\./, ""), authors: [], date: null, bullets: [] };
   else p = await lookup(url).catch(() => null);
   btn.disabled = false;
   if (!p?.title) { $("manual").hidden = false; $("added").textContent = "No details found for this link. Type the title and press Add again."; $("title").focus(); return }
-  const had = saved[p.id];
-  if (had?.later || noted(had)) $("added").innerHTML = `Already in your <a href="#archive">archive</a>: ${esc(p.title)}`;
-  else { toggle(p.id, () => entry(p)); $("added").innerHTML = `Added to <a href="#archive">Read later</a>: ${esc(p.title)}`; if (edition) drawPaper(); drawResults() }
+  let at = picks().findIndex(x => x.id === p.id);
+  if (at < 0) {
+    own[edition.date] = [...(own[edition.date] || []), { ...p, own: true }]; store.set("own", own);
+    at = picks().length - 1;
+    // Also under Read later, so it is still there tomorrow. Saving notes moves it to My notes.
+    if (!saved[p.id]?.later && !noted(saved[p.id])) toggle(p.id, () => entry(p));
+    $("added").textContent = `Added to today's picks: ${p.title}`;
+  } else $("added").textContent = `Already in today's picks: ${p.title}`;
+  pick = at; store.set("pick", { date: edition.date, id: at }); drawPaper(); drawResults();
+  $("paperbox").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
   $("add").reset(); $("manual").hidden = true;
 };

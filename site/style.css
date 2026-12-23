@@ -95,3 +95,4 @@ select{font:600 15px Schibsted,sans-serif;color:var(--ink);background:var(--bg);
 #results .star{color:var(--soft);width:44px;justify-content:center;margin:-8px -12px -8px 0}#results .star[aria-pressed=true]{color:light-dark(#d4521f,#ff8a5c)}
 #results details summary{cursor:pointer;padding:6px 0}#results details li{padding:3px 0;max-width:70ch}
 @media(max-width:720px){.forms{grid-template-columns:minmax(0,1fr)}}
+.paper .text{color:var(--onsoft);margin:0}.paper .text:hover{color:var(--on)}
