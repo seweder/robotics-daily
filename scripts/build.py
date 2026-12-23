@@ -131,13 +131,13 @@ def collect_news(seen):
     pool, used, per = [], set(seen), {}
     for i in items:
         k = key(i["title"])
-        if k in used or not dt.timedelta(0) <= NOW - i["when"] <= dt.timedelta(days=5) or GENERIC.search(i["title"]):
+        if k in used or not dt.timedelta(0) <= NOW - i["when"] <= dt.timedelta(days=CFG["news_max_age_days"]) or GENERIC.search(i["title"]):
             continue
         if per.get(i["source"], 0) < 12:
             used.add(k)
             per[i["source"]] = per.get(i["source"], 0) + 1
             pool.append(i)
-    return pool[:45]
+    return pool[:60]
 
 
 def limited(items):
@@ -166,7 +166,7 @@ def select_news(pool):
             if len(scored) < len(pool) / 2:
                 raise ValueError("too few items were scored")
             events, best = set(), []
-            for n in sorted(scored, key=lambda n: -scored[n][0]):
+            for n in sorted(scored, key=lambda n: (NOW - pool[n]["when"]).days * 0.15 - scored[n][0]):
                 score, event = scored[n]
                 log(f"  {score:4} {pool[n]['source']}: {pool[n]['title'][:90]}")
                 if event not in events and (score >= CFG["news_min_score"] or len(best) < 3):
