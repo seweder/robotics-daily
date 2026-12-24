@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "built": "2026-12-24T08:03+00:00",
+ "built": "2026-12-24T15:53+00:00",
  "ai": true,
  "news": [
   {
@@ -8,14 +8,14 @@
    "url": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
    "source": "Tech Xplore",
    "date": "2026-12-18",
-   "summary": "Max Planck researchers built a robot leg with bioinspired circuitry that decides ground impact force in about a fifth of a millisecond, far faster than human reflexes. It could enable quicker, more stable locomotion."
+   "summary": "Max Planck researchers built a robot leg whose bioinspired circuitry decides ground impact force in a fifth of a millisecond, far faster than human reflexes. This could enable more responsive legged robots."
   },
   {
-   "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
-   "url": "https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html",
+   "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "url": "https://techxplore.com/news/2026-12-brain-robotic-thumb-instantly.html",
    "source": "Tech Xplore",
-   "date": "2026-12-15",
-   "summary": "Italian Institute of Technology researchers developed Kyon, a modular quadruped prototype with two arms that can switch between feet and wheels. It is aimed at disaster response applications."
+   "date": "2026-12-21",
+   "summary": "Researchers found the brain incorporates sensory input from an extra robotic thumb into its body map almost immediately. The result shows how quickly the brain can adapt to wearable robotic additions."
   }
  ],
  "papers": [
@@ -31,23 +31,23 @@
    ],
    "date": "2026-12-21",
    "venue": "arXiv",
-   "why": "78 upvotes on Hugging Face Papers this week",
+   "why": "60 upvotes on Hugging Face Papers this week",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Humanoid motion learning usually needs motion priors or a trained walking policy, and language-only self-improvement cannot verify physical execution."
+     "text": "Humanoid whole-body motion usually needs motion priors or a learned walking policy, and language-only self-improvement cannot verify physical execution."
     },
     {
      "label": "Idea",
-     "text": "A coding agent writes 50 Hz whole-body motion programs, runs them through a physical verifier (HERO-S, an odometry-aware tracker), diagnoses failures, and distills reusable skills without weight updates."
+     "text": "A coding agent writes 50 Hz motion programs, runs them through a physical verifier (HERO-S tracker), diagnoses failures, and distills reusable skills into context without weight updates."
     },
     {
      "label": "Result",
-     "text": "Solves 98.4% of 1,856 simulated scenes in one session (100% across eight), beating a learned-walking agent (76.5%); 89/90 SIMPLE layouts; 48.3% on HumanoidDojo; 53/60 real trials."
+     "text": "Solves 98.4% of 1,856 simulated scenes in one session (100% across eight), beating a learned-walking agent (76.5%); 89/90 SIMPLE layouts; 48.3% on HumanoidDojo."
     },
     {
      "label": "Why it matters",
-     "text": "Humanoid robotics researchers and developers who want generalist whole-body skills without training walking policies or collecting demonstrations."
+     "text": "Humanoid robotics researchers and engineers who want agent-driven motion synthesis and sim-to-real skill generation without training policies."
     }
    ]
   },
@@ -70,57 +70,55 @@
    ],
    "date": "2025-01-27",
    "venue": "RSS",
-   "why": "816 citations, among the most cited recent papers at the main robotics venues",
+   "why": "817 citations, among the most cited recent papers at the main robotics venues",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Robot foundation models often lack explicit 3D spatial understanding, limiting generalization and transfer of manipulation skills across robots."
+     "text": "Robot foundation models lack explicit spatial understanding, limiting generalization and transfer of manipulation skills across robots."
     },
     {
      "label": "Idea",
-     "text": "Adds Ego3D position encoding (3D info in observations) and adaptive action grids (discretized action space) to a vision-language-action model, pre-trained on 1.1M real robot episodes."
+     "text": "Add Ego3D position encoding to inject 3D into observations, and Adaptive Action Grids that discretize movement adaptively so action knowledge transfers across robots."
     },
     {
      "label": "Result",
-     "text": "Abstract reports superior zero-shot and multi-task results in simulation and real robots, plus effective fine-tuning by re-discretizing action grids for new setups; no numbers given."
+     "text": "Pre-trained on 1.1 million real robot episodes; strong zero-shot and multi-task results in simulation and real robots, with re-discretized grids enabling fine-tuning to new setups."
     },
     {
      "label": "Why it matters",
-     "text": "Robot learning researchers building generalist manipulation policies and teams adapting one model to new robot hardware."
+     "text": "Robot learning researchers and engineers building generalist vision-language-action policies that must adapt to new robots and environments."
     }
    ]
   },
   {
-   "id": "2612.30173",
-   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-   "url": "https://arxiv.org/abs/2612.30173",
+   "id": "2612.29072",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "url": "https://arxiv.org/abs/2612.29072",
    "authors": [
-    "Wei Wang",
-    "Xinchen Yu",
-    "Junchen Zhu",
-    "Chunze Lin",
-    "Qing Luan",
-    "Li Yi"
+    "Zigeng Chen",
+    "Zhenxiong Tan",
+    "Ruonan Yu",
+    "Xinchao Wang"
    ],
-   "date": "2026-12-18",
+   "date": "2026-12-17",
    "venue": "arXiv",
-   "why": "56 upvotes on Hugging Face Papers this week",
+   "why": "50 upvotes on Hugging Face Papers this week",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing agentic robot systems handle single fixed-goal manipulation and pause during deliberation, which fails for robots standing in public spaces with changing people."
+     "text": "Training robot-use agents with a binary success reward is costly and cannot distinguish near-misses from no progress, or brief from long reasoning."
     },
     {
      "label": "Idea",
-     "text": "A dual-rate runtime: System 1 handles live speech and safety stops, System 2 plans asynchronously, with event-sourced memory, causal output ownership, and guarded skills."
+     "text": "Atomic-Task Training splits demos into short verifiable subtasks, a Thinking Allowance Reward discounts overly long reasoning, and Action-aware Context Dropping trims finished subtasks at inference."
     },
     {
      "label": "Result",
-     "text": "On-robot runs stayed stable with no observed rise in interaction latency during concurrent reasoning; ablations and a reproducible evaluation protocol are reported, no numbers."
+     "text": "On LIBERO, training cost cut over 80% and inference tokens 78%, success up from 73.4% to 76.5%; zero-shot RoboLab tokens down 80%, success 20.4% to 26.8%."
     },
     {
      "label": "Why it matters",
-     "text": "Developers of service and social robots that must interact continuously with people in open, changing environments."
+     "text": "Teams deploying reasoning-model robot agents who need lower training and inference cost without losing task success."
     }
    ]
   },
@@ -148,19 +146,19 @@
    "bullets": [
     {
      "label": "Problem",
-     "text": "Humanoid neural controllers stay small, cover few behaviors, and train on few GPUs, so scaling gains seen in foundation models have not appeared."
+     "text": "Humanoid neural controllers stay small, cover few behaviors, and train on few GPUs, unlike scaled foundation models in other domains."
     },
     {
      "label": "Idea",
-     "text": "Scale motion tracking as the training task: larger networks, more motion-capture data, and more compute, with a real-time kinematic planner and a unified token space for teleoperation and VLA models."
+     "text": "Treat motion tracking as a scalable task: scale network (1.2M to 42M parameters), data (100M+ frames, 700 hours mocap), and compute (21,000 GPU hours), plus a planner and unified token space."
     },
     {
      "label": "Result",
-     "text": "Scaled from 1.2M to 42M parameters, over 100M frames (700 hours of motion capture), and 21,000 GPU hours; performance improved with compute and data diversity and generalized to unseen motions."
+     "text": "Performance improves steadily with compute and data diversity, generalizes to unseen motions, and supports VR teleoperation and VLA-driven whole-body locomanipulation."
     },
     {
      "label": "Why it matters",
-     "text": "Humanoid control researchers and teams wanting one generalist whole-body policy for navigation, VR teleoperation, and vision-language-action control."
+     "text": "Humanoid control researchers and robotics companies seeking a generalist whole-body controller as a foundation for downstream tasks."
     }
    ]
   },
@@ -184,23 +182,23 @@
    ],
    "date": "2026-12-16",
    "venue": "arXiv",
-   "why": "51 upvotes on Hugging Face Papers this week",
+   "why": "50 upvotes on Hugging Face Papers this week",
    "bullets": [
     {
      "label": "Problem",
-     "text": "Existing embodied benchmarks test robots alone, with scripted partners, or ignore inference latency, so real human-robot collaboration ability is unclear."
+     "text": "Existing embodied benchmarks test robots alone, with scripted partners, or in simplified setups, and ignore inference latency, so real human collaboration is unclear."
     },
     {
      "label": "Idea",
-     "text": "COOK-E: five long-horizon kitchen tasks with an adaptive VLM-driven human partner and a state engine, covering sequential and parallel collaboration, timing, and shared resources."
+     "text": "COOK-E offers five long-horizon kitchen tasks with an adaptive VLM-driven human partner, covering sequential and parallel collaboration, timing, and shared-resource constraints."
     },
     {
      "label": "Result",
-     "text": "Frontier agents (GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, Claude Fable 5.2) and VLA models formed teams that on average performed worse than humans alone, in simulation and reality."
+     "text": "Frontier agents (GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, Claude Fable 5.2) and VLA models show human-robot teams performing worse than humans alone in simulation and reality."
     },
     {
      "label": "Why it matters",
-     "text": "Researchers and developers evaluating embodied policies for real human-robot collaboration, especially in shared workspaces like kitchens."
+     "text": "Embodied AI researchers and benchmark designers evaluating whether policies are ready for real human-robot collaboration."
     }
    ]
   }

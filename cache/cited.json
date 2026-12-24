@@ -119,8 +119,8 @@
 ],
 "date": "2026-01-29",
 "venue": "RSS",
-"score": 62.27841945288753,
-"why": "674 citations, among the most cited recent papers at the main robotics venues"
+"score": 62.37082066869301,
+"why": "675 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
@@ -141,8 +141,8 @@
 ],
 "date": "2025-01-16",
 "venue": "RSS",
-"score": 45.92248939179632,
-"why": "1068 citations, among the most cited recent papers at the main robotics venues"
+"score": 45.965487977369165,
+"why": "1069 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
@@ -165,8 +165,8 @@
 ],
 "date": "2025-01-27",
 "venue": "RSS",
-"score": 35.641379310344824,
-"why": "816 citations, among the most cited recent papers at the main robotics venues"
+"score": 35.685057471264365,
+"why": "817 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control",
@@ -610,8 +610,8 @@
 ],
 "date": "2025-03-04",
 "venue": "RSS",
-"score": 15.9830303030303,
-"why": "347 citations, among the most cited recent papers at the main robotics venues"
+"score": 16.029090909090908,
+"why": "348 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
@@ -906,6 +906,25 @@
 "why": "250 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit",
+"abstract": "Generalizable humanoid loco-manipulation poses significant challenges, requiring coordinated whole-body control and precise, contact-rich object manipulation. To address this, this paper introduces HOMIE, a semi-autonomous teleoperation system that combines a reinforcement learning policy for body control mapped to a pedal, an isomorphic exoskeleton arm for arm control, and motion-sensing gloves for hand control, forming a unified cockpit to freely operate humanoids and establish a data flywheel. The policy incorporates novel designs, including an upper-body pose curriculum, a height-tracking reward, and symmetry utilization. These features enable the system to perform walking and squatting to specific heights while seamlessly adapting to arbitrary upper-body poses. The exoskeleton, by eliminating the reliance on inverse dynamics, delivers faster and more precise arm control. The gloves utilize Hall sensors instead of servos, allowing even compact devices to achieve 15 or more degrees of freedom and freely adapt to any model of dexterous hands. Compared to previous teleoperation systems, HOMIE stands out for its exceptional efficiency, completing tasks in half the time; its expanded working range, allowing users to freely reach high and low areas as well as interact with any objects; and its affordability, with a price of just $500. The system is fully open-source, demos and code can be found in our https://homietele.github.io/.",
+"arxiv": "2502.13013",
+"doi": "10.48550/arXiv.2502.13013",
+"link": "https://www.semanticscholar.org/paper/81248f230f1c6b392f88d3b56d90915585870c48",
+"authors": [
+"Qingwei Ben",
+"Fei-Yu Jia",
+"Jia Zeng",
+"Jun-Ting Dong",
+"Da-Hua Lin",
+"Jiang-Miao Pang"
+],
+"date": "2025-02-18",
+"venue": "RSS",
+"score": 11.050445103857566,
+"why": "245 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "FLARE: Robot Learning with Implicit World Modeling",
 "abstract": "We introduce $\\textbf{F}$uture $\\textbf{LA}$tent $\\textbf{RE}$presentation Alignment ($\\textbf{FLARE}$), a novel framework that integrates predictive latent world modeling into robot policy learning. By aligning features from a diffusion transformer with latent embeddings of future observations, $\\textbf{FLARE}$ enables a diffusion transformer policy to anticipate latent representations of future observations, allowing it to reason about long-term consequences while generating actions. Remarkably lightweight, $\\textbf{FLARE}$ requires only minimal architectural modifications -- adding a few tokens to standard vision-language-action (VLA) models -- yet delivers substantial performance gains. Across two challenging multitask simulation imitation learning benchmarks spanning single-arm and humanoid tabletop manipulation, $\\textbf{FLARE}$ achieves state-of-the-art performance, outperforming prior policy learning baselines by up to 26%. Moreover, $\\textbf{FLARE}$ unlocks the ability to co-train with human egocentric video demonstrations without action labels, significantly boosting policy generalization to a novel object with unseen geometry with as few as a single robot demonstration. Our results establish $\\textbf{FLARE}$ as a general and scalable approach for combining implicit world modeling with high-frequency robotic control.",
 "arxiv": "2505.15659",
@@ -938,25 +957,6 @@
 "venue": "CoRL",
 "score": 11.021305841924399,
 "why": "211 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit",
-"abstract": "Generalizable humanoid loco-manipulation poses significant challenges, requiring coordinated whole-body control and precise, contact-rich object manipulation. To address this, this paper introduces HOMIE, a semi-autonomous teleoperation system that combines a reinforcement learning policy for body control mapped to a pedal, an isomorphic exoskeleton arm for arm control, and motion-sensing gloves for hand control, forming a unified cockpit to freely operate humanoids and establish a data flywheel. The policy incorporates novel designs, including an upper-body pose curriculum, a height-tracking reward, and symmetry utilization. These features enable the system to perform walking and squatting to specific heights while seamlessly adapting to arbitrary upper-body poses. The exoskeleton, by eliminating the reliance on inverse dynamics, delivers faster and more precise arm control. The gloves utilize Hall sensors instead of servos, allowing even compact devices to achieve 15 or more degrees of freedom and freely adapt to any model of dexterous hands. Compared to previous teleoperation systems, HOMIE stands out for its exceptional efficiency, completing tasks in half the time; its expanded working range, allowing users to freely reach high and low areas as well as interact with any objects; and its affordability, with a price of just $500. The system is fully open-source, demos and code can be found in our https://homietele.github.io/.",
-"arxiv": "2502.13013",
-"doi": "10.48550/arXiv.2502.13013",
-"link": "https://www.semanticscholar.org/paper/81248f230f1c6b392f88d3b56d90915585870c48",
-"authors": [
-"Qingwei Ben",
-"Fei-Yu Jia",
-"Jia Zeng",
-"Jun-Ting Dong",
-"Da-Hua Lin",
-"Jiang-Miao Pang"
-],
-"date": "2025-02-18",
-"venue": "RSS",
-"score": 11.0053412462908,
-"why": "244 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference",
@@ -1269,8 +1269,8 @@
 ],
 "date": "2025-02-24",
 "venue": "RSS",
-"score": 7.8730538922155695,
-"why": "173 citations, among the most cited recent papers at the main robotics venues"
+"score": 7.9185628742514975,
+"why": "174 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Phantom: Training Robots Without Robots Using Only Human Videos",
@@ -1786,27 +1786,6 @@
 "why": "41 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations",
-"abstract": "We introduce ReWiND, a framework for learning robot manipulation tasks solely from language instructions without per-task demonstrations. Standard reinforcement learning (RL) and imitation learning methods require expert supervision through human-designed reward functions or demonstrations for every new task. In contrast, ReWiND starts from a small demonstration dataset to learn: (1) a data-efficient, language-conditioned reward function that labels the dataset with rewards, and (2) a language-conditioned policy pre-trained with offline RL using these rewards. Given an unseen task variation, ReWiND fine-tunes the pre-trained policy using the learned reward function, requiring minimal online interaction. We show that ReWiND's reward model generalizes effectively to unseen tasks, outperforming baselines by up to 2.4x in reward generalization and policy alignment metrics. Finally, we demonstrate that ReWiND enables sample-efficient adaptation to new tasks, beating baselines by 2x in simulation and improving real-world pretrained bimanual policies by 5x, taking a step towards scalable, real-world robot learning. See website at https://rewind-reward.github.io/.",
-"arxiv": "2505.10911",
-"doi": "10.48550/arXiv.2505.10911",
-"link": "https://www.semanticscholar.org/paper/9fa625528073fee005cf2d0fd2b2e9699a1af926",
-"authors": [
-"Jia-Hui Zhang",
-"Yu-Sen Luo",
-"Abrar Anwar",
-"S. Sontakke",
-"Joseph J. Lim",
-"Jesse Thomason",
-"Erdem Biyik",
-"Jesse Zhang"
-],
-"date": "2025-05-16",
-"venue": "CoRL",
-"score": 6.007495741056218,
-"why": "116 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "Surgical embodied intelligence for generalized task autonomy in laparoscopic robot-assisted surgery",
 "abstract": "Surgical robots capable of autonomously performing various tasks could enhance efficiency and augment human productivity in addressing clinical needs. Although current solutions have automated specific actions within defined contexts, they are challenging to generalize across diverse environments in general surgery. Embodied intelligence enables general-purpose robot learning with applications for daily tasks, yet its application in the medical domain remains limited. We introduced an open-source surgical embodied intelligence simulator for an interactive environment to develop reinforcement learning methods for minimally invasive surgical robots. Using such embodied artificial intelligence, this study further addresses surgical task automation, enabling zero-shot transfer of simulation-trained policies to real-world scenarios. The proposed method encompasses visual parsing, a perceptual regressor, policy learning, and a visual servoing controller, forming a paradigm that combines the advantages of data-driven policy and classic controller. The visual parsing uses stereo depth estimation and image segmentation with a visual foundation model to handle complex scenes. Experiments demonstrated autonomy in seven game-based skill training tasks on the da Vinci Research Kit, with a proof-of-concept study on haptic-assisted skill training as a practical application. Moreover, we conducted automation of five surgical assistive tasks with the Sentire surgical system on ex vivo animal tissues with various scenes, object sizes, instrument types, and illuminations. The learned policies were also validated in a live-animal trial for three tasks in dynamic in vivo surgical environments. We hope this open-source infrastructure, coupled with a general-purpose learning paradigm, will inspire and facilitate future research on embodied intelligence toward autonomous surgical robots.",
 "arxiv": null,
@@ -1838,8 +1817,29 @@
 ],
 "date": "2025-07-16",
 "venue": "Science Robotics",
-"score": 5.952851711026615,
-"why": "103 citations, among the most cited recent papers at the main robotics venues"
+"score": 6.010646387832699,
+"why": "104 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "ReWiND: Language-Guided Rewards Teach Robot Policies without New Demonstrations",
+"abstract": "We introduce ReWiND, a framework for learning robot manipulation tasks solely from language instructions without per-task demonstrations. Standard reinforcement learning (RL) and imitation learning methods require expert supervision through human-designed reward functions or demonstrations for every new task. In contrast, ReWiND starts from a small demonstration dataset to learn: (1) a data-efficient, language-conditioned reward function that labels the dataset with rewards, and (2) a language-conditioned policy pre-trained with offline RL using these rewards. Given an unseen task variation, ReWiND fine-tunes the pre-trained policy using the learned reward function, requiring minimal online interaction. We show that ReWiND's reward model generalizes effectively to unseen tasks, outperforming baselines by up to 2.4x in reward generalization and policy alignment metrics. Finally, we demonstrate that ReWiND enables sample-efficient adaptation to new tasks, beating baselines by 2x in simulation and improving real-world pretrained bimanual policies by 5x, taking a step towards scalable, real-world robot learning. See website at https://rewind-reward.github.io/.",
+"arxiv": "2505.10911",
+"doi": "10.48550/arXiv.2505.10911",
+"link": "https://www.semanticscholar.org/paper/9fa625528073fee005cf2d0fd2b2e9699a1af926",
+"authors": [
+"Jia-Hui Zhang",
+"Yu-Sen Luo",
+"Abrar Anwar",
+"S. Sontakke",
+"Joseph J. Lim",
+"Jesse Thomason",
+"Erdem Biyik",
+"Jesse Zhang"
+],
+"date": "2025-05-16",
+"venue": "CoRL",
+"score": 6.007495741056218,
+"why": "116 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance",
@@ -2415,6 +2415,29 @@
 "why": "98 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "GraspGen: A Diffusion-based Framework for 6-DOF Grasping with On-Generator Training",
+"abstract": "Grasping is a fundamental robot skill, yet despite significant research advancements, learning-based 6-DOF grasping approaches are still not turnkey and struggle to generalize across different embodiments and in-the-wild settings. We build upon the recent success on modeling the object-centric grasp generation process as an iterative diffusion process. Our proposed framework, GraspGen, consists of a Diffusion-Transformer architecture that enhances grasp generation, paired with an efficient discriminator to score and filter sampled grasps. We introduce a novel and performant on-generator training recipe for the discriminator. To scale GraspGen to both objects and grippers, we release a new simulated dataset consisting of over 53 million grasps. We demonstrate that GraspGen outperforms prior methods in simulations with singulated objects across different grippers, achieves state-of-the-art performance on the FetchBench benchmark for grasping in clutter, and performs well on a real robot with noisy visual observations.",
+"arxiv": "2507.13097",
+"doi": "10.1109/ICRA57385.2026.11696426",
+"link": "https://www.semanticscholar.org/paper/a13c440036522ed8d476d48eed5c8a86a52de876",
+"authors": [
+"Adithyavairavan Murali",
+"Balakumar Sundaralingam",
+"Yu-Wei Chao",
+"Wentao Yuan",
+"Jun Yamada",
+"Mark Carlson",
+"Fabio Ramos",
+"Stanley T. Birchfield",
+"D. Fox",
+"Clemens Eppner"
+],
+"date": "2025-07-17",
+"venue": "ICRA",
+"score": 4.979809523809523,
+"why": "86 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "Preserving and combining knowledge in robotic lifelong reinforcement learning",
 "abstract": "Humans can continually accumulate knowledge and develop increasingly complex behaviours and skills throughout their lives, which is a capability known as ‘lifelong learning’. Although this lifelong learning capability is considered an essential mechanism that makes up general intelligence, recent advancements in artificial intelligence predominantly excel in narrow, specialized domains and generally lack this lifelong learning capability. Here we introduce a robotic lifelong reinforcement learning framework that addresses this gap by developing a knowledge space inspired by the Bayesian non-parametric domain. In addition, we enhance the agent’s semantic understanding of tasks by integrating language embeddings into the framework. Our proposed embodied agent can consistently accumulate knowledge from a continuous stream of one-time feeding tasks. Furthermore, our agent can tackle challenging real-world long-horizon tasks by combining and reapplying its acquired knowledge from the original tasks stream. The proposed framework advances our understanding of the robotic lifelong learning process and may inspire the development of more broadly applicable intelligence. Humans continuously acquire knowledge and develop complex behaviours. Meng, Bing, Yao and colleagues present a robotic lifelong learning framework using a Bayesian non-parametric knowledge space, enabling agents to dynamically preserve and integrate knowledge from sequential tasks, enhancing adaptability.",
 "arxiv": null,
@@ -2475,29 +2498,6 @@
 "venue": "ICRA",
 "score": 4.925139664804469,
 "why": "58 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "GraspGen: A Diffusion-based Framework for 6-DOF Grasping with On-Generator Training",
-"abstract": "Grasping is a fundamental robot skill, yet despite significant research advancements, learning-based 6-DOF grasping approaches are still not turnkey and struggle to generalize across different embodiments and in-the-wild settings. We build upon the recent success on modeling the object-centric grasp generation process as an iterative diffusion process. Our proposed framework, GraspGen, consists of a Diffusion-Transformer architecture that enhances grasp generation, paired with an efficient discriminator to score and filter sampled grasps. We introduce a novel and performant on-generator training recipe for the discriminator. To scale GraspGen to both objects and grippers, we release a new simulated dataset consisting of over 53 million grasps. We demonstrate that GraspGen outperforms prior methods in simulations with singulated objects across different grippers, achieves state-of-the-art performance on the FetchBench benchmark for grasping in clutter, and performs well on a real robot with noisy visual observations.",
-"arxiv": "2507.13097",
-"doi": "10.1109/ICRA57385.2026.11696426",
-"link": "https://www.semanticscholar.org/paper/a13c440036522ed8d476d48eed5c8a86a52de876",
-"authors": [
-"Adithyavairavan Murali",
-"Balakumar Sundaralingam",
-"Yu-Wei Chao",
-"Wentao Yuan",
-"Jun Yamada",
-"Mark Carlson",
-"Fabio Ramos",
-"Stanley T. Birchfield",
-"D. Fox",
-"Clemens Eppner"
-],
-"date": "2025-07-17",
-"venue": "ICRA",
-"score": 4.921904761904762,
-"why": "85 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "UniTracker: Learning Universal Whole-Body Motion Tracker for Humanoid Robots",
@@ -3175,6 +3175,25 @@
 "why": "91 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "PyRoki: A Modular Toolkit for Robot Kinematic Optimization",
+"abstract": "Robot motion can have many goals. Depending on the task, we might optimize for pose error, speed, collision, or similarity to a human demonstration. Motivated by this, we present PyRoki: a modular, extensible, and deviceagnostic toolkit for solving kinematic optimization problems. PyRoki couples an interface for specifying kinematic variables and costs with an efficient nonlinear least squares optimizer. Unlike existing tools, it is also device-agnostic: optimization runs natively on CPU, GPU, and TPU. In this paper, we present (i) the design and implementation of PyRoki, (ii) motion retargeting and planning case studies that highlight the advantages of PyRoki’s modularity, and (iii) optimization benchmarking, where PyRoki can be 1.4-1.7x faster and converges to lower errors than cuRobo, an existing GPU-accelerated inverse kinematics library. The code is open-sourced at https://pyroki-toolkit.github.io.",
+"arxiv": "2505.03728",
+"doi": "10.1109/IROS60139.2025.11246651",
+"link": "https://www.semanticscholar.org/paper/fcf5f63be3c6c322cdc18160bf04e3bd21db393c",
+"authors": [
+"C. Kim",
+"Brent Yi",
+"Hongsuk Choi",
+"Yi Ma",
+"Ken Goldberg",
+"Angjoo Kanazawa"
+],
+"date": "2025-05-06",
+"venue": "IROS",
+"score": 4.124623115577889,
+"why": "81 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "DEXOP: A Device for Robotic Transfer of Dexterous Human Manipulation",
 "abstract": "We present DEXOP, a passive hand exoskeleton designed to maximize human ability to collect rich sensory (vision + tactile) data for diverse dexterous manipulation tasks in natural environments. DEXOP mechanically connects human fingers to robot fingers, providing users with direct contact feedback (via proprioception) and mirroring the human hand pose to the passive robot hand, thereby maximizing the transferability of demonstrated skills to the robot. We evaluate DEXOP across a range of dexterous, contact-rich tasks, demonstrating its ability to collect high-quality demonstration data at scale. The force feedback and pose mirroring make task demonstrations more natural for humans, increasing the data collection efficiency by 7−8 times compared to teleoperation. Policies learned with DEXOP data significantly improve task performance per unit time of data collection by 2.5 times compared to teleoperation, making DEXOP a powerful tool for advancing robot dexterity.",
 "arxiv": "2509.04441",
@@ -3198,25 +3217,6 @@
 "venue": "IROS",
 "score": 4.087394957983193,
 "why": "64 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "PyRoki: A Modular Toolkit for Robot Kinematic Optimization",
-"abstract": "Robot motion can have many goals. Depending on the task, we might optimize for pose error, speed, collision, or similarity to a human demonstration. Motivated by this, we present PyRoki: a modular, extensible, and deviceagnostic toolkit for solving kinematic optimization problems. PyRoki couples an interface for specifying kinematic variables and costs with an efficient nonlinear least squares optimizer. Unlike existing tools, it is also device-agnostic: optimization runs natively on CPU, GPU, and TPU. In this paper, we present (i) the design and implementation of PyRoki, (ii) motion retargeting and planning case studies that highlight the advantages of PyRoki’s modularity, and (iii) optimization benchmarking, where PyRoki can be 1.4-1.7x faster and converges to lower errors than cuRobo, an existing GPU-accelerated inverse kinematics library. The code is open-sourced at https://pyroki-toolkit.github.io.",
-"arxiv": "2505.03728",
-"doi": "10.1109/IROS60139.2025.11246651",
-"link": "https://www.semanticscholar.org/paper/fcf5f63be3c6c322cdc18160bf04e3bd21db393c",
-"authors": [
-"C. Kim",
-"Brent Yi",
-"Hongsuk Choi",
-"Yi Ma",
-"Ken Goldberg",
-"Angjoo Kanazawa"
-],
-"date": "2025-05-06",
-"venue": "IROS",
-"score": 4.073701842546064,
-"why": "80 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation",
@@ -3831,6 +3831,27 @@
 "why": "85 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "CUPID: Curating Data your Robot Loves with Influence Functions",
+"abstract": "In robot imitation learning, policy performance is tightly coupled with the quality and composition of the demonstration data. Yet, developing a precise understanding of how individual demonstrations contribute to downstream outcomes - such as closed-loop task success or failure - remains a persistent challenge. We propose CUPID, a robot data curation method based on a novel influence function-theoretic formulation for imitation learning policies. Given a set of evaluation rollouts, CUPID estimates the influence of each training demonstration on the policy's expected return. This enables ranking and selection of demonstrations according to their impact on the policy's closed-loop performance. We use CUPID to curate data by 1) filtering out training demonstrations that harm policy performance and 2) subselecting newly collected trajectories that will most improve the policy. Extensive simulated and hardware experiments show that our approach consistently identifies which data drives test-time performance. For example, training with less than 33% of curated data can yield state-of-the-art diffusion policies on the simulated RoboMimic benchmark, with similar gains observed in hardware. Furthermore, hardware experiments show that our method can identify robust strategies under distribution shift, isolate spurious correlations, and even enhance the post-training of generalist robot policies. Videos and code are made available at: https://cupid-curation.github.io.",
+"arxiv": "2506.19121",
+"doi": "10.48550/arXiv.2506.19121",
+"link": "https://www.semanticscholar.org/paper/666481cd9e72de8e90e3dd12fb826338f5ce17f0",
+"authors": [
+"Christopher Agia",
+"Rohan Sinha",
+"Jing-Yun Yang",
+"Rika Antonova",
+"M. Pavone",
+"Haruki Nishimura",
+"Masha Itkina",
+"Jeannette Bohg"
+],
+"date": "2025-06-23",
+"venue": "CoRL",
+"score": 3.599271402550091,
+"why": "65 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
 "abstract": "Reinforcement learning (RL) is a core approach for robot control when expert demonstrations are unavailable. On-policy methods such as Proximal Policy Optimization (PPO) are widely used for their stability, but their reliance on narrowly distributed on-policy data limits accurate policy evaluation in high-dimensional state and action spaces. Off-policy methods can overcome this limitation by learning from a broader state-action distribution, yet suffer from slow convergence and instability, as fitting a value function over diverse data requires many gradient updates, causing critic errors to accumulate through bootstrapping. We present FlashSAC, a fast and stable off-policy RL algorithm built on Soft Actor-Critic. Motivated by scaling laws observed in supervised learning, FlashSAC sharply reduces gradient updates while compensating with larger models and higher data throughput. To maintain stability at increased scale, FlashSAC explicitly bounds weight, feature, and gradient norms, curbing critic error accumulation. Across over 60 tasks in 10 simulators, FlashSAC consistently outperforms PPO and strong off-policy baselines in both final performance and training efficiency, with the largest gains on high-dimensional tasks such as dexterous manipulation. In sim-to-real humanoid locomotion, FlashSAC reduces training time from hours to minutes, demonstrating the promise of off-policy RL for sim-to-real transfer.",
 "arxiv": "2604.04539",
@@ -3937,27 +3958,6 @@
 "venue": "CoRL",
 "score": 3.5552542372881355,
 "why": "69 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "CUPID: Curating Data your Robot Loves with Influence Functions",
-"abstract": "In robot imitation learning, policy performance is tightly coupled with the quality and composition of the demonstration data. Yet, developing a precise understanding of how individual demonstrations contribute to downstream outcomes - such as closed-loop task success or failure - remains a persistent challenge. We propose CUPID, a robot data curation method based on a novel influence function-theoretic formulation for imitation learning policies. Given a set of evaluation rollouts, CUPID estimates the influence of each training demonstration on the policy's expected return. This enables ranking and selection of demonstrations according to their impact on the policy's closed-loop performance. We use CUPID to curate data by 1) filtering out training demonstrations that harm policy performance and 2) subselecting newly collected trajectories that will most improve the policy. Extensive simulated and hardware experiments show that our approach consistently identifies which data drives test-time performance. For example, training with less than 33% of curated data can yield state-of-the-art diffusion policies on the simulated RoboMimic benchmark, with similar gains observed in hardware. Furthermore, hardware experiments show that our method can identify robust strategies under distribution shift, isolate spurious correlations, and even enhance the post-training of generalist robot policies. Videos and code are made available at: https://cupid-curation.github.io.",
-"arxiv": "2506.19121",
-"doi": "10.48550/arXiv.2506.19121",
-"link": "https://www.semanticscholar.org/paper/666481cd9e72de8e90e3dd12fb826338f5ce17f0",
-"authors": [
-"Christopher Agia",
-"Rohan Sinha",
-"Jing-Yun Yang",
-"Rika Antonova",
-"M. Pavone",
-"Haruki Nishimura",
-"Masha Itkina",
-"Jeannette Bohg"
-],
-"date": "2025-06-23",
-"venue": "CoRL",
-"score": 3.5438979963570123,
-"why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "CAST: Counterfactual Labels Improve Instruction Following in Vision-Language-Action Models",

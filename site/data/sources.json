@@ -11,7 +11,7 @@
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 14
+   "recent": 13
   },
   {
    "name": "New Atlas",
@@ -22,8 +22,9 @@
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
-   "ok": true,
-   "recent": 7
+   "ok": false,
+   "why": "it sent a normal web page instead of its feed. This is often temporary",
+   "since": "2026-12-24"
   },
   {
    "name": "TechCrunch",
@@ -47,7 +48,7 @@
    "name": "ScienceDaily",
    "url": "https://www.sciencedaily.com/rss/computers_math/robotics.xml",
    "ok": true,
-   "recent": 1
+   "recent": 0
   },
   {
    "name": "Robotics & Automation News",
@@ -141,7 +142,7 @@
    "name": "ANYbotics",
    "url": "https://jobs.lever.co/anybotics",
    "ok": true,
-   "recent": 12
+   "recent": 13
   },
   {
    "name": "RAI Institute",
@@ -201,7 +202,7 @@
    "name": "Humanoid",
    "url": "https://jobs.ashbyhq.com/humanoid",
    "ok": true,
-   "recent": 56
+   "recent": 57
   },
   {
    "name": "Wayve",
