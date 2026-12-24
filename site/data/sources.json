@@ -11,7 +11,7 @@
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 13
+   "recent": 11
   },
   {
    "name": "New Atlas",
@@ -30,7 +30,7 @@
    "name": "TechCrunch",
    "url": "https://techcrunch.com/category/robotics/feed/",
    "ok": true,
-   "recent": 2
+   "recent": 1
   },
   {
    "name": "MIT News",
@@ -73,7 +73,7 @@
   {
    "name": "RSS",
    "ok": true,
-   "recent": 148,
+   "recent": 149,
    "why": "no papers found, check the full name"
   },
   {
@@ -91,7 +91,7 @@
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 209,
+   "recent": 206,
    "why": "no papers found, check the full name"
   },
   {
@@ -103,7 +103,7 @@
   {
    "name": "IJRR",
    "ok": true,
-   "recent": 13,
+   "recent": 14,
    "why": "no papers found, check the full name"
   },
   {
@@ -115,7 +115,7 @@
   {
    "name": "RoboSoft",
    "ok": true,
-   "recent": 1,
+   "recent": 2,
    "why": "no papers found, check the full name"
   },
   {

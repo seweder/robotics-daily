@@ -1,0 +1,199 @@
+{
+ "date": "2026-12-25",
+ "built": "2026-12-24T21:56+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
+   "url": "https://techxplore.com/news/2026-12-tough-hydrogels-soft-robotic-fish.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-18",
+   "summary": "Researchers built a soft robotic fish with stiff-core patterned hydrogel skin that swims faster and more efficiently than machines with rigid bodies or soft tails. The tough, flexible material could improve soft robot propulsion."
+  },
+  {
+   "title": "Simple formula shows which drone can handle propeller icing in winter and which will crash",
+   "url": "https://techxplore.com/news/2026-12-simple-formula-drone-propeller-icing.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-16",
+   "summary": "Skoltech researchers derived a formula predicting how quadcopters behave under propeller icing, letting users judge whether a model can fly in bad weather and giving coating developers a clear performance criterion."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2508.08241",
+   "title": "BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion",
+   "url": "https://arxiv.org/abs/2508.08241",
+   "authors": [
+    "Qia-Yuan Liao",
+    "Takara E. Truong",
+    "Xiao-Yu Huang",
+    "Yu-Man Gao",
+    "Guy Tevet",
+    "Koushil Sreenath",
+    "C. K. Liu"
+   ],
+   "date": "2025-08-11",
+   "venue": "Science Robotics",
+   "why": "542 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Earlier humanoid motion learning gave unnatural motion or needed per-motion tuning, and skills were hard to compose for unseen tasks."
+    },
+    {
+     "label": "Idea",
+     "text": "A compact motion tracking setup trains agile skills with shared settings, plus a latent diffusion model for goal setting and skill composition."
+    },
+    {
+     "label": "Result",
+     "text": "One setup mastered aerial cartwheels, spin kicks, flip kicks and sprinting; classifier guidance enabled inpainting, teleoperation and obstacle avoidance, transferred zero-shot to hardware."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid robotics researchers and engineers wanting scalable, reusable motion skills from human demonstrations."
+    }
+   ]
+  },
+  {
+   "id": "2612.30173",
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "url": "https://arxiv.org/abs/2612.30173",
+   "authors": [
+    "Wei Wang",
+    "Xinchen Yu",
+    "Junchen Zhu",
+    "Chunze Lin",
+    "Qing Luan",
+    "Li Yi"
+   ],
+   "date": "2026-12-18",
+   "venue": "arXiv",
+   "why": "45 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Existing agentic robots handle single fixed-goal manipulation tasks and pause while the model thinks, which fails in busy public spaces."
+    },
+    {
+     "label": "Idea",
+     "text": "A dual-rate runtime: one fast system handles speech and safety stops, a slower one manages the role, with event memory and causal output ownership."
+    },
+    {
+     "label": "Result",
+     "text": "Extended on-robot runs were stable with no observed rise in interaction latency during concurrent reasoning; ablations and a reproducible evaluation protocol were added."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Developers of service robots with standing roles such as greeters, guides and storefront assistants."
+    }
+   ]
+  },
+  {
+   "id": "2503.06669",
+   "title": "AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
+   "url": "https://arxiv.org/abs/2503.06669",
+   "authors": [
+    "AgiBot World Contributors",
+    "Qingwen Bu",
+    "Ji-Song Cai",
+    "Li Chen",
+    "Xi Cui",
+    "Yan Ding",
+    "Si-Yuan Feng",
+    "Shen-Yuan Gao",
+    "Xin-Dong He",
+    "Xuan Hu",
+    "Xu Huang",
+    "Shu Jiang"
+   ],
+   "date": "2025-03-09",
+   "venue": "IROS",
+   "why": "681 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "General robot manipulation lacks large, high-quality, diverse real-world data, limiting generalist policies."
+    },
+    {
+     "label": "Idea",
+     "text": "A standardized collection pipeline with human verification builds AgiBot World, and GO-1 uses latent action representations to use the data well."
+    },
+    {
+     "label": "Result",
+     "text": "Over 1 million trajectories, 217 tasks, five scenarios; policies beat Open X-Embodiment training by 30% on average and reach over 60% success on complex tasks, 32% above RDT."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers and companies needing open data, tools and models for generalist manipulation."
+    }
+   ]
+  },
+  {
+   "id": "2612.35234",
+   "title": "Keep Moving, Robot",
+   "url": "https://arxiv.org/abs/2612.35234",
+   "authors": [
+    "Shihua Zhang",
+    "Zhenxiong Tan",
+    "Shizun Wang",
+    "Qiuhong Shen",
+    "Xinchao Wang"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "39 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Vision-language robot agents issue one command per inference, so the robot waits for the model and stops between motions, breaking continuity."
+    },
+    {
+     "label": "Idea",
+     "text": "AsyncRUA lets the model forecast the next command while the robot moves, then corrects it with new observations and blends motions for smooth transitions."
+    },
+    {
+     "label": "Result",
+     "text": "On LIBERO, LIBERO-Plus and LIBERO-PRO, execution was faster and smoother with comparable success rates."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Engineers building VLM-driven robot agents who need continuous, smooth motion rather than stop-and-go control."
+    }
+   ]
+  },
+  {
+   "id": "2504.02792",
+   "title": "Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets",
+   "url": "https://arxiv.org/abs/2504.02792",
+   "authors": [
+    "Chu-Ning Zhu",
+    "Raymond Yu",
+    "Si-Yuan Feng",
+    "Benjamin Burchfiel",
+    "Paarth Shah",
+    "Abhishek Gupta"
+   ],
+   "date": "2025-04-03",
+   "venue": "RSS",
+   "why": "501 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Scaling imitation learning needs expert demonstrations, while abundant video lacks action labels and is hard to use directly."
+    },
+    {
+     "label": "Idea",
+     "text": "Unified World Models combine action and video diffusion in one transformer with separate timesteps, so one model acts as policy, forward and inverse dynamics, or video generator."
+    },
+    {
+     "label": "Result",
+     "text": "Pretraining on large multitask robot data gave more generalizable, robust policies than imitation learning, and action-free video further improved finetuned policies."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers seeking to exploit large mixed datasets of video and action data."
+    }
+   ]
+  }
+ ]
+}

@@ -16,7 +16,7 @@
 {
 "name": "RSS",
 "ok": true,
-"recent": 148,
+"recent": 149,
 "why": "no papers found, check the full name"
 },
 {
@@ -34,7 +34,7 @@
 {
 "name": "RA-L",
 "ok": true,
-"recent": 209,
+"recent": 206,
 "why": "no papers found, check the full name"
 },
 {
@@ -46,7 +46,7 @@
 {
 "name": "IJRR",
 "ok": true,
-"recent": 13,
+"recent": 14,
 "why": "no papers found, check the full name"
 },
 {
@@ -58,7 +58,7 @@
 {
 "name": "RoboSoft",
 "ok": true,
-"recent": 1,
+"recent": 2,
 "why": "no papers found, check the full name"
 },
 {
@@ -94,8 +94,8 @@
 ],
 "date": "2025-02-27",
 "venue": "RSS",
-"score": 73.37142857142857,
-"why": "1605 citations, among the most cited recent papers at the main robotics venues"
+"score": 73.69142857142857,
+"why": "1612 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Causal World Modeling for Robot Control",
@@ -119,8 +119,8 @@
 ],
 "date": "2026-01-29",
 "venue": "RSS",
-"score": 62.37082066869301,
-"why": "675 citations, among the most cited recent papers at the main robotics venues"
+"score": 62.55562310030395,
+"why": "677 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
@@ -141,8 +141,8 @@
 ],
 "date": "2025-01-16",
 "venue": "RSS",
-"score": 45.965487977369165,
-"why": "1069 citations, among the most cited recent papers at the main robotics venues"
+"score": 46.094483734087696,
+"why": "1072 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
@@ -165,8 +165,8 @@
 ],
 "date": "2025-01-27",
 "venue": "RSS",
-"score": 35.685057471264365,
-"why": "817 citations, among the most cited recent papers at the main robotics venues"
+"score": 35.772413793103446,
+"why": "819 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control",
@@ -206,8 +206,8 @@
 ],
 "date": "2025-11-11",
 "venue": "Science Robotics",
-"score": 34.79607843137254,
-"why": "467 citations, among the most cited recent papers at the main robotics venues"
+"score": 35.01960784313725,
+"why": "470 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "BeyondMimic: From Motion Tracking to Versatile Humanoid Control via Guided Diffusion",
@@ -226,8 +226,8 @@
 ],
 "date": "2025-08-11",
 "venue": "Science Robotics",
-"score": 32.64959999999999,
-"why": "537 citations, among the most cited recent papers at the main robotics venues"
+"score": 32.953599999999994,
+"why": "542 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "AgiBot World Colosseo: A Large-Scale Manipulation Platform for Scalable and Intelligent Embodied Systems",
@@ -291,8 +291,8 @@
 ],
 "date": "2025-03-09",
 "venue": "IROS",
-"score": 31.51389312977099,
-"why": "679 citations, among the most cited recent papers at the main robotics venues"
+"score": 31.606717557251905,
+"why": "681 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Unified World Models: Coupling Video and Action Diffusion for Pretraining on Large Robotic Datasets",
@@ -310,8 +310,8 @@
 ],
 "date": "2025-04-03",
 "venue": "RSS",
-"score": 24.07873015873016,
-"why": "499 citations, among the most cited recent papers at the main robotics venues"
+"score": 24.175238095238097,
+"why": "501 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
@@ -328,8 +328,8 @@
 ],
 "date": "2025-10-02",
 "venue": "ICRA",
-"score": 22.189285714285713,
-"why": "327 citations, among the most cited recent papers at the main robotics venues"
+"score": 22.257142857142856,
+"why": "328 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "GRAPE: Generalizing Robot Policy via Preference Alignment",
@@ -415,8 +415,8 @@
 ],
 "date": "2025-06-18",
 "venue": "CoRL",
-"score": 18.71191335740072,
-"why": "341 citations, among the most cited recent papers at the main robotics venues"
+"score": 18.76678700361011,
+"why": "342 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "MolmoAct: Action Reasoning Models that can Reason in Space",
@@ -447,8 +447,25 @@
 ],
 "date": "2025-08-11",
 "venue": "ICRA",
-"score": 17.996799999999997,
-"why": "296 citations, among the most cited recent papers at the main robotics venues"
+"score": 18.057599999999997,
+"why": "297 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Unified Video Action Model",
+"abstract": "A unified video and action model holds significant promise for robotics, where videos provide rich scene information for action prediction, and actions provide dynamics information for video prediction. However, effectively combining video generation and action prediction remains challenging, and current video generation-based methods struggle to match the performance of direct policy learning in action accuracy and inference speed. To bridge this gap, we introduce the Unified Video Action model (UVA), which jointly optimizes video and action predictions to achieve both high accuracy and efficient action inference. The key lies in learning a joint video-action latent representation and decoupling video-action decoding. The joint latent representation bridges the visual and action domains, effectively modeling the relationship between video and action sequences. Meanwhile, the decoupled decoding, powered by two lightweight diffusion heads, enables high-speed action inference by bypassing video generation during inference. Such a unified framework further enables versatile functionality through masked input training. By selectively masking actions or videos, a single model can tackle diverse tasks beyond policy learning, such as forward and inverse dynamics modeling and video generation. Via an extensive set of experiments, we demonstrate that UVA can serve as a general-purpose solution for a wide range of robotics tasks, such as policy learning, forward/inverse dynamics and video observation prediction, without compromising performance compared to methods tailored for specific applications. Results are best viewed on https://unified-video-action-model.github.io/.",
+"arxiv": "2503.00200",
+"doi": "10.48550/arXiv.2503.00200",
+"link": "https://www.semanticscholar.org/paper/8b0ca97a94de3b2f411e0a7ad014ef6d59e1a4a0",
+"authors": [
+"Shuang Li",
+"Yi-Huai Gao",
+"Dorsa Sadigh",
+"Shu-Ran Song"
+],
+"date": "2025-02-28",
+"venue": "RSS",
+"score": 17.99277108433735,
+"why": "393 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills",
@@ -478,25 +495,8 @@
 ],
 "date": "2025-02-03",
 "venue": "RSS",
-"score": 17.913497822931784,
-"why": "406 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Unified Video Action Model",
-"abstract": "A unified video and action model holds significant promise for robotics, where videos provide rich scene information for action prediction, and actions provide dynamics information for video prediction. However, effectively combining video generation and action prediction remains challenging, and current video generation-based methods struggle to match the performance of direct policy learning in action accuracy and inference speed. To bridge this gap, we introduce the Unified Video Action model (UVA), which jointly optimizes video and action predictions to achieve both high accuracy and efficient action inference. The key lies in learning a joint video-action latent representation and decoupling video-action decoding. The joint latent representation bridges the visual and action domains, effectively modeling the relationship between video and action sequences. Meanwhile, the decoupled decoding, powered by two lightweight diffusion heads, enables high-speed action inference by bypassing video generation during inference. Such a unified framework further enables versatile functionality through masked input training. By selectively masking actions or videos, a single model can tackle diverse tasks beyond policy learning, such as forward and inverse dynamics modeling and video generation. Via an extensive set of experiments, we demonstrate that UVA can serve as a general-purpose solution for a wide range of robotics tasks, such as policy learning, forward/inverse dynamics and video observation prediction, without compromising performance compared to methods tailored for specific applications. Results are best viewed on https://unified-video-action-model.github.io/.",
-"arxiv": "2503.00200",
-"doi": "10.48550/arXiv.2503.00200",
-"link": "https://www.semanticscholar.org/paper/8b0ca97a94de3b2f411e0a7ad014ef6d59e1a4a0",
-"authors": [
-"Shuang Li",
-"Yi-Huai Gao",
-"Dorsa Sadigh",
-"Shu-Ran Song"
-],
-"date": "2025-02-28",
-"venue": "RSS",
-"score": 17.855421686746986,
-"why": "390 citations, among the most cited recent papers at the main robotics venues"
+"score": 17.957619738751813,
+"why": "407 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
@@ -610,8 +610,28 @@
 ],
 "date": "2025-03-04",
 "venue": "RSS",
-"score": 16.029090909090908,
-"why": "348 citations, among the most cited recent papers at the main robotics venues"
+"score": 16.075151515151514,
+"why": "349 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "TWIST: Teleoperated Whole-Body Imitation System",
+"abstract": "Teleoperating humanoid robots in a whole-body manner marks a fundamental step toward developing general-purpose robotic intelligence, with human motion providing an ideal interface for controlling all degrees of freedom. Yet, most current humanoid teleoperation systems fall short of enabling coordinated whole-body behavior, typically limiting themselves to isolated locomotion or manipulation tasks. We present the Teleoperated Whole-Body Imitation System (TWIST), a system for humanoid teleoperation through whole-body motion imitation. We first generate reference motion clips by retargeting human motion capture data to the humanoid robot. We then develop a robust, adaptive, and responsive whole-body controller using a combination of reinforcement learning and behavior cloning (RL+BC). Through systematic analysis, we demonstrate how incorporating privileged future motion frames and real-world motion capture (MoCap) data improves tracking accuracy. TWIST enables real-world humanoid robots to achieve unprecedented, versatile, and coordinated whole-body motor skills--spanning whole-body manipulation, legged manipulation, locomotion, and expressive movement--using a single unified neural network controller. Our project website: https://humanoid-teleop.github.io",
+"arxiv": "2505.02833",
+"doi": "10.48550/arXiv.2505.02833",
+"link": "https://www.semanticscholar.org/paper/ca443af091e2ca9ba1aa57be10aa63ee829dacbd",
+"authors": [
+"Yanjie Ze",
+"Zi-Xuan Chen",
+"J. P. Araújo",
+"Zi-Ang Cao",
+"Xue-Bin Peng",
+"Jia-Jun Wu",
+"C. K. Liu"
+],
+"date": "2025-05-05",
+"venue": "CoRL",
+"score": 15.810033444816053,
+"why": "311 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
@@ -644,26 +664,6 @@
 "why": "154 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "TWIST: Teleoperated Whole-Body Imitation System",
-"abstract": "Teleoperating humanoid robots in a whole-body manner marks a fundamental step toward developing general-purpose robotic intelligence, with human motion providing an ideal interface for controlling all degrees of freedom. Yet, most current humanoid teleoperation systems fall short of enabling coordinated whole-body behavior, typically limiting themselves to isolated locomotion or manipulation tasks. We present the Teleoperated Whole-Body Imitation System (TWIST), a system for humanoid teleoperation through whole-body motion imitation. We first generate reference motion clips by retargeting human motion capture data to the humanoid robot. We then develop a robust, adaptive, and responsive whole-body controller using a combination of reinforcement learning and behavior cloning (RL+BC). Through systematic analysis, we demonstrate how incorporating privileged future motion frames and real-world motion capture (MoCap) data improves tracking accuracy. TWIST enables real-world humanoid robots to achieve unprecedented, versatile, and coordinated whole-body motor skills--spanning whole-body manipulation, legged manipulation, locomotion, and expressive movement--using a single unified neural network controller. Our project website: https://humanoid-teleop.github.io",
-"arxiv": "2505.02833",
-"doi": "10.48550/arXiv.2505.02833",
-"link": "https://www.semanticscholar.org/paper/ca443af091e2ca9ba1aa57be10aa63ee829dacbd",
-"authors": [
-"Yanjie Ze",
-"Zi-Xuan Chen",
-"J. P. Araújo",
-"Zi-Ang Cao",
-"Xue-Bin Peng",
-"Jia-Jun Wu",
-"C. K. Liu"
-],
-"date": "2025-05-05",
-"venue": "CoRL",
-"score": 15.759197324414714,
-"why": "310 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
 "abstract": "The pursuit of general-purpose robotics has yielded impressive foundation models, yet simulation-based benchmarking remains a bottleneck due to rapid performance saturation and a lack of true generalization testing. Existing benchmarks often exhibit significant domain overlap between training and evaluation, trivializing success rates and obscuring insights into robustness. We introduce RoboLab, a simulation benchmarking framework designed to address these challenges. Concretely, our framework is designed to answer two questions: (1) to what extent can we understand the performance of a real-world policy by analyzing its behavior in simulation, and (2) which factor most strongly affect policy behavior. First, RoboLab enables human-authored and LLM-enabled generation of scenes and tasks in a robot- and policy-agnostic manner within a high-fidelity simulation environment. We introduce an accompanying RoboLab-120 benchmark, consisting of 120 tasks categorized into three competency axes: visual, procedural, relational, across three difficulty levels. Second, we introduce a systematic analysis of real-world policies that quantify both their performance and the sensitivity of their behavior to controlled perturbations, exposing significant performance gap in current state-of-the-art models. By providing granular metrics and a scalable toolset, RoboLab offers a scalable framework for evaluating the true generalization capabilities of task-generalist robotic policies. Project website: https://research.nvidia.com/labs/srl/projects/robolab/.",
 "arxiv": "2604.09860",
@@ -681,8 +681,8 @@
 ],
 "date": "2026-04-10",
 "venue": "RSS",
-"score": 14.964341085271318,
-"why": "127 citations, among the most cited recent papers at the main robotics venues"
+"score": 15.082170542635659,
+"why": "128 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning",
@@ -702,8 +702,8 @@
 ],
 "date": "2025-05-24",
 "venue": "IROS",
-"score": 14.28117443868739,
-"why": "272 citations, among the most cited recent papers at the main robotics venues"
+"score": 14.333678756476683,
+"why": "273 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos",
@@ -730,8 +730,8 @@
 ],
 "date": "2025-07-16",
 "venue": "IROS",
-"score": 13.986311787072243,
-"why": "242 citations, among the most cited recent papers at the main robotics venues"
+"score": 14.044106463878325,
+"why": "243 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control",
@@ -768,8 +768,8 @@
 ],
 "date": "2025-06-17",
 "venue": "IROS",
-"score": 12.762522522522522,
-"why": "233 citations, among the most cited recent papers at the main robotics venues"
+"score": 12.872072072072072,
+"why": "235 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Twist2 : Scalable, Portable, and Holistic Humanoid Data Collection System",
@@ -808,8 +808,8 @@
 ],
 "date": "2025-03-19",
 "venue": "Nature Machine Intelligence",
-"score": 12.348527131782944,
-"why": "262 citations, among the most cited recent papers at the main robotics venues"
+"score": 12.489922480620153,
+"why": "265 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "DexUMI: Using Human Hand as the Universal Manipulation Interface for Dexterous Manipulation",
@@ -887,6 +887,40 @@
 "why": "219 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "FLARE: Robot Learning with Implicit World Modeling",
+"abstract": "We introduce $\\textbf{F}$uture $\\textbf{LA}$tent $\\textbf{RE}$presentation Alignment ($\\textbf{FLARE}$), a novel framework that integrates predictive latent world modeling into robot policy learning. By aligning features from a diffusion transformer with latent embeddings of future observations, $\\textbf{FLARE}$ enables a diffusion transformer policy to anticipate latent representations of future observations, allowing it to reason about long-term consequences while generating actions. Remarkably lightweight, $\\textbf{FLARE}$ requires only minimal architectural modifications -- adding a few tokens to standard vision-language-action (VLA) models -- yet delivers substantial performance gains. Across two challenging multitask simulation imitation learning benchmarks spanning single-arm and humanoid tabletop manipulation, $\\textbf{FLARE}$ achieves state-of-the-art performance, outperforming prior policy learning baselines by up to 26%. Moreover, $\\textbf{FLARE}$ unlocks the ability to co-train with human egocentric video demonstrations without action labels, significantly boosting policy generalization to a novel object with unseen geometry with as few as a single robot demonstration. Our results establish $\\textbf{FLARE}$ as a general and scalable approach for combining implicit world modeling with high-frequency robotic control.",
+"arxiv": "2505.15659",
+"doi": "10.48550/arXiv.2505.15659",
+"link": "https://www.semanticscholar.org/paper/a1d10dd3d0eb9d4f6c143976a13c4249dd59528e",
+"authors": [
+"Rui-Jie Zheng",
+"Jing Wang",
+"Scott Reed",
+"Johan Bjorck",
+"Yu Fang",
+"Feng-Yuan Hu",
+"Joel Jang",
+"Kaushil Kundalia",
+"Zongyu Lin",
+"Loic Magne",
+"Avnish Narayan",
+"You Tan",
+"Guanzhi Wang",
+"Qi Wang",
+"Jian-Nan Xiang",
+"Yin-Zhen Xu",
+"Seonghyeon Ye",
+"J. Kautz",
+"Fu-Rong Huang",
+"Yu-Ke Zhu",
+"L. Fan"
+],
+"date": "2025-05-21",
+"venue": "CoRL",
+"score": 11.125773195876288,
+"why": "213 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "ConRFT: A Reinforced Fine-tuning Method for VLA Models via Consistency Policy",
 "abstract": "Vision-Language-Action (VLA) models have shown substantial potential in real-world robotic manipulation. However, fine-tuning these models through supervised learning struggles to achieve robust performance due to limited, inconsistent demonstrations, especially in contact-rich environments. In this paper, we propose a reinforced fine-tuning approach for VLA models, named ConRFT, which consists of offline and online fine-tuning with a unified consistency-based training objective, to address these challenges. In the offline stage, our method integrates behavior cloning and Q-learning to effectively extract policy from a small set of demonstrations and stabilize value estimating. In the online stage, the VLA model is further fine-tuned via consistency policy, with human interventions to ensure safe exploration and high sample efficiency. We evaluate our approach on eight diverse real-world manipulation tasks. It achieves an average success rate of 96.3% within 45-90 minutes of online fine-tuning, outperforming prior supervised methods with a 144% improvement in success rate and 1.9x shorter episode length. This work highlights the potential of integrating reinforcement learning to enhance the performance of VLA models for real-world robotic applications. Videos and code are available at our project website https://cccedric.github.io/conrft/.",
 "arxiv": "2502.05450",
@@ -925,40 +959,6 @@
 "why": "245 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "FLARE: Robot Learning with Implicit World Modeling",
-"abstract": "We introduce $\\textbf{F}$uture $\\textbf{LA}$tent $\\textbf{RE}$presentation Alignment ($\\textbf{FLARE}$), a novel framework that integrates predictive latent world modeling into robot policy learning. By aligning features from a diffusion transformer with latent embeddings of future observations, $\\textbf{FLARE}$ enables a diffusion transformer policy to anticipate latent representations of future observations, allowing it to reason about long-term consequences while generating actions. Remarkably lightweight, $\\textbf{FLARE}$ requires only minimal architectural modifications -- adding a few tokens to standard vision-language-action (VLA) models -- yet delivers substantial performance gains. Across two challenging multitask simulation imitation learning benchmarks spanning single-arm and humanoid tabletop manipulation, $\\textbf{FLARE}$ achieves state-of-the-art performance, outperforming prior policy learning baselines by up to 26%. Moreover, $\\textbf{FLARE}$ unlocks the ability to co-train with human egocentric video demonstrations without action labels, significantly boosting policy generalization to a novel object with unseen geometry with as few as a single robot demonstration. Our results establish $\\textbf{FLARE}$ as a general and scalable approach for combining implicit world modeling with high-frequency robotic control.",
-"arxiv": "2505.15659",
-"doi": "10.48550/arXiv.2505.15659",
-"link": "https://www.semanticscholar.org/paper/a1d10dd3d0eb9d4f6c143976a13c4249dd59528e",
-"authors": [
-"Rui-Jie Zheng",
-"Jing Wang",
-"Scott Reed",
-"Johan Bjorck",
-"Yu Fang",
-"Feng-Yuan Hu",
-"Joel Jang",
-"Kaushil Kundalia",
-"Zongyu Lin",
-"Loic Magne",
-"Avnish Narayan",
-"You Tan",
-"Guanzhi Wang",
-"Qi Wang",
-"Jian-Nan Xiang",
-"Yin-Zhen Xu",
-"Seonghyeon Ye",
-"J. Kautz",
-"Fu-Rong Huang",
-"Yu-Ke Zhu",
-"L. Fan"
-],
-"date": "2025-05-21",
-"venue": "CoRL",
-"score": 11.021305841924399,
-"why": "211 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "VLASH: Real-Time VLAs via Future-State-Aware Asynchronous Inference",
 "abstract": "Vision-Language-Action models (VLAs) are becoming increasingly capable across diverse robotic tasks. However, these models are typically deployed under synchronous inference, where the robot must wait for model inference to complete before acting, and cannot perceive or respond to environmental changes during action execution. This not only introduces noticeable action stalls, but also significantly increases reaction latency, fundamentally limiting the applicability of VLAs to dynamic, real-time tasks. Asynchronous inference offers a promising solution to achieve continuous and low-latency control by enabling robots to execute actions and perform inference simultaneously. However, because the robot and environment continue to evolve during inference, a temporal misalignment arises between the prediction and execution intervals. This leads to significant action instability, while existing asynchronous methods either degrade accuracy or introduce runtime overhead to mitigate it. We propose VLASH, a simple yet effective method for asynchronous VLA inference that delivers smooth, accurate, and fast reaction control without architectural changes or additional runtime overhead. VLASH leverages the future execution-time state by rolling the robot state forward with the previous action chunk, thereby bridging the gap between prediction and execution. Experiments show that VLASH reduces reaction latency by up to 22.6× compared to synchronous inference and consistently outperforms all asynchronous baselines in accuracy. With action quantization, it further achieves 1.5–2.0× task completion speedup with minimal accuracy loss. Moreover, it empowers state-of-the-art VLAs such as π0.5 to handle fast-reaction, high-precision tasks including playing ping-pong and playing whack-a-mole, where traditional synchronous inference fails.",
 "arxiv": "2512.01031",
@@ -978,8 +978,8 @@
 ],
 "date": "2025-11-30",
 "venue": "IROS",
-"score": 10.862724935732647,
-"why": "139 citations, among the most cited recent papers at the main robotics venues"
+"score": 10.940874035989717,
+"why": "140 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "World Model for Robot Learning: A Comprehensive Survey",
@@ -1011,6 +1011,31 @@
 "venue": "IJRR",
 "score": 10.729411764705882,
 "why": "84 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data",
+"abstract": "Embodied foundation models are gaining increasing attention for their zero-shot generalization, scalability, and adaptability to new tasks through few-shot post-training. However, existing models rely heavily on real-world data, which is costly and labor-intensive to collect. Synthetic data offers a cost-effective alternative, yet its potential remains largely underexplored. To bridge this gap, we explore the feasibility of training Vision-Language-Action models entirely with large-scale synthetic action data. We curate SynGrasp-1B, a billion-frame robotic grasping dataset generated in simulation with photorealistic rendering and extensive domain randomization. Building on this, we present GraspVLA, a VLA model pretrained on large-scale synthetic action data as a foundational model for grasping tasks. GraspVLA integrates autoregressive perception tasks and flow-matching-based action generation into a unified Chain-of-Thought process, enabling joint training on synthetic action data and Internet semantics data. This design helps mitigate sim-to-real gaps and facilitates the transfer of learned actions to a broader range of Internet-covered objects, achieving open-vocabulary generalization in grasping. Extensive evaluations across real-world and simulation benchmarks demonstrate GraspVLA's advanced zero-shot generalizability and few-shot adaptability to specific human preferences. We will release SynGrasp-1B dataset and pre-trained weights to benefit the community.",
+"arxiv": "2505.03233",
+"doi": "10.48550/arXiv.2505.03233",
+"link": "https://www.semanticscholar.org/paper/41183424eb0b0d3147e1f9ea0de4d5a50cf87d93",
+"authors": [
+"Sheng-Liang Deng",
+"Mi Yan",
+"Song-Lin Wei",
+"Hai-Liang Ma",
+"Yu-Xin Yang",
+"Jia-Yi Chen",
+"Zhi-Qi Zhang",
+"Tao Yang",
+"Xu-Heng Zhang",
+"He-Ming Cui",
+"Zhi-Zheng Zhang",
+"He Wang"
+],
+"date": "2025-05-06",
+"venue": "CoRL",
+"score": 9.980569514237855,
+"why": "196 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "LDA-1B: Scaling Latent Dynamics Action Model via Universal Embodied Data Ingestion",
@@ -1047,31 +1072,6 @@
 "venue": "RSS",
 "score": 9.94031746031746,
 "why": "103 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "GraspVLA: a Grasping Foundation Model Pre-trained on Billion-scale Synthetic Action Data",
-"abstract": "Embodied foundation models are gaining increasing attention for their zero-shot generalization, scalability, and adaptability to new tasks through few-shot post-training. However, existing models rely heavily on real-world data, which is costly and labor-intensive to collect. Synthetic data offers a cost-effective alternative, yet its potential remains largely underexplored. To bridge this gap, we explore the feasibility of training Vision-Language-Action models entirely with large-scale synthetic action data. We curate SynGrasp-1B, a billion-frame robotic grasping dataset generated in simulation with photorealistic rendering and extensive domain randomization. Building on this, we present GraspVLA, a VLA model pretrained on large-scale synthetic action data as a foundational model for grasping tasks. GraspVLA integrates autoregressive perception tasks and flow-matching-based action generation into a unified Chain-of-Thought process, enabling joint training on synthetic action data and Internet semantics data. This design helps mitigate sim-to-real gaps and facilitates the transfer of learned actions to a broader range of Internet-covered objects, achieving open-vocabulary generalization in grasping. Extensive evaluations across real-world and simulation benchmarks demonstrate GraspVLA's advanced zero-shot generalizability and few-shot adaptability to specific human preferences. We will release SynGrasp-1B dataset and pre-trained weights to benefit the community.",
-"arxiv": "2505.03233",
-"doi": "10.48550/arXiv.2505.03233",
-"link": "https://www.semanticscholar.org/paper/41183424eb0b0d3147e1f9ea0de4d5a50cf87d93",
-"authors": [
-"Sheng-Liang Deng",
-"Mi Yan",
-"Song-Lin Wei",
-"Hai-Liang Ma",
-"Yu-Xin Yang",
-"Jia-Yi Chen",
-"Zhi-Qi Zhang",
-"Tao Yang",
-"Xu-Heng Zhang",
-"He-Ming Cui",
-"Zhi-Zheng Zhang",
-"He Wang"
-],
-"date": "2025-05-06",
-"venue": "CoRL",
-"score": 9.92964824120603,
-"why": "195 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Visual Imitation Enables Contextual Humanoid Control",
@@ -1123,8 +1123,8 @@
 ],
 "date": "2025-10-24",
 "venue": "ICRA",
-"score": 9.491079812206573,
-"why": "133 citations, among the most cited recent papers at the main robotics venues"
+"score": 9.56244131455399,
+"why": "134 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "SPIDER: Scalable Physics-Informed DExterous Retargeting",
@@ -1190,8 +1190,8 @@
 ],
 "date": "2026-07-01",
 "venue": "RA-L",
-"score": 8.809090909090909,
-"why": "51 citations, among the most cited recent papers at the main robotics venues"
+"score": 8.98181818181818,
+"why": "52 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "RoboArena: Distributed Real-World Evaluation of Generalist Robot Policies",
@@ -1285,8 +1285,8 @@
 ],
 "date": "2025-03-02",
 "venue": "CoRL",
-"score": 7.852567975830816,
-"why": "171 citations, among the most cited recent papers at the main robotics venues"
+"score": 7.8984894259818725,
+"why": "172 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "AMO: Adaptive Motion Optimization for Hyper-Dexterous Humanoid Whole-Body Control",
@@ -1324,8 +1324,8 @@
 ],
 "date": "2025-01-28",
 "venue": "ICRA",
-"score": 7.348489208633094,
-"why": "168 citations, among the most cited recent papers at the main robotics venues"
+"score": 7.392230215827338,
+"why": "169 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "RoboMonkey: Scaling Test-Time Sampling and Verification for Vision-Language-Action Models",
@@ -1390,8 +1390,8 @@
 ],
 "date": "2025-10-16",
 "venue": "Science Robotics",
-"score": 7.144700460829493,
-"why": "102 citations, among the most cited recent papers at the main robotics venues"
+"score": 7.214746543778801,
+"why": "103 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Humanoid Policy ~ Human Policy",
@@ -1460,8 +1460,8 @@
 ],
 "date": "2025-06-11",
 "venue": "Science Robotics",
-"score": 6.827807486631015,
-"why": "126 citations, among the most cited recent papers at the main robotics venues"
+"score": 6.88199643493761,
+"why": "127 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Track Any Motions under Any Disturbances",
@@ -1486,29 +1486,8 @@
 ],
 "date": "2025-09-17",
 "venue": "ICRA",
-"score": 6.762850971922246,
-"why": "103 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer",
-"abstract": "Vision-Language-Action (VLA) models have demonstrated remarkable capabilities in generalizing across diverse robotic manipulation tasks. However, deploying these models in unstructured environments remains challenging due to the critical need for simultaneous task compliance and safety assurance, particularly in preventing potential collisions during physical interactions. In this work, we introduce a Vision-Language-Safe Action (VLSA) architecture, named AEGIS, which contains a plug-and-play safety constraint (SC) layer formulated via control barrier functions. AEGIS integrates directly with existing VLA models to improve safety with theoretical guarantees, while maintaining their original instruction-following performance. To evaluate the efficacy of our architecture, we construct a comprehensive safety-critical benchmark SafeLIBERO, spanning distinct manipulation scenarios characterized by varying degrees of spatial complexity and obstacle intervention. Extensive experiments demonstrate the superiority of our method over state-of-the-art baselines. Notably, AEGIS achieves over 50% improvement in obstacle avoidance rate while substantially increasing the task success rate by nearly 10%. All benchmark datasets, code, and supplementary materials are publicly available at https://vlsa-aegis.github.io/.",
-"arxiv": "2512.11891",
-"doi": "10.1109/IROS61738.2026.11777618",
-"link": "https://www.semanticscholar.org/paper/1c26c47c362c2716dd7586206333381a74e44494",
-"authors": [
-"Song Hu",
-"Zeyi Liu",
-"Shuang Liu",
-"Jun Cen",
-"Zi-Han Meng",
-"Shih-Ting Wang",
-"Xiang Li",
-"Xiao He"
-],
-"date": "2025-12-09",
-"venue": "IROS",
-"score": 6.72,
-"why": "84 citations, among the most cited recent papers at the main robotics venues"
+"score": 6.8285097192224615,
+"why": "104 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "PolaRiS: Scalable Real-to-Sim Evaluations for Generalist Robot Policies",
@@ -1534,8 +1513,29 @@
 ],
 "date": "2025-12-18",
 "venue": "RSS",
-"score": 6.719137466307277,
-"why": "82 citations, among the most cited recent papers at the main robotics venues"
+"score": 6.801078167115903,
+"why": "83 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer",
+"abstract": "Vision-Language-Action (VLA) models have demonstrated remarkable capabilities in generalizing across diverse robotic manipulation tasks. However, deploying these models in unstructured environments remains challenging due to the critical need for simultaneous task compliance and safety assurance, particularly in preventing potential collisions during physical interactions. In this work, we introduce a Vision-Language-Safe Action (VLSA) architecture, named AEGIS, which contains a plug-and-play safety constraint (SC) layer formulated via control barrier functions. AEGIS integrates directly with existing VLA models to improve safety with theoretical guarantees, while maintaining their original instruction-following performance. To evaluate the efficacy of our architecture, we construct a comprehensive safety-critical benchmark SafeLIBERO, spanning distinct manipulation scenarios characterized by varying degrees of spatial complexity and obstacle intervention. Extensive experiments demonstrate the superiority of our method over state-of-the-art baselines. Notably, AEGIS achieves over 50% improvement in obstacle avoidance rate while substantially increasing the task success rate by nearly 10%. All benchmark datasets, code, and supplementary materials are publicly available at https://vlsa-aegis.github.io/.",
+"arxiv": "2512.11891",
+"doi": "10.1109/IROS61738.2026.11777618",
+"link": "https://www.semanticscholar.org/paper/1c26c47c362c2716dd7586206333381a74e44494",
+"authors": [
+"Song Hu",
+"Zeyi Liu",
+"Shuang Liu",
+"Jun Cen",
+"Zi-Han Meng",
+"Shih-Ting Wang",
+"Xiang Li",
+"Xiao He"
+],
+"date": "2025-12-09",
+"venue": "IROS",
+"score": 6.8,
+"why": "85 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EgoHumanoid: Unlocking In-the-Wild Loco-Manipulation with Robot-Free Egocentric Demonstration",
@@ -1642,6 +1642,51 @@
 "why": "60 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "A review of learning-based dynamics models for robotic manipulation",
+"abstract": "Dynamics models that predict the effects of physical interactions are essential for planning and control in robotic manipulation. Although models based on physical principles often generalize well, they typically require full-state information, which can be difficult or impossible to extract from perception data in complex, real-world scenarios. Learning-based dynamics models provide an alternative by deriving state transition functions purely from perceived interaction data, enabling the capture of complex, hard-to-model factors and predictive uncertainty and accelerating simulations that are often too slow for real-time control. Recent successes in this field have demonstrated notable advancements in robot capabilities, including long-horizon manipulation of deformable objects, granular materials, and complex multiobject interactions such as stowing and packing. A crucial aspect of these investigations is the choice of state representation, which determines the inductive biases in the learning system for reduced-order modeling of scene dynamics. This article provides a timely and comprehensive review of current techniques and trade-offs in designing learned dynamics models, highlighting their role in advancing robot capabilities through integration with state estimation and control and identifying critical research gaps for future exploration.",
+"arxiv": null,
+"doi": "10.1126/scirobotics.adt1497",
+"link": "https://www.semanticscholar.org/paper/3087a281a9a0f8352a5ecf6064b2ce40392a39a5",
+"authors": [
+"Bo Ai",
+"Stephen Tian",
+"Haochen Shi",
+"Yixuan Wang",
+"Tobias Pfaff",
+"Cheston Tan",
+"Henrik Christensen",
+"Hao Su",
+"Jia-Jun Wu",
+"Yun-Zhu Li"
+],
+"date": "2025-09-17",
+"venue": "Science Robotics",
+"score": 6.36889848812095,
+"why": "97 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Safety-assured high-speed navigation for MAVs",
+"abstract": "Micro air vehicles (MAVs) capable of high-speed autonomous navigation in unknown environments have the potential to improve applications like search and rescue and disaster relief, where timely and safe navigation is critical. However, achieving autonomous, safe, and high-speed MAV navigation faces systematic challenges, necessitating reduced vehicle weight and size for high-speed maneuvering, strong sensing capability for detecting obstacles at a distance, and advanced planning and control algorithms maximizing flight speed while ensuring obstacle avoidance. Here, we present the safety-assured high-speed aerial robot (SUPER), a compact MAV with a 280-millimeter wheelbase and a thrust-to-weight ratio greater than 5.0, enabling agile flight in cluttered environments. SUPER uses a lightweight three-dimensional light detection and ranging (LIDAR) sensor for accurate, long-range obstacle detection. To ensure high-speed flight while maintaining safety, we introduced an efficient planning framework that directly plans trajectories using LIDAR point clouds. In each replanning cycle, two trajectories were generated: one in known free spaces to ensure safety and another in both known and unknown spaces to maximize speed. Compared with baseline methods, this framework reduced failure rates by 35.9 times while flying faster and with half the planning time. In real-world tests, SUPER achieved autonomous flights at speeds exceeding 20 meters per second, successfully avoiding thin obstacles and navigating narrow spaces. SUPER represents a milestone in autonomous MAV systems, bridging the gap from laboratory research to real-world applications.",
+"arxiv": null,
+"doi": "10.1126/scirobotics.ado6187",
+"link": "https://www.semanticscholar.org/paper/d98c501436bd362fa1b8df8563dc3142adf5dc0c",
+"authors": [
+"Yun-Fan Ren",
+"Fang-Cheng Zhu",
+"Guozheng Lu",
+"Yi-Xi Cai",
+"Long-Ji Yin",
+"Fan-Ze Kong",
+"Jia-Rong Lin",
+"Nan Chen",
+"Fu Zhang"
+],
+"date": "2025-01-29",
+"venue": "Science Robotics",
+"score": 6.307780979827089,
+"why": "144 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "Emergence of Human to Robot Transfer in Vision-Language-Action Models",
 "abstract": "Vision-language-action (VLA) models can enable broad open world generalization, but require large and diverse datasets. It is appealing to consider whether some of this data can come from human videos, which cover diverse real-world situations and are easy to obtain. However, it is difficult to train VLAs with human videos alone, and establishing a mapping between humans and robots requires manual engineering and presents a major research challenge. Drawing inspiration from advances in large language models, where the ability to learn from diverse supervision emerges with scale, we ask whether a similar phenomenon holds for VLAs that incorporate human video data. We introduce a simple co-training recipe, and find that human-to-robot transfer emerges once the VLA is pre-trained on sufficient scenes, tasks, and embodiments. Our analysis suggests that this emergent capability arises because diverse pretraining produces embodiment-agnostic representations for human and robot data. We validate these findings through a series of experiments probing human to robot skill transfer and find that with sufficiently diverse robot pre-training our method can nearly double the performance on generalization settings seen only in human data.",
 "arxiv": "2512.22414",
@@ -1683,51 +1728,6 @@
 "why": "116 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Safety-assured high-speed navigation for MAVs",
-"abstract": "Micro air vehicles (MAVs) capable of high-speed autonomous navigation in unknown environments have the potential to improve applications like search and rescue and disaster relief, where timely and safe navigation is critical. However, achieving autonomous, safe, and high-speed MAV navigation faces systematic challenges, necessitating reduced vehicle weight and size for high-speed maneuvering, strong sensing capability for detecting obstacles at a distance, and advanced planning and control algorithms maximizing flight speed while ensuring obstacle avoidance. Here, we present the safety-assured high-speed aerial robot (SUPER), a compact MAV with a 280-millimeter wheelbase and a thrust-to-weight ratio greater than 5.0, enabling agile flight in cluttered environments. SUPER uses a lightweight three-dimensional light detection and ranging (LIDAR) sensor for accurate, long-range obstacle detection. To ensure high-speed flight while maintaining safety, we introduced an efficient planning framework that directly plans trajectories using LIDAR point clouds. In each replanning cycle, two trajectories were generated: one in known free spaces to ensure safety and another in both known and unknown spaces to maximize speed. Compared with baseline methods, this framework reduced failure rates by 35.9 times while flying faster and with half the planning time. In real-world tests, SUPER achieved autonomous flights at speeds exceeding 20 meters per second, successfully avoiding thin obstacles and navigating narrow spaces. SUPER represents a milestone in autonomous MAV systems, bridging the gap from laboratory research to real-world applications.",
-"arxiv": null,
-"doi": "10.1126/scirobotics.ado6187",
-"link": "https://www.semanticscholar.org/paper/d98c501436bd362fa1b8df8563dc3142adf5dc0c",
-"authors": [
-"Yun-Fan Ren",
-"Fang-Cheng Zhu",
-"Guozheng Lu",
-"Yi-Xi Cai",
-"Long-Ji Yin",
-"Fan-Ze Kong",
-"Jia-Rong Lin",
-"Nan Chen",
-"Fu Zhang"
-],
-"date": "2025-01-29",
-"venue": "Science Robotics",
-"score": 6.2639769452449565,
-"why": "143 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "A review of learning-based dynamics models for robotic manipulation",
-"abstract": "Dynamics models that predict the effects of physical interactions are essential for planning and control in robotic manipulation. Although models based on physical principles often generalize well, they typically require full-state information, which can be difficult or impossible to extract from perception data in complex, real-world scenarios. Learning-based dynamics models provide an alternative by deriving state transition functions purely from perceived interaction data, enabling the capture of complex, hard-to-model factors and predictive uncertainty and accelerating simulations that are often too slow for real-time control. Recent successes in this field have demonstrated notable advancements in robot capabilities, including long-horizon manipulation of deformable objects, granular materials, and complex multiobject interactions such as stowing and packing. A crucial aspect of these investigations is the choice of state representation, which determines the inductive biases in the learning system for reduced-order modeling of scene dynamics. This article provides a timely and comprehensive review of current techniques and trade-offs in designing learned dynamics models, highlighting their role in advancing robot capabilities through integration with state estimation and control and identifying critical research gaps for future exploration.",
-"arxiv": null,
-"doi": "10.1126/scirobotics.adt1497",
-"link": "https://www.semanticscholar.org/paper/3087a281a9a0f8352a5ecf6064b2ce40392a39a5",
-"authors": [
-"Bo Ai",
-"Stephen Tian",
-"Haochen Shi",
-"Yixuan Wang",
-"Tobias Pfaff",
-"Cheston Tan",
-"Henrik Christensen",
-"Hao Su",
-"Jia-Jun Wu",
-"Yun-Zhu Li"
-],
-"date": "2025-09-17",
-"venue": "Science Robotics",
-"score": 6.237580993520518,
-"why": "95 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "Residual Off-Policy RL for Finetuning Behavior Cloning Policies",
 "abstract": "Recent advances in behavior cloning (BC) have enabled impressive visuomotor control policies. However, these approaches are limited by the quality of human demonstrations, the manual effort required for data collection, and the diminishing returns from offline data. In comparison, reinforcement learning (RL) trains an agent through autonomous interaction with the environment and has shown remarkable success in various domains. Still, training RL policies directly on real-world robots remains challenging due to sample inefficiency and safety concerns. These challenges are compounded for high-degree-of-freedom (DoF) systems that must learn from sparse rewards over long horizons.We present a recipe that combines the benefits of BC and RL through a residual learning framework. Our approach leverages BC policies as black-box bases and learns lightweight per-step residual corrections via sample-efficient off-policy RL. We demonstrate that our method requires only sparse binary reward signals and can effectively improve manipulation policies on high-degree-of-freedom (DoF) systems in both simulation and the real world. In particular, we demonstrate, to the best of our knowledge, the first successful real-world RL training on a humanoid robot with dexterous hands. Our results demonstrate state-of-the-art performance in various vision-based tasks, pointing towards a practical pathway for deploying RL in the real world.Project website: residual-offpolicy-rl.github.io.",
 "arxiv": "2509.19301",
@@ -1761,8 +1761,8 @@
 ],
 "date": "2025-06-19",
 "venue": "RSS",
-"score": 6.101989150090415,
-"why": "111 citations, among the most cited recent papers at the main robotics venues"
+"score": 6.156962025316455,
+"why": "112 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ActiveUMI: Robotic Manipulation with Active Perception from Robot-Free Human Demonstrations",
@@ -1864,6 +1864,30 @@
 "why": "114 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training",
+"abstract": "This paper introduces ManiFlow, a visuomotor imitation learning policy for general robot manipulation that generates precise, high-dimensional actions conditioned on diverse visual, language and proprioceptive inputs. We leverage flow matching with consistency training to enable high-quality dexterous action generation in just 1-2 inference steps. To handle diverse input modalities efficiently, we propose DiT-X, a diffusion transformer architecture with adaptive cross-attention and AdaLN-Zero conditioning that enables fine-grained feature interactions between action tokens and multi-modal observations. ManiFlow demonstrates consistent improvements across diverse simulation benchmarks and nearly doubles success rates on real-world tasks across single-arm, bimanual, and humanoid robot setups with increasing dexterity. The extensive evaluation further demonstrates the strong robustness and generalizability of ManiFlow to novel objects and background changes, and highlights its strong scaling capability with larger-scale datasets. Our website: maniflow-policy.github.io.",
+"arxiv": "2509.01819",
+"doi": "10.48550/arXiv.2509.01819",
+"link": "https://www.semanticscholar.org/paper/af13682020d41da4aa527c481e370a9ba142cf46",
+"authors": [
+"Ge Yan",
+"Ji-Yue Zhu",
+"Yu-Quan Deng",
+"Shiqi Yang",
+"Ri-Zhao Qiu",
+"Xu-Xin Cheng",
+"Marius Memmel",
+"Ranjay Krishna",
+"Ankit Goyal",
+"Xiao-Long Wang",
+"D. Fox"
+],
+"date": "2025-09-01",
+"venue": "CoRL",
+"score": 5.838830897703549,
+"why": "92 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning",
 "abstract": "Robotic manipulation remains one of the most difficult challenges in robotics, with approaches ranging from classical model-based control to modern imitation learning. Although these methods have enabled substantial progress, they often require extensive manual design, struggle with performance, and demand large-scale data collection. These limitations hinder their real-world deployment at scale, where reliability, speed, and robustness are essential. Reinforcement learning (RL) offers a powerful alternative by enabling robots to autonomously acquire complex manipulation skills through interaction. However, realizing the full potential of RL in the real world remains challenging because of issues of sample efficiency and safety. We present a human-in-the-loop, vision-based RL system that achieved strong performance on a wide range of dexterous manipulation tasks, including precise assembly, dynamic manipulation, and dual-arm coordination. These tasks reflect realistic industrial tolerances, with small but critical variations in initial object placements that demand sophisticated reactive control. Our method integrates demonstrations, human corrections, sample-efficient RL algorithms, and system-level design to directly learn RL policies in the real world. Within 1 to 2.5 hours of real-world training, our approach outperformed other baselines by improving task success by 2×, achieving near-perfect success rates, and executing 1.8× faster on average. Through extensive experiments and analysis, our results suggest that RL can learn a wide range of complex vision-based manipulation policies directly in the real world within practical training times. We hope that this work will inspire a new generation of learned robotic manipulation techniques, benefiting both industrial applications and research advancements.",
 "arxiv": null,
@@ -1907,28 +1931,25 @@
 "why": "91 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training",
-"abstract": "This paper introduces ManiFlow, a visuomotor imitation learning policy for general robot manipulation that generates precise, high-dimensional actions conditioned on diverse visual, language and proprioceptive inputs. We leverage flow matching with consistency training to enable high-quality dexterous action generation in just 1-2 inference steps. To handle diverse input modalities efficiently, we propose DiT-X, a diffusion transformer architecture with adaptive cross-attention and AdaLN-Zero conditioning that enables fine-grained feature interactions between action tokens and multi-modal observations. ManiFlow demonstrates consistent improvements across diverse simulation benchmarks and nearly doubles success rates on real-world tasks across single-arm, bimanual, and humanoid robot setups with increasing dexterity. The extensive evaluation further demonstrates the strong robustness and generalizability of ManiFlow to novel objects and background changes, and highlights its strong scaling capability with larger-scale datasets. Our website: maniflow-policy.github.io.",
-"arxiv": "2509.01819",
-"doi": "10.48550/arXiv.2509.01819",
-"link": "https://www.semanticscholar.org/paper/af13682020d41da4aa527c481e370a9ba142cf46",
+"title": "In-the-Wild Compliant Manipulation with UMI-FT",
+"abstract": "Many manipulation tasks require careful force modulation. With insufficient force the task may fail, while excessive force could cause damage. The high cost, bulky size and fragility of commercial force/torque (F/T) sensors have limited large-scale, force-aware policy learning. We introduce UMI-FT, a handheld data-collection platform that mounts compact, six-axis force/torque sensors on each finger, enabling finger-level wrench measurements alongside RGB, depth, and pose. Using the multimodal data collected from this device, we train an adaptive compliance policy that predicts position targets, grasp force, and stiffness for execution on standard compliance controllers. In evaluations on three contact-rich, force-sensitive tasks (whiteboard wiping, skewering zucchini, and lightbulb insertion), UMI-FT enables policies that reliably regulate external contact forces and internal grasp forces, outperforming baselines that lack compliance or force sensing. UMI-FT offers a scalable path to learning compliant manipulation from in-the-wild demonstrations. We open-source the hardware and software to facilitate broader adoption at: https://umi-ft.github.io/.",
+"arxiv": "2601.09988",
+"doi": "10.1109/ICRA57385.2026.11697261",
+"link": "https://www.semanticscholar.org/paper/c8fd2027759560c36226bb1ac2c98b3392706ee8",
 "authors": [
-"Ge Yan",
-"Ji-Yue Zhu",
-"Yu-Quan Deng",
-"Shiqi Yang",
-"Ri-Zhao Qiu",
-"Xu-Xin Cheng",
-"Marius Memmel",
-"Ranjay Krishna",
-"Ankit Goyal",
-"Xiao-Long Wang",
-"D. Fox"
+"Hojung Choi",
+"Yi-Fan Hou",
+"Chu-Er Pan",
+"Seong-Heon Hong",
+"Austin Patel",
+"Xiao-Meng Xu",
+"M. Cutkosky",
+"Shu-Ran Song"
 ],
-"date": "2025-09-01",
-"venue": "CoRL",
-"score": 5.711899791231732,
-"why": "90 citations, among the most cited recent papers at the main robotics venues"
+"date": "2026-01-15",
+"venue": "ICRA",
+"score": 5.672303206997084,
+"why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "DexWild: Dexterous Human Interactions for In-the-Wild Robot Policies",
@@ -1964,27 +1985,6 @@
 "venue": "RSS",
 "score": 5.607766990291261,
 "why": "57 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "In-the-Wild Compliant Manipulation with UMI-FT",
-"abstract": "Many manipulation tasks require careful force modulation. With insufficient force the task may fail, while excessive force could cause damage. The high cost, bulky size and fragility of commercial force/torque (F/T) sensors have limited large-scale, force-aware policy learning. We introduce UMI-FT, a handheld data-collection platform that mounts compact, six-axis force/torque sensors on each finger, enabling finger-level wrench measurements alongside RGB, depth, and pose. Using the multimodal data collected from this device, we train an adaptive compliance policy that predicts position targets, grasp force, and stiffness for execution on standard compliance controllers. In evaluations on three contact-rich, force-sensitive tasks (whiteboard wiping, skewering zucchini, and lightbulb insertion), UMI-FT enables policies that reliably regulate external contact forces and internal grasp forces, outperforming baselines that lack compliance or force sensing. UMI-FT offers a scalable path to learning compliant manipulation from in-the-wild demonstrations. We open-source the hardware and software to facilitate broader adoption at: https://umi-ft.github.io/.",
-"arxiv": "2601.09988",
-"doi": "10.1109/ICRA57385.2026.11697261",
-"link": "https://www.semanticscholar.org/paper/c8fd2027759560c36226bb1ac2c98b3392706ee8",
-"authors": [
-"Hojung Choi",
-"Yi-Fan Hou",
-"Chu-Er Pan",
-"Seong-Heon Hong",
-"Austin Patel",
-"Xiao-Meng Xu",
-"M. Cutkosky",
-"Shu-Ran Song"
-],
-"date": "2026-01-15",
-"venue": "ICRA",
-"score": 5.5836734693877546,
-"why": "63 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "PD-VLA: Accelerating Vision-Language-Action Model Integrated with Action Chunking via Parallel Decoding",
@@ -2025,8 +2025,8 @@
 ],
 "date": "2025-09-23",
 "venue": "ICRA",
-"score": 5.454704595185995,
-"why": "82 citations, among the most cited recent papers at the main robotics venues"
+"score": 5.521225382932166,
+"why": "83 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FACTR: Force-Attending Curriculum Training for Contact-Rich Policy Learning",
@@ -2087,6 +2087,27 @@
 "why": "115 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "Novel Demonstration Generation with Gaussian Splatting Enables Robust One-Shot Manipulation",
+"abstract": "Visuomotor policies learned from teleoperated demonstrations face challenges such as lengthy data collection, high costs, and limited data diversity. Existing approaches address these issues by augmenting image observations in RGB space or employing Real-to-Sim-to-Real pipelines based on physical simulators. However, the former is constrained to 2D data augmentation, while the latter suffers from imprecise physical simulation caused by inaccurate geometric reconstruction. This paper introduces RoboSplat, a novel method that generates diverse, visually realistic demonstrations by directly manipulating 3D Gaussians. Specifically, we reconstruct the scene through 3D Gaussian Splatting (3DGS), directly edit the reconstructed scene, and augment data across six types of generalization with five techniques: 3D Gaussian replacement for varying object types, scene appearance, and robot embodiments; equivariant transformations for different object poses; visual attribute editing for various lighting conditions; novel view synthesis for new camera perspectives; and 3D content generation for diverse object types. Comprehensive real-world experiments demonstrate that RoboSplat significantly enhances the generalization of visuomotor policies under diverse disturbances. Notably, while policies trained on hundreds of real-world demonstrations with additional 2D data augmentation achieve an average success rate of 57.2%, RoboSplat attains 87.8% in one-shot settings across six types of generalization in the real world.",
+"arxiv": "2504.13175",
+"doi": "10.48550/arXiv.2504.13175",
+"link": "https://www.semanticscholar.org/paper/641e145e785977480ba0d33f4d22c17958650760",
+"authors": [
+"Si-Zhe Yang",
+"Wen-Ye Yu",
+"Jia Zeng",
+"Jun Lv",
+"Ke-Rui Ren",
+"Ce-Wu Lu",
+"Da-Hua Lin",
+"Jiang-Miao Pang"
+],
+"date": "2025-04-17",
+"venue": "RSS",
+"score": 5.329870129870129,
+"why": "108 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "Crossing the Human-Robot Embodiment Gap with Sim-to-Real RL using One Human Demonstration",
 "abstract": "Teaching robots dexterous manipulation skills often requires collecting hundreds of demonstrations using wearables or teleoperation, a process that is challenging to scale. Videos of human-object interactions are easier to collect and scale, but leveraging them directly for robot learning is difficult due to the lack of explicit action labels and human-robot embodiment differences. We propose Human2Sim2Robot, a novel real-to-sim-to-real framework for training dexterous manipulation policies using only one RGB-D video of a human demonstrating a task. Our method utilizes reinforcement learning (RL) in simulation to cross the embodiment gap without relying on wearables, teleoperation, or large-scale data collection. From the video, we extract: (1) the object pose trajectory to define an object-centric, embodiment-agnostic reward, and (2) the pre-manipulation hand pose to initialize and guide exploration during RL training. These components enable effective policy learning without any task-specific reward tuning. In the single human demo regime, Human2Sim2Robot outperforms object-aware replay by over 55% and imitation learning by over 68% on grasping, non-prehensile manipulation, and multi-step tasks. Website: https://human2sim2robot.github.io",
 "arxiv": "2504.12609",
@@ -2142,23 +2163,6 @@
 "why": "87 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "From Foresight to Forethought: VLM-In-the-Loop Policy Steering via Latent Alignment",
-"abstract": "While generative robot policies have demonstrated significant potential in learning complex, multimodal behaviors from demonstrations, they still exhibit diverse failures at deployment-time. Policy steering offers an elegant solution to reducing the chance of failure by using an external verifier to select from low-level actions proposed by an imperfect generative policy. Here, one might hope to use a Vision Language Model (VLM) as a verifier, leveraging its open-world reasoning capabilities. However, off-the-shelf VLMs struggle to understand the consequences of low-level robot actions as they are represented fundamentally differently than the text and images the VLM was trained on. In response, we propose FOREWARN, a novel framework to unlock the potential of VLMs as open-vocabulary verifiers for runtime policy steering. Our key idea is to decouple the VLM's burden of predicting action outcomes (foresight) from evaluation (forethought). For foresight, we leverage a latent world model to imagine future latent states given diverse low-level action plans. For forethought, we align the VLM with these predicted latent states to reason about the consequences of actions in its native representation--natural language--and effectively filter proposed plans. We validate our framework across diverse robotic manipulation tasks, demonstrating its ability to bridge representational gaps and provide robust, generalizable policy steering. Videos can be found on the project website: https://yilin-wu98.github.io/forewarn/.",
-"arxiv": "2502.01828",
-"doi": "10.48550/arXiv.2502.01828",
-"link": "https://www.semanticscholar.org/paper/02da17477041831cbc58a9e1f21e1cc249206bac",
-"authors": [
-"Yi-Lin Wu",
-"Thomas Tian",
-"Gokul Swamy",
-"A. Bajcsy"
-],
-"date": "2025-02-03",
-"venue": "RSS",
-"score": 5.294629898403483,
-"why": "120 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "OmniVTLA: Vision-Tactile-Language-Action Models With Semantic-Aligned Tactile Sensing",
 "abstract": "Recent vision-language-action (VLA) models build upon vision-language foundation models, and have achieved promising results and exhibit the potential of task generalization in robot manipulation. However, due to the difficulty of acquiring tactile data, current VLA models significantly overlook the importance of tactile perception and fail in contact-rich tasks. To address this issue, this paper proposes OmniVTLA, a novel framework that models vision, tactile, and language for end-to-end contact-rich manipulation tasks. Specifically, we introduce ObjTac, a comprehensive tactile dataset comprising textual, visual, and tactile information for 56 objects across 10 categories. Leveraging its 135 K tri-modal samples, we train a semantically-aligned tactile vision transformer (SA-ViT) to ground tactile signals in visual and linguistic contexts. Through carefully controlled parameter-matched experiments, OmniVTLA presents a well-designed dual-encoder architecture for tactile perception. Real-world experiments demonstrate substantial improvements over widely-used VLA baselines for two tasks. OmniVTLA achieving 96.9% success rates with grippers, (21.9% higher over baseline) and 100% success rates with dexterous hands (6.2% higher over baseline) on pick-and-place task and 83.3% success rates, (33.3% higher over baseline) on peg-insertion task. Besides, OmniVTLA significantly reduces task completion time and generates smoother trajectories through tactile sensing compared to existing VLA.",
 "arxiv": "2508.08706",
@@ -2176,29 +2180,25 @@
 ],
 "date": "2025-08-12",
 "venue": "RA-L",
-"score": 5.239278557114228,
-"why": "86 citations, among the most cited recent papers at the main robotics venues"
+"score": 5.300200400801603,
+"why": "87 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Novel Demonstration Generation with Gaussian Splatting Enables Robust One-Shot Manipulation",
-"abstract": "Visuomotor policies learned from teleoperated demonstrations face challenges such as lengthy data collection, high costs, and limited data diversity. Existing approaches address these issues by augmenting image observations in RGB space or employing Real-to-Sim-to-Real pipelines based on physical simulators. However, the former is constrained to 2D data augmentation, while the latter suffers from imprecise physical simulation caused by inaccurate geometric reconstruction. This paper introduces RoboSplat, a novel method that generates diverse, visually realistic demonstrations by directly manipulating 3D Gaussians. Specifically, we reconstruct the scene through 3D Gaussian Splatting (3DGS), directly edit the reconstructed scene, and augment data across six types of generalization with five techniques: 3D Gaussian replacement for varying object types, scene appearance, and robot embodiments; equivariant transformations for different object poses; visual attribute editing for various lighting conditions; novel view synthesis for new camera perspectives; and 3D content generation for diverse object types. Comprehensive real-world experiments demonstrate that RoboSplat significantly enhances the generalization of visuomotor policies under diverse disturbances. Notably, while policies trained on hundreds of real-world demonstrations with additional 2D data augmentation achieve an average success rate of 57.2%, RoboSplat attains 87.8% in one-shot settings across six types of generalization in the real world.",
-"arxiv": "2504.13175",
-"doi": "10.48550/arXiv.2504.13175",
-"link": "https://www.semanticscholar.org/paper/641e145e785977480ba0d33f4d22c17958650760",
+"title": "From Foresight to Forethought: VLM-In-the-Loop Policy Steering via Latent Alignment",
+"abstract": "While generative robot policies have demonstrated significant potential in learning complex, multimodal behaviors from demonstrations, they still exhibit diverse failures at deployment-time. Policy steering offers an elegant solution to reducing the chance of failure by using an external verifier to select from low-level actions proposed by an imperfect generative policy. Here, one might hope to use a Vision Language Model (VLM) as a verifier, leveraging its open-world reasoning capabilities. However, off-the-shelf VLMs struggle to understand the consequences of low-level robot actions as they are represented fundamentally differently than the text and images the VLM was trained on. In response, we propose FOREWARN, a novel framework to unlock the potential of VLMs as open-vocabulary verifiers for runtime policy steering. Our key idea is to decouple the VLM's burden of predicting action outcomes (foresight) from evaluation (forethought). For foresight, we leverage a latent world model to imagine future latent states given diverse low-level action plans. For forethought, we align the VLM with these predicted latent states to reason about the consequences of actions in its native representation--natural language--and effectively filter proposed plans. We validate our framework across diverse robotic manipulation tasks, demonstrating its ability to bridge representational gaps and provide robust, generalizable policy steering. Videos can be found on the project website: https://yilin-wu98.github.io/forewarn/.",
+"arxiv": "2502.01828",
+"doi": "10.48550/arXiv.2502.01828",
+"link": "https://www.semanticscholar.org/paper/02da17477041831cbc58a9e1f21e1cc249206bac",
 "authors": [
-"Si-Zhe Yang",
-"Wen-Ye Yu",
-"Jia Zeng",
-"Jun Lv",
-"Ke-Rui Ren",
-"Ce-Wu Lu",
-"Da-Hua Lin",
-"Jiang-Miao Pang"
+"Yi-Lin Wu",
+"Thomas Tian",
+"Gokul Swamy",
+"A. Bajcsy"
 ],
-"date": "2025-04-17",
+"date": "2025-02-03",
 "venue": "RSS",
-"score": 5.231168831168831,
-"why": "106 citations, among the most cited recent papers at the main robotics venues"
+"score": 5.294629898403483,
+"why": "120 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
@@ -2337,6 +2337,27 @@
 "why": "42 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "Real2Render2Real: Scaling Robot Data Without Dynamics Simulation or Robot Hardware",
+"abstract": "Scaling robot learning requires vast and diverse datasets. Yet the prevailing data collection paradigm-human teleoperation-remains costly and constrained by manual effort and physical robot access. We introduce Real2Render2Real (R2R2R), a novel approach for generating robot training data without relying on object dynamics simulation or teleoperation of robot hardware. The input is a smartphone-captured scan of one or more objects and a single video of a human demonstration. R2R2R renders thousands of high visual fidelity robot-agnostic demonstrations by reconstructing detailed 3D object geometry and appearance, and tracking 6-DoF object motion. R2R2R uses 3D Gaussian Splatting (3DGS) to enable flexible asset generation and trajectory synthesis for both rigid and articulated objects, converting these representations to meshes to maintain compatibility with scalable rendering engines like IsaacLab but with collision modeling off. Robot demonstration data generated by R2R2R integrates directly with models that operate on robot proprioceptive states and image observations, such as vision-language-action models (VLA) and imitation learning policies. Physical experiments suggest that models trained on R2R2R data from a single human demonstration can match the performance of models trained on 150 human teleoperation demonstrations. Project page: https://real2render2real.com",
+"arxiv": "2505.09601",
+"doi": "10.48550/arXiv.2505.09601",
+"link": "https://www.semanticscholar.org/paper/b7e7bcf3db29db9cd4fcf9eb7045bd56c0db3ba0",
+"authors": [
+"Justin Yu",
+"Le-Tian Fu",
+"Huang Huang",
+"Karim El-Refai",
+"Rares Ambrus",
+"Richard Cheng",
+"Muhammad Zubair Irshad",
+"Kenneth Y. Goldberg"
+],
+"date": "2025-05-14",
+"venue": "CoRL",
+"score": 5.109677419354838,
+"why": "99 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "DepthVLA: Enhancing Vision-Language-Action Models with Depth-Aware Spatial Reasoning",
 "abstract": "Vision-Language-Action (VLA) models have recently shown impressive generalization and language-guided manipulation capabilities. However, their performance degrades on tasks requiring precise spatial reasoning due to limited spatial reasoning inherited from Vision-Language Models (VLMs). Existing VLAs rely on extensive action-data pretraining to ground VLMs in 3D space, which reduces training efficiency and is still insufficient for accurate spatial understanding. In this work, we present DepthVLA, a simple yet effective VLA architecture that explicitly incorporates spatial awareness through a pretrained depth prediction module. DepthVLA adopts a mixture-of-transformers design that unifies a VLM, a depth transformer, and an action expert with fully shared attentions, forming an end-to-end model with enhanced spatial reasoning. Extensive evaluations in both real-world and simulated environments show that DepthVLA outperforms state-of-the-art approaches, achieving 78.5% vs. 65.0% progress in real-world tasks, 94.9% vs. 93.6% in the LIBERO simulator, and 74.8% vs. 58.8% in the Simpler simulator. Our code will be made publicly available.",
 "arxiv": "2510.13375",
@@ -2376,45 +2397,6 @@
 "why": "74 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
-"abstract": "Scalable and reproducible policy evaluation has been a long-standing challenge in robot learning. Evaluations are critical to assess progress and build better policies, but evaluation in the real world, especially at a scale that would provide statistically reliable results, is costly in terms of human time and hard to obtain. Evaluation of increasingly generalist robot policies requires an increasingly diverse repertoire of evaluation environments, making the evaluation bottleneck even more pronounced. To make real-world evaluation of robotic policies more practical, we propose AutoEval, a system to autonomously evaluate generalist robot policies around the clock with minimal human intervention. Users interact with AutoEval by submitting evaluation jobs to the AutoEval queue, much like how software jobs are submitted with a cluster scheduling system, and AutoEval will schedule the policies for evaluation within a framework supplying automatic success detection and automatic scene resets. We show that AutoEval can nearly fully eliminate human involvement in the evaluation process, permitting around the clock evaluations, and the evaluation results correspond closely to ground truth evaluations conducted by hand. To facilitate the evaluation of generalist policies in the robotics community, we provide public access to multiple AutoEval scenes in the popular BridgeData robot setup with WidowX robot arms. In the future, we hope that AutoEval scenes can be set up across institutions to form a diverse and distributed evaluation network.",
-"arxiv": "2503.24278",
-"doi": "10.48550/arXiv.2503.24278",
-"link": "https://www.semanticscholar.org/paper/aa324482b5acc4ea66ef642d1c60039b2d5c2822",
-"authors": [
-"Zhi-Yuan Zhou",
-"Pranav Atreya",
-"You-Liang Tan",
-"Karl Pertsch",
-"S. Levine"
-],
-"date": "2025-03-31",
-"venue": "CoRL",
-"score": 5.090679304897314,
-"why": "106 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Real2Render2Real: Scaling Robot Data Without Dynamics Simulation or Robot Hardware",
-"abstract": "Scaling robot learning requires vast and diverse datasets. Yet the prevailing data collection paradigm-human teleoperation-remains costly and constrained by manual effort and physical robot access. We introduce Real2Render2Real (R2R2R), a novel approach for generating robot training data without relying on object dynamics simulation or teleoperation of robot hardware. The input is a smartphone-captured scan of one or more objects and a single video of a human demonstration. R2R2R renders thousands of high visual fidelity robot-agnostic demonstrations by reconstructing detailed 3D object geometry and appearance, and tracking 6-DoF object motion. R2R2R uses 3D Gaussian Splatting (3DGS) to enable flexible asset generation and trajectory synthesis for both rigid and articulated objects, converting these representations to meshes to maintain compatibility with scalable rendering engines like IsaacLab but with collision modeling off. Robot demonstration data generated by R2R2R integrates directly with models that operate on robot proprioceptive states and image observations, such as vision-language-action models (VLA) and imitation learning policies. Physical experiments suggest that models trained on R2R2R data from a single human demonstration can match the performance of models trained on 150 human teleoperation demonstrations. Project page: https://real2render2real.com",
-"arxiv": "2505.09601",
-"doi": "10.48550/arXiv.2505.09601",
-"link": "https://www.semanticscholar.org/paper/b7e7bcf3db29db9cd4fcf9eb7045bd56c0db3ba0",
-"authors": [
-"Justin Yu",
-"Le-Tian Fu",
-"Huang Huang",
-"Karim El-Refai",
-"Rares Ambrus",
-"Richard Cheng",
-"Muhammad Zubair Irshad",
-"Kenneth Y. Goldberg"
-],
-"date": "2025-05-14",
-"venue": "CoRL",
-"score": 5.058064516129032,
-"why": "98 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "GraspGen: A Diffusion-based Framework for 6-DOF Grasping with On-Generator Training",
 "abstract": "Grasping is a fundamental robot skill, yet despite significant research advancements, learning-based 6-DOF grasping approaches are still not turnkey and struggle to generalize across different embodiments and in-the-wild settings. We build upon the recent success on modeling the object-centric grasp generation process as an iterative diffusion process. Our proposed framework, GraspGen, consists of a Diffusion-Transformer architecture that enhances grasp generation, paired with an efficient discriminator to score and filter sampled grasps. We introduce a novel and performant on-generator training recipe for the discriminator. To scale GraspGen to both objects and grippers, we release a new simulated dataset consisting of over 53 million grasps. We demonstrate that GraspGen outperforms prior methods in simulations with singulated objects across different grippers, achieves state-of-the-art performance on the FetchBench benchmark for grasping in clutter, and performs well on a real robot with noisy visual observations.",
 "arxiv": "2507.13097",
@@ -2434,8 +2416,49 @@
 ],
 "date": "2025-07-17",
 "venue": "ICRA",
-"score": 4.979809523809523,
-"why": "86 citations, among the most cited recent papers at the main robotics venues"
+"score": 5.0956190476190475,
+"why": "88 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+"abstract": "Scalable and reproducible policy evaluation has been a long-standing challenge in robot learning. Evaluations are critical to assess progress and build better policies, but evaluation in the real world, especially at a scale that would provide statistically reliable results, is costly in terms of human time and hard to obtain. Evaluation of increasingly generalist robot policies requires an increasingly diverse repertoire of evaluation environments, making the evaluation bottleneck even more pronounced. To make real-world evaluation of robotic policies more practical, we propose AutoEval, a system to autonomously evaluate generalist robot policies around the clock with minimal human intervention. Users interact with AutoEval by submitting evaluation jobs to the AutoEval queue, much like how software jobs are submitted with a cluster scheduling system, and AutoEval will schedule the policies for evaluation within a framework supplying automatic success detection and automatic scene resets. We show that AutoEval can nearly fully eliminate human involvement in the evaluation process, permitting around the clock evaluations, and the evaluation results correspond closely to ground truth evaluations conducted by hand. To facilitate the evaluation of generalist policies in the robotics community, we provide public access to multiple AutoEval scenes in the popular BridgeData robot setup with WidowX robot arms. In the future, we hope that AutoEval scenes can be set up across institutions to form a diverse and distributed evaluation network.",
+"arxiv": "2503.24278",
+"doi": "10.48550/arXiv.2503.24278",
+"link": "https://www.semanticscholar.org/paper/aa324482b5acc4ea66ef642d1c60039b2d5c2822",
+"authors": [
+"Zhi-Yuan Zhou",
+"Pranav Atreya",
+"You-Liang Tan",
+"Karl Pertsch",
+"S. Levine"
+],
+"date": "2025-03-31",
+"venue": "CoRL",
+"score": 5.090679304897314,
+"why": "106 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control",
+"abstract": "High-fidelity motion tracking serves as the ultimate litmus test for generalizable, human-level motor skills. However, current policies often hit a\"generality barrier\": as motion libraries scale in diversity, tracking fidelity inevitably collapses - especially for real-world deployment of high-dynamic motions. We identify this failure as the result of two compounding factors: the learning bottleneck in scaling multi-motion optimization and the physical executability constraints that arise in real-world actuation. To overcome these challenges, we introduce OmniXtreme, a scalable framework that decouples general motor skill learning from sim-to-real physical skill refinement. Our approach uses a flow-matching policy with high-capacity architectures to scale representation capacity without interference-intensive multi-motion RL optimization, followed by an actuation-aware refinement phase that ensures robust performance on physical hardware. Extensive experiments demonstrate that OmniXtreme maintains high-fidelity tracking across diverse, high-difficulty datasets. On real robots, the unified policy successfully executes multiple extreme motions, effectively breaking the long-standing fidelity-scalability trade-off in high-dynamic humanoid control.",
+"arxiv": "2602.23843",
+"doi": "10.48550/arXiv.2602.23843",
+"link": "https://www.semanticscholar.org/paper/32f3fed72d81540a7a7866e22d80814bf575a5a7",
+"authors": [
+"Yun-Sheng Wang",
+"Shao-Hang Zhu",
+"Pei-Yuan Zhi",
+"Yu-Han Li",
+"Jiaxi Li",
+"Yong-Lu Li",
+"Yu-Chen Xiao",
+"Xing-Xing Wang",
+"Baoxiong Jia",
+"Si-Yuan Huang"
+],
+"date": "2026-02-27",
+"venue": "RSS",
+"score": 5.066666666666666,
+"why": "50 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Preserving and combining knowledge in robotic lifelong reinforcement learning",
@@ -2459,27 +2482,27 @@
 "why": "113 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "OmniXtreme: Breaking the Generality Barrier in High-Dynamic Humanoid Control",
-"abstract": "High-fidelity motion tracking serves as the ultimate litmus test for generalizable, human-level motor skills. However, current policies often hit a\"generality barrier\": as motion libraries scale in diversity, tracking fidelity inevitably collapses - especially for real-world deployment of high-dynamic motions. We identify this failure as the result of two compounding factors: the learning bottleneck in scaling multi-motion optimization and the physical executability constraints that arise in real-world actuation. To overcome these challenges, we introduce OmniXtreme, a scalable framework that decouples general motor skill learning from sim-to-real physical skill refinement. Our approach uses a flow-matching policy with high-capacity architectures to scale representation capacity without interference-intensive multi-motion RL optimization, followed by an actuation-aware refinement phase that ensures robust performance on physical hardware. Extensive experiments demonstrate that OmniXtreme maintains high-fidelity tracking across diverse, high-difficulty datasets. On real robots, the unified policy successfully executes multiple extreme motions, effectively breaking the long-standing fidelity-scalability trade-off in high-dynamic humanoid control.",
-"arxiv": "2602.23843",
-"doi": "10.48550/arXiv.2602.23843",
-"link": "https://www.semanticscholar.org/paper/32f3fed72d81540a7a7866e22d80814bf575a5a7",
+"title": "Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions",
+"abstract": "Robotic manipulation policies are advancing rapidly, but their direct evaluation in the real world remains costly, time-consuming, and difficult to reproduce, particularly for tasks involving deformable objects. Simulation provides a scalable and systematic alternative, yet existing simulators often fail to capture the coupled visual and physical complexity of soft-body interactions. We present a real-to-sim policy evaluation framework that constructs soft-body digital twins from real-world videos and renders robots, objects, and environments with photorealistic fidelity using 3D Gaussian Splatting. We validate our approach on representative deformable manipulation tasks, including plush toy packing, rope routing, and T-block pushing, demonstrating that simulated rollouts correlate strongly with real-world execution performance and reveal key behavioral patterns of learned policies. Our results suggest that combining physics-informed reconstruction with high-quality rendering enables reproducible, scalable, and accurate evaluation of robotic manipulation policies. Website: https://real2sim-eval.github.io/",
+"arxiv": "2511.04665",
+"doi": "10.1109/ICRA57385.2026.11696757",
+"link": "https://www.semanticscholar.org/paper/0f83ff5175d849d413343b10ace0347c5c17f8d2",
 "authors": [
-"Yun-Sheng Wang",
-"Shao-Hang Zhu",
-"Pei-Yuan Zhi",
-"Yu-Han Li",
-"Jiaxi Li",
-"Yong-Lu Li",
-"Yu-Chen Xiao",
-"Xing-Xing Wang",
-"Baoxiong Jia",
-"Si-Yuan Huang"
+"Kai-Feng Zhang",
+"Shuo Sha",
+"Han-Xiao Jiang",
+"Matthew Loper",
+"H. Song",
+"Guang-Yan Cai",
+"Zhuo Xu",
+"Xiao-Chen Hu",
+"Chang-Xi Zheng",
+"Yun-Zhu Li"
 ],
-"date": "2026-02-27",
-"venue": "RSS",
-"score": 4.965333333333334,
-"why": "49 citations, among the most cited recent papers at the main robotics venues"
+"date": "2025-11-06",
+"venue": "ICRA",
+"score": 4.931719128329298,
+"why": "67 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Dream2Flow: Bridging Video Generation and Open-World Manipulation with 3D Object Flow",
@@ -2568,29 +2591,6 @@
 "why": "51 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Real-to-Sim Robot Policy Evaluation with Gaussian Splatting Simulation of Soft-Body Interactions",
-"abstract": "Robotic manipulation policies are advancing rapidly, but their direct evaluation in the real world remains costly, time-consuming, and difficult to reproduce, particularly for tasks involving deformable objects. Simulation provides a scalable and systematic alternative, yet existing simulators often fail to capture the coupled visual and physical complexity of soft-body interactions. We present a real-to-sim policy evaluation framework that constructs soft-body digital twins from real-world videos and renders robots, objects, and environments with photorealistic fidelity using 3D Gaussian Splatting. We validate our approach on representative deformable manipulation tasks, including plush toy packing, rope routing, and T-block pushing, demonstrating that simulated rollouts correlate strongly with real-world execution performance and reveal key behavioral patterns of learned policies. Our results suggest that combining physics-informed reconstruction with high-quality rendering enables reproducible, scalable, and accurate evaluation of robotic manipulation policies. Website: https://real2sim-eval.github.io/",
-"arxiv": "2511.04665",
-"doi": "10.1109/ICRA57385.2026.11696757",
-"link": "https://www.semanticscholar.org/paper/0f83ff5175d849d413343b10ace0347c5c17f8d2",
-"authors": [
-"Kai-Feng Zhang",
-"Shuo Sha",
-"Han-Xiao Jiang",
-"Matthew Loper",
-"H. Song",
-"Guang-Yan Cai",
-"Zhuo Xu",
-"Xiao-Chen Hu",
-"Chang-Xi Zheng",
-"Yun-Zhu Li"
-],
-"date": "2025-11-06",
-"venue": "ICRA",
-"score": 4.858111380145278,
-"why": "66 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation",
 "abstract": "Large real-world robot datasets hold great potential to train generalist robot models, but scaling real-world human data collection is time-consuming and resource-intensive. Simulation has great potential in supplementing large-scale data, especially with recent advances in generative AI and automated data generation tools that enable scalable creation of robot behavior datasets. However, training a policy solely in simulation and transferring it to the real world often demands substantial human effort to bridge the reality gap. A compelling alternative is to co-train the policy on a mixture of simulation and real-world datasets. Preliminary studies have recently shown this strategy to substantially improve the performance of a policy over one trained on a limited amount of real-world data. Nonetheless, the community lacks a systematic understanding of sim-and-real co-training and what it takes to reap the benefits of simulation data for real-robot learning. This work presents a simple yet effective recipe for utilizing simulation data to solve vision-based robotic manipulation tasks. We derive this recipe from comprehensive experiments that validate the co-training strategy on various simulation and real-world datasets. Using two domains--a robot arm and a humanoid--across diverse tasks, we demonstrate that simulation data can enhance real-world task performance by an average of 38%, even with notable differences between the simulation and real-world data. Videos and additional results can be found at https://co-training.github.io/",
 "arxiv": "2503.24361",
@@ -2615,8 +2615,8 @@
 ],
 "date": "2025-03-31",
 "venue": "RSS",
-"score": 4.754502369668246,
-"why": "99 citations, among the most cited recent papers at the main robotics venues"
+"score": 4.802527646129541,
+"why": "100 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Mechanistic interpretability for steering vision-language-action models",
@@ -2710,6 +2710,43 @@
 "why": "109 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "Tactile Robotics: An Outlook",
+"abstract": "Robotics research has long sought to give robots the ability to perceive the physical world through touch in an analogous manner to many biological systems. Developing such tactile capabilities is important for numerous emerging applications that require robots to co-exist and interact closely with humans. Consequently, there has been growing interest in tactile sensing, leading to the development of various technologies, including piezoresistive and piezoelectric sensors, capacitive sensors, magnetic sensors, and optical tactile sensors. These diverse approaches utilize different transduction methods and materials to equip robots with distributed sensing capabilities, enabling more effective physical interactions. These advances have been supported in recent years by simulation tools that generate large-scale tactile datasets to support sensor designs and algorithms to interpret and improve the utility of tactile data. The integration of tactile sensing with other modalities, such as vision, as well as with action strategies for active tactile perception highlights the growing scope of this field. To further the transformative progress in tactile robotics, a holistic approach is essential. In this outlook article, we examine several challenges associated with the current state of the art in tactile robotics and explore potential solutions to inspire innovations across multiple domains, including manufacturing, healthcare, recycling, and agriculture.",
+"arxiv": "2508.11261",
+"doi": "10.1109/TRO.2025.3608686",
+"link": "https://www.semanticscholar.org/paper/ed6c7f759b114a3a0f795857a4b48971ac523621",
+"authors": [
+"Shan Luo",
+"Nathan F. Lepora",
+"Wenzhen Yuan",
+"K. Althoefer",
+"Gordon Cheng",
+"R. Dahiya"
+],
+"date": "2025-08-15",
+"venue": "T-RO",
+"score": 4.6580645161290315,
+"why": "76 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
+"abstract": "General-purpose robots operating in partially observable environments, such as homes, require memory to support autonomy. They must recall diverse information from the past, such as where objects were placed, which tasks a human partner has completed, and when an appliance was turned on. Achieving this versatility requires a general memory retrieval mechanism. Transformer architectures that use attention over long contexts for memory retrieval provide a promising approach, as they learn retrieval from data rather than relying on task-specific or hand-designed rules. However, directly incorporating them into imitation learning from offline data introduces two key challenges: (1) the policy may learn spurious correlations between past information and predicted actions, and (2) errors accumulate in memory due to prediction inaccuracies and their compounding interactions with the environment, causing model drift and cascading failures. To address both challenges, we introduce HALO, a visuomotor policy with an attention-based memory retrieval mechanism for long-horizon control. First, to suppress spurious correlations, HALO distills vision-language model (VLM) priors into the policy. It generates memory-dependent question--answer pairs from demonstration trajectories and trains jointly with a video question--answering objective, steering retrieval toward task-relevant information. Second, to reduce the impact of accumulated errors in memory during closed-loop control, HALO uses sparse attention that restricts retrieval to only the most relevant parts of the history. Together, these components enable more reliable long-horizon control by guiding the policy to retrieve task-relevant information from up to eight minutes of past experience. Project website: https://robin-lab.cs.utexas.edu/HALO",
+"arxiv": "2606.25136",
+"doi": "10.48550/arXiv.2606.25136",
+"link": "https://www.semanticscholar.org/paper/18ec164b9df262023023b44214fbbca250cf535d",
+"authors": [
+"Rutav M. Shah",
+"Yi-Su Li",
+"Femi Bello",
+"Yu-Ke Zhu",
+"R. Martín-Martín"
+],
+"date": "2026-06-23",
+"venue": "RSS",
+"score": 4.626086956521739,
+"why": "28 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation",
 "abstract": "From loco-motion to dextrous manipulation, humanoid robots have made remarkable strides in demonstrating complex full-body capabilities. However, the majority of current robot learning datasets and benchmarks mainly focus on stationary robot arms, and the few existing humanoid datasets are either confined to fixed environments or limited in task diversity, often lacking human-humanoid interaction and lower-body locomotion. Moreover, there are a few standardized evaluation platforms for benchmarking learning-based policies on humanoid data. In this work, we present Humanoid Everyday, a large-scale and diverse humanoid manipulation dataset characterized by extensive task variety involving dextrous object manipulation, human-humanoid interaction, locomotion-integrated actions, and more. Leveraging a highly efficient human-supervised teleoperation pipeline, Humanoid Everyday aggregates high-quality multimodal sensory data—including RGB, depth, LiDAR, and tactile inputs—together with natural language annotations, comprising 10.3k trajectories and over 3 million frames of data across 260 tasks across 7 broad categories. In addition, we conduct an analysis of representative policy learning methods on our dataset, providing insights into their strengths and limitations across different task categories. For standardized evaluation, we introduce a cloud-based evaluation platform that allows researchers to seamlessly deploy their policies in our controlled setting and receive performance feedback. By releasing Humanoid Everyday along with our policy learning analysis and a standardized cloud-based evaluation platform, we intend to advance research in general-purpose humanoid manipulation and lay the groundwork for more capable and embodied robotic agents in real-world scenarios. Our dataset, data collection code, and cloud evaluation website are made publicly available on our project website: https://humanoideveryday.github.io",
 "arxiv": "2510.08807",
@@ -2754,25 +2791,6 @@
 "why": "48 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Tactile Robotics: An Outlook",
-"abstract": "Robotics research has long sought to give robots the ability to perceive the physical world through touch in an analogous manner to many biological systems. Developing such tactile capabilities is important for numerous emerging applications that require robots to co-exist and interact closely with humans. Consequently, there has been growing interest in tactile sensing, leading to the development of various technologies, including piezoresistive and piezoelectric sensors, capacitive sensors, magnetic sensors, and optical tactile sensors. These diverse approaches utilize different transduction methods and materials to equip robots with distributed sensing capabilities, enabling more effective physical interactions. These advances have been supported in recent years by simulation tools that generate large-scale tactile datasets to support sensor designs and algorithms to interpret and improve the utility of tactile data. The integration of tactile sensing with other modalities, such as vision, as well as with action strategies for active tactile perception highlights the growing scope of this field. To further the transformative progress in tactile robotics, a holistic approach is essential. In this outlook article, we examine several challenges associated with the current state of the art in tactile robotics and explore potential solutions to inspire innovations across multiple domains, including manufacturing, healthcare, recycling, and agriculture.",
-"arxiv": "2508.11261",
-"doi": "10.1109/TRO.2025.3608686",
-"link": "https://www.semanticscholar.org/paper/ed6c7f759b114a3a0f795857a4b48971ac523621",
-"authors": [
-"Shan Luo",
-"Nathan F. Lepora",
-"Wenzhen Yuan",
-"K. Althoefer",
-"Gordon Cheng",
-"R. Dahiya"
-],
-"date": "2025-08-15",
-"venue": "T-RO",
-"score": 4.596774193548387,
-"why": "75 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames",
 "abstract": "Many robot tasks require attending to the history of past observations. For example, finding an item in a room requires remembering which places have already been searched. However, the best-performing robot policies typically condition only on the current observation, limiting their applicability to such tasks. Naively conditioning on past observations often fails due to spurious correlations: policies latch onto incidental features of training histories that do not generalize to out-of-distribution trajectories upon deployment. We analyze why policies latch onto these spurious correlations and find that this problem stems from limited coverage over the space of possible histories during training, which grows exponentially with horizon. Existing regularization techniques provide inconsistent benefits across tasks, as they do not fundamentally address this coverage problem. Motivated by these findings, we propose Big Picture Policies (BPP), an approach that conditions on a minimal set of meaningful keyframes detected by a vision-language model. By projecting diverse rollouts onto a compact set of task-relevant events, BPP substantially reduces distribution shift between training and deployment, without sacrificing expressivity. We evaluate BPP on four challenging real-world manipulation tasks and three simulation tasks, all requiring history conditioning. BPP achieves 70% higher success rates than the best comparison on real-world evaluations. Videos are available at https://bigpicturepolicies.github.io/",
 "arxiv": "2602.15010",
@@ -2813,6 +2831,26 @@
 "why": "67 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "TartanGround: A Large-Scale Dataset for Ground Robot Perception and Navigation",
+"abstract": "We present TartanGround, a large-scale, multi-modal dataset to advance the perception and autonomy of ground robots operating in diverse environments. This dataset, collected in various photorealistic simulation environments includes multiple RGB stereo cameras for 360-degree coverage, along with depth, optical flow, stereo disparity, LiDAR point clouds, ground truth poses, semantic segmented images, and occupancy maps with semantic labels. Data is collected using an integrated automatic pipeline, which generates trajectories mimicking the motion patterns of various ground robot platforms, including wheeled and legged robots. We collect 878 trajectories across 63 environments, resulting in 1.44 million samples. Evaluations on occupancy prediction and SLAM tasks reveal that state-of-the-art methods trained on existing datasets struggle to generalize across diverse scenes. TartanGround can serve as a testbed for training and evaluation of a broad range of learning-based tasks, including occupancy prediction, SLAM, neural scene representation, perception-based navigation, and more, enabling advancements in robotic perception and autonomy towards achieving robust models generalizable to more diverse scenarios. The dataset and codebase are available on the webpage: https://tartanair.org/tartanground",
+"arxiv": "2505.10696",
+"doi": "10.1109/IROS60139.2025.11246002",
+"link": "https://www.semanticscholar.org/paper/b98cbb4981fe39d2871bbb3ab766863cae8bb5b2",
+"authors": [
+"Manthan Patel",
+"Fan Yang",
+"Yu-Heng Qiu",
+"César Cadena",
+"Sebastian A. Scherer",
+"Marco Hutter",
+"Wen-Shan Wang"
+],
+"date": "2025-05-15",
+"venue": "IROS",
+"score": 4.497959183673469,
+"why": "87 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "Action-to-Action Flow Matching",
 "abstract": "Diffusion-based policies have recently achieved remarkable success in robotics by formulating action prediction as a conditional denoising process. However, the standard practice of sampling from random Gaussian noise often requires multiple iterative steps to produce clean actions, leading to high inference latency that incurs a major bottleneck for real-time control. In this paper, we challenge the necessity of uninformed noise sampling and propose Action-to-Action flow matching (A2A), a novel policy paradigm that shifts from random sampling to initialization informed by the previous proprioceptive action. Unlike existing methods that treat proprioceptive action feedback as static conditions, A2A leverages historical proprioceptive sequences, embedding them into a high-dimensional latent space as the starting point for action generation. This design bypasses costly iterative denoising while effectively capturing the robot's physical dynamics and temporal continuity. Extensive experiments demonstrate that A2A exhibits high training efficiency, fast inference speed, and improved generalization. Notably, A2A enables high-quality action generation in as few as a single inference step, and exhibits superior robustness to visual perturbations and enhanced generalization to unseen configurations. Lastly, we also extend A2A to video generation, demonstrating its broader versatility in temporal modeling. Project site: https://lorenzo-0-0.github.io/A2A_Flow_Matching.",
 "arxiv": "2602.07322",
@@ -2834,22 +2872,21 @@
 "why": "47 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
-"abstract": "General-purpose robots operating in partially observable environments, such as homes, require memory to support autonomy. They must recall diverse information from the past, such as where objects were placed, which tasks a human partner has completed, and when an appliance was turned on. Achieving this versatility requires a general memory retrieval mechanism. Transformer architectures that use attention over long contexts for memory retrieval provide a promising approach, as they learn retrieval from data rather than relying on task-specific or hand-designed rules. However, directly incorporating them into imitation learning from offline data introduces two key challenges: (1) the policy may learn spurious correlations between past information and predicted actions, and (2) errors accumulate in memory due to prediction inaccuracies and their compounding interactions with the environment, causing model drift and cascading failures. To address both challenges, we introduce HALO, a visuomotor policy with an attention-based memory retrieval mechanism for long-horizon control. First, to suppress spurious correlations, HALO distills vision-language model (VLM) priors into the policy. It generates memory-dependent question--answer pairs from demonstration trajectories and trains jointly with a video question--answering objective, steering retrieval toward task-relevant information. Second, to reduce the impact of accumulated errors in memory during closed-loop control, HALO uses sparse attention that restricts retrieval to only the most relevant parts of the history. Together, these components enable more reliable long-horizon control by guiding the policy to retrieve task-relevant information from up to eight minutes of past experience. Project website: https://robin-lab.cs.utexas.edu/HALO",
-"arxiv": "2606.25136",
-"doi": "10.48550/arXiv.2606.25136",
-"link": "https://www.semanticscholar.org/paper/18ec164b9df262023023b44214fbbca250cf535d",
+"title": "Will your next surgeon be a robot? Autonomy and AI in robotic surgery",
+"abstract": "State-of-the-art surgery is performed robotically under direct surgeon control. However, surgical outcome is limited by the availability, skill, and day-to-day performance of the operating surgeon. What will it take to improve surgical outcomes independent of human limitations? In this Review, we explore the technological evolution of robotic surgery and current trends in robotics and artificial intelligence that could lead to a future generation of autonomous surgical robots that will outperform today’s teleoperated robots.",
+"arxiv": null,
+"doi": "10.1126/scirobotics.adt0187",
+"link": "https://www.semanticscholar.org/paper/e34c73fef0c859cf6d1c4af157f72a8fe6a0cf97",
 "authors": [
-"Rutav M. Shah",
-"Yi-Su Li",
-"Femi Bello",
-"Yu-Ke Zhu",
-"R. Martín-Martín"
+"Samuel Schmidgall",
+"J. Opfermann",
+"J. Kim",
+"Axel Krieger"
 ],
-"date": "2026-06-23",
-"venue": "RSS",
-"score": 4.460869565217391,
-"why": "27 citations, among the most cited recent papers at the main robotics venues"
+"date": "2025-07-23",
+"venue": "Science Robotics",
+"score": 4.4516377649325625,
+"why": "76 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Vision in Action: Learning Active Perception from Human Demonstrations",
@@ -2892,43 +2929,6 @@
 "why": "48 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "TartanGround: A Large-Scale Dataset for Ground Robot Perception and Navigation",
-"abstract": "We present TartanGround, a large-scale, multi-modal dataset to advance the perception and autonomy of ground robots operating in diverse environments. This dataset, collected in various photorealistic simulation environments includes multiple RGB stereo cameras for 360-degree coverage, along with depth, optical flow, stereo disparity, LiDAR point clouds, ground truth poses, semantic segmented images, and occupancy maps with semantic labels. Data is collected using an integrated automatic pipeline, which generates trajectories mimicking the motion patterns of various ground robot platforms, including wheeled and legged robots. We collect 878 trajectories across 63 environments, resulting in 1.44 million samples. Evaluations on occupancy prediction and SLAM tasks reveal that state-of-the-art methods trained on existing datasets struggle to generalize across diverse scenes. TartanGround can serve as a testbed for training and evaluation of a broad range of learning-based tasks, including occupancy prediction, SLAM, neural scene representation, perception-based navigation, and more, enabling advancements in robotic perception and autonomy towards achieving robust models generalizable to more diverse scenarios. The dataset and codebase are available on the webpage: https://tartanair.org/tartanground",
-"arxiv": "2505.10696",
-"doi": "10.1109/IROS60139.2025.11246002",
-"link": "https://www.semanticscholar.org/paper/b98cbb4981fe39d2871bbb3ab766863cae8bb5b2",
-"authors": [
-"Manthan Patel",
-"Fan Yang",
-"Yu-Heng Qiu",
-"César Cadena",
-"Sebastian A. Scherer",
-"Marco Hutter",
-"Wen-Shan Wang"
-],
-"date": "2025-05-15",
-"venue": "IROS",
-"score": 4.394557823129251,
-"why": "85 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Will your next surgeon be a robot? Autonomy and AI in robotic surgery",
-"abstract": "State-of-the-art surgery is performed robotically under direct surgeon control. However, surgical outcome is limited by the availability, skill, and day-to-day performance of the operating surgeon. What will it take to improve surgical outcomes independent of human limitations? In this Review, we explore the technological evolution of robotic surgery and current trends in robotics and artificial intelligence that could lead to a future generation of autonomous surgical robots that will outperform today’s teleoperated robots.",
-"arxiv": null,
-"doi": "10.1126/scirobotics.adt0187",
-"link": "https://www.semanticscholar.org/paper/e34c73fef0c859cf6d1c4af157f72a8fe6a0cf97",
-"authors": [
-"Samuel Schmidgall",
-"J. Opfermann",
-"J. Kim",
-"Axel Krieger"
-],
-"date": "2025-07-23",
-"venue": "Science Robotics",
-"score": 4.393063583815028,
-"why": "75 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "Learning coordinated badminton skills for legged manipulators",
 "abstract": "Coordinating the motion between lower and upper limbs and aligning limb control with perception are substantial challenges in robotics, particularly in dynamic environments. To this end, we introduce an approach for enabling legged mobile manipulators to play badminton, a task that requires precise coordination of perception, locomotion, and arm swinging. We propose a unified reinforcement learning-based control policy for whole-body visuomotor skills involving all degrees of freedom to achieve effective shuttlecock tracking and striking. This policy is informed by a perception noise model that uses real-world camera data, allowing for consistent perception error levels between simulation and deployment and encouraging learned active perception behaviors. Our method includes a shuttlecock prediction model and constrained reinforcement learning for robust motion control to enhance deployment readiness. Extensive experimental results in a variety of environments validate the robot's capability to predict shuttlecock trajectories, navigate the service area effectively, and execute precise strikes against human players, demonstrating the feasibility of using legged mobile manipulators in complex and dynamic sports scenarios.",
 "arxiv": "2505.22974",
@@ -2964,8 +2964,8 @@
 ],
 "date": "2025-02-12",
 "venue": "ICRA",
-"score": 4.3364705882352945,
-"why": "97 citations, among the most cited recent papers at the main robotics venues"
+"score": 4.381176470588235,
+"why": "98 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Advancing physical intelligence for autonomous soft robots",
@@ -3088,8 +3088,8 @@
 ],
 "date": "2025-05-28",
 "venue": "Science Robotics",
-"score": 4.229565217391304,
-"why": "80 citations, among the most cited recent papers at the main robotics venues"
+"score": 4.2824347826086955,
+"why": "81 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "DexterityGen: Foundation Controller for Unprecedented Dexterity",
@@ -3219,6 +3219,23 @@
 "why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "Particle-Grid Neural Dynamics for Learning Deformable Object Models from RGB-D Videos",
+"abstract": "Modeling the dynamics of deformable objects is challenging due to their diverse physical properties and the difficulty of estimating states from limited visual information. We address these challenges with a neural dynamics framework that combines object particles and spatial grids in a hybrid representation. Our particle-grid model captures global shape and motion information while predicting dense particle movements, enabling the modeling of objects with varied shapes and materials. Particles represent object shapes, while the spatial grid discretizes the 3D space to ensure spatial continuity and enhance learning efficiency. Coupled with Gaussian Splattings for visual rendering, our framework achieves a fully learning-based digital twin of deformable objects and generates 3D action-conditioned videos. Through experiments, we demonstrate that our model learns the dynamics of diverse objects -- such as ropes, cloths, stuffed animals, and paper bags -- from sparse-view RGB-D recordings of robot-object interactions, while also generalizing at the category level to unseen instances. Our approach outperforms state-of-the-art learning-based and physics-based simulators, particularly in scenarios with limited camera views. Furthermore, we showcase the utility of our learned models in model-based planning, enabling goal-conditioned object manipulation across a range of tasks. The project page is available at https://kywind.github.io/pgnd .",
+"arxiv": "2506.15680",
+"doi": "10.48550/arXiv.2506.15680",
+"link": "https://www.semanticscholar.org/paper/aaff00a29e83f80ecea2208b21dce6ab4ddcb85f",
+"authors": [
+"Kai-Feng Zhang",
+"Baoyu Li",
+"Kris K. Hauser",
+"Yun-Zhu Li"
+],
+"date": "2025-06-18",
+"venue": "RSS",
+"score": 4.060649819494585,
+"why": "74 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "From Reaction to Anticipation: Proactive Failure Recovery through Agentic Task Graph for Robotic Manipulation",
 "abstract": "Although robotic manipulation has made significant progress, reliable execution remains challenging because task failures are inevitable in dynamic and unstructured environments. To handle such failures, existing frameworks typically follow a stepwise detect-reason-recover pipeline, which often incurs high latency and limited robustness due to delayed reasoning and reactive planning. Inspired by the human capability to anticipate and proactively plan for potential failures, we introduce AgentChord, an agentic system that models a manipulation task as a directed task graph. Before execution, this graph is enriched with anticipatory recovery branches that specify context-aware corrective behaviors, enabling immediate and targeted responses when failures occur. Specifically, AgentChord operates through a choreography of specialized agents: a composer that structures the nominal task graph, an arranger that augments the graph with anticipatory recovery branches, and a conductor that compiles and coordinates executable transitions using low-latency monitors to detect deviations and trigger pre-compiled recoveries without re-planning. Empirical studies on diverse long-horizon bimanual manipulation tasks demonstrate that AgentChord substantially improves success rates and execution efficiency, advancing the reliability and autonomy of real-world robotic systems. The project page is available at: https://shengxu.net/AgentChord/.",
 "arxiv": "2605.11951",
@@ -3313,23 +3330,6 @@
 "why": "67 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Particle-Grid Neural Dynamics for Learning Deformable Object Models from RGB-D Videos",
-"abstract": "Modeling the dynamics of deformable objects is challenging due to their diverse physical properties and the difficulty of estimating states from limited visual information. We address these challenges with a neural dynamics framework that combines object particles and spatial grids in a hybrid representation. Our particle-grid model captures global shape and motion information while predicting dense particle movements, enabling the modeling of objects with varied shapes and materials. Particles represent object shapes, while the spatial grid discretizes the 3D space to ensure spatial continuity and enhance learning efficiency. Coupled with Gaussian Splattings for visual rendering, our framework achieves a fully learning-based digital twin of deformable objects and generates 3D action-conditioned videos. Through experiments, we demonstrate that our model learns the dynamics of diverse objects -- such as ropes, cloths, stuffed animals, and paper bags -- from sparse-view RGB-D recordings of robot-object interactions, while also generalizing at the category level to unseen instances. Our approach outperforms state-of-the-art learning-based and physics-based simulators, particularly in scenarios with limited camera views. Furthermore, we showcase the utility of our learned models in model-based planning, enabling goal-conditioned object manipulation across a range of tasks. The project page is available at https://kywind.github.io/pgnd .",
-"arxiv": "2506.15680",
-"doi": "10.48550/arXiv.2506.15680",
-"link": "https://www.semanticscholar.org/paper/aaff00a29e83f80ecea2208b21dce6ab4ddcb85f",
-"authors": [
-"Kai-Feng Zhang",
-"Baoyu Li",
-"Kris K. Hauser",
-"Yun-Zhu Li"
-],
-"date": "2025-06-18",
-"venue": "RSS",
-"score": 4.005776173285199,
-"why": "73 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "AtomVLA: Scalable Post-Training for Robotic Manipulation via Predictive Latent World Models",
 "abstract": "Vision-Language-Action (VLA) models demonstrate remarkable potential for generalizable robotic manipulation. The execution of complex multi-step behaviors in VLA models can be improved by robust instruction grounding, a critical component for effective control. However, current paradigms predominantly rely on coarse, high-level task instructions during supervised fine-tuning. This instruction grounding gap leaves models without explicit intermediate guidance, leading to severe compounding errors in long-horizon tasks. Therefore, bridging this instruction gap and providing scalable post-training for VLA models is urgent. To tackle this problem, we propose AtomVLA, the first subtask-aware VLA framework integrated with a scalable offline post-training pipeline. Our framework leverages a large language model to decompose high-level demonstrations into fine-grained atomic subtasks. This approach utilizes a pretrained predictive world model to score candidate action chunks against subtask goals in the latent space, mitigating error accumulation while significantly improving long-horizon robustness. Furthermore, this approach enables highly efficient Group Relative Policy Optimization without the prohibitive expenses associated with online rollouts on physical robots. Extensive simulations validate that our AtomVLA maintains strong robustness under perturbations. When evaluated against fundamental baseline models, it achieves an average success rate of 97.0% on the LIBERO benchmark and 48.0% on the LIBERO-PRO benchmark. Finally, experiments conducted in the real world using the Galaxea R1 Lite platform confirm its broad applicability across diverse tasks, especially long-horizon tasks. All datasets, checkpoints, and code will be released to the public domain following the acceptance of this work for future research.",
 "arxiv": "2603.08519",
@@ -3353,6 +3353,26 @@
 "venue": "IROS",
 "score": 3.9834482758620684,
 "why": "38 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "LIBERO-X: Robustness Litmus for Vision-Language-Action Models",
+"abstract": "Reliable benchmarking is critical for advancing Vision-Language-Action (VLA) models, as it reveals their generalization, robustness, and alignment of perception with language-driven manipulation tasks. However, existing benchmarks often provide limited or misleading assessments due to insufficient evaluation protocols that inadequately capture real-world distribution shifts. This work systematically rethinks VLA benchmarking from both evaluation and data perspectives, introducing LIBERO-X, a benchmark featuring: 1) A hierarchical evaluation protocol with progressive difficulty levels targeting three core capabilities: spatial generalization, object recognition, and task instruction understanding. This design enables fine-grained analysis of performance degradation under increasing environmental and task complexity; 2) A high-diversity training dataset collected via human teleoperation, where each scene supports multiple fine-grained manipulation objectives to bridge the train-evaluation distribution gap. Experiments with representative VLA models reveal significant performance drops under cumulative perturbations, exposing persistent limitations in scene comprehension and instruction grounding. By integrating hierarchical evaluation with diverse training data, LIBERO-X offers a more reliable foundation for assessing and advancing VLA development.",
+"arxiv": "2602.06556",
+"doi": "10.48550/arXiv.2602.06556",
+"link": "https://www.semanticscholar.org/paper/a377f04f41cdefb7f9c61832e1f7d8a252102031",
+"authors": [
+"Guo-Dong Wang",
+"Chen-Kai Zhang",
+"Qing-Jie Liu",
+"Jin-Jin Zhang",
+"Jian-Cheng Cai",
+"Jun-Jie Liu",
+"Xin-Min Liu"
+],
+"date": "2026-02-06",
+"venue": "RSS",
+"score": 3.977570093457944,
+"why": "42 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities",
@@ -3406,47 +3426,49 @@
 "why": "37 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "LIBERO-X: Robustness Litmus for Vision-Language-Action Models",
-"abstract": "Reliable benchmarking is critical for advancing Vision-Language-Action (VLA) models, as it reveals their generalization, robustness, and alignment of perception with language-driven manipulation tasks. However, existing benchmarks often provide limited or misleading assessments due to insufficient evaluation protocols that inadequately capture real-world distribution shifts. This work systematically rethinks VLA benchmarking from both evaluation and data perspectives, introducing LIBERO-X, a benchmark featuring: 1) A hierarchical evaluation protocol with progressive difficulty levels targeting three core capabilities: spatial generalization, object recognition, and task instruction understanding. This design enables fine-grained analysis of performance degradation under increasing environmental and task complexity; 2) A high-diversity training dataset collected via human teleoperation, where each scene supports multiple fine-grained manipulation objectives to bridge the train-evaluation distribution gap. Experiments with representative VLA models reveal significant performance drops under cumulative perturbations, exposing persistent limitations in scene comprehension and instruction grounding. By integrating hierarchical evaluation with diverse training data, LIBERO-X offers a more reliable foundation for assessing and advancing VLA development.",
-"arxiv": "2602.06556",
-"doi": "10.48550/arXiv.2602.06556",
-"link": "https://www.semanticscholar.org/paper/a377f04f41cdefb7f9c61832e1f7d8a252102031",
+"title": "A survey on imitation learning for contact-rich tasks in robotics",
+"abstract": "This paper comprehensively surveys research trends in imitation learning (IL) for contact-rich robotic tasks. Contact-rich tasks, which require complex physical interactions with the environment, represent a central challenge in robotics due to their nonlinear dynamics and sensitivity to small positional deviations. The paper examines demonstration collection methodologies, including teaching methods and sensory modalities crucial for capturing subtle interaction dynamics. We then analyze IL approaches, highlighting their applications to contact-rich manipulation. Recent advances in multimodal learning and foundation models have significantly enhanced performance in complex contact tasks across industrial, household, and healthcare domains. Through systematic organization of current research and identification of challenges, this survey provides a foundation for future advancements in contact-rich robotic manipulation.",
+"arxiv": "2506.13498",
+"doi": "10.1177/02783649261417694",
+"link": "https://www.semanticscholar.org/paper/f9762ec9856e6210e0bfba77e8fd2487eb24422f",
 "authors": [
-"Guo-Dong Wang",
-"Chen-Kai Zhang",
-"Qing-Jie Liu",
-"Jin-Jin Zhang",
-"Jian-Cheng Cai",
-"Jun-Jie Liu",
-"Xin-Min Liu"
+"T. Tsuji",
+"Yasuhiro Kato",
+"Gokhan Solak",
+"Heng Zhang",
+"Tadej Petrič",
+"F. Nori",
+"A. Ajoudani"
 ],
-"date": "2026-02-06",
-"venue": "RSS",
-"score": 3.8828660436137072,
-"why": "41 citations, among the most cited recent papers at the main robotics venues"
+"date": "2025-06-16",
+"venue": "IJRR",
+"score": 3.882014388489208,
+"why": "71 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "DIM-WAM: World-Action Modeling with Diverse Historical Event Memory",
-"abstract": "World-action models have shown promising robot-manipulation performance by jointly predicting future visual states and actions. However, existing methods mainly rely on short-term history and short-horizon future prediction, which is insufficient for long-horizon tasks whose correct execution depends on earlier observations and task progress. Such temporally dependent tasks require effective use of complementary temporal information, including recent local context, cross-stage historical events, immediate future dynamics, and global task progress. To address long-term forgetting and poor awareness of the global task state, we introduce DiM-WAM, a memory-augmented world-action model that integrates multi-scale historical context, local future dynamics, and global task progress. The memory extracts compact visual event information from real observations, updates multiple memory banks through independent similarity-based merging, and then reads the bank-identity- and time-embedded long-term context to condition video and action denoising. A progress-supervision objective further encourages memory tokens to encode not only completed historical events but also the current task stage and its implications for the remaining task. On RMBench, DiM-WAM raises average success from 28.4% with LingBot-VA to 69.8%, exceeding the explicit-memory Mem-0 baseline at 42.0%. On four real-world Franka tasks, it improves average stage success from 70.7% to 91.5% and full-task success from 52.5% to 80.0%. Project page: https://wangkai-casia.github.io/dim-wam.",
-"arxiv": "2606.27677",
-"doi": "10.48550/arXiv.2606.27677",
-"link": "https://www.semanticscholar.org/paper/e2fe3309f074c0704c6655dcf98807959023043d",
+"title": "Learning Native Continuation for Action Chunking Flow Policies",
+"abstract": "Action chunking enables Vision Language Action (VLA) models to run in real time, but naive chunked execution often exhibits discontinuities at chunk boundaries. Real-Time Chunking (RTC) alleviates this issue but is external to the policy, leading to spurious multimodal switching and trajectories that are not intrinsically smooth. We propose Legato, a training-time continuation method for action-chunked flow-based VLA policies. Specifically, Legato initializes denoising from a schedule-shaped mixture of known actions and noise, exposing the model to partial action information. Moreover, Legato reshapes the learned flow dynamics to ensure that the denoising process remains consistent between training and inference under per-step guidance. Legato further uses randomized schedule condition during training to support varying inference delays and achieve controllable smoothness. Empirically, Legato produces smoother trajectories and reduces spurious multimodal switching during execution, leading to less hesitation and shorter task completion time. Extensive real-world experiments show that Legato consistently outperforms RTC across five manipulation tasks, achieving approximately 10% improvements in both trajectory smoothness and task completion time.",
+"arxiv": "2602.12978",
+"doi": "10.48550/arXiv.2602.12978",
+"link": "https://www.semanticscholar.org/paper/d1e75e3df37ed2b2cfea1a28bbbf30c505095b55",
 "authors": [
-"Kai Wang",
-"Zhao-Peng Gu",
-"Yi-Xiang Chen",
-"Yuan Xu",
-"Qi-Sen Ma",
-"Jia-Bing Yang",
-"Zhao-Wen Li",
-"Yan Huang",
-"Liang Wang",
-"Peng Su"
+"Yu-Feng Liu",
+"Hang Yu",
+"Jun-Tu Zhao",
+"Bo-Cheng Li",
+"Di Zhang",
+"Ming-Zhe Li",
+"Wenxuan Wu",
+"Ying-Dong Hu",
+"Jun-Yuan Xie",
+"Jun-Liang Guo",
+"De-Quan Wang",
+"Yang Gao"
 ],
-"date": "2026-06-26",
-"venue": "RA-L",
-"score": 3.8629834254143645,
-"why": "23 citations, among the most cited recent papers at the main robotics venues"
+"date": "2026-02-13",
+"venue": "RSS",
+"score": 3.872611464968153,
+"why": "40 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ControlVLA: Few-shot Object-centric Adaptation for Pre-trained Vision-Language-Action Models",
@@ -3470,26 +3492,6 @@
 "date": "2025-06-19",
 "venue": "CoRL",
 "score": 3.8481012658227844,
-"why": "70 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "A survey on imitation learning for contact-rich tasks in robotics",
-"abstract": "This paper comprehensively surveys research trends in imitation learning (IL) for contact-rich robotic tasks. Contact-rich tasks, which require complex physical interactions with the environment, represent a central challenge in robotics due to their nonlinear dynamics and sensitivity to small positional deviations. The paper examines demonstration collection methodologies, including teaching methods and sensory modalities crucial for capturing subtle interaction dynamics. We then analyze IL approaches, highlighting their applications to contact-rich manipulation. Recent advances in multimodal learning and foundation models have significantly enhanced performance in complex contact tasks across industrial, household, and healthcare domains. Through systematic organization of current research and identification of challenges, this survey provides a foundation for future advancements in contact-rich robotic manipulation.",
-"arxiv": "2506.13498",
-"doi": "10.1177/02783649261417694",
-"link": "https://www.semanticscholar.org/paper/f9762ec9856e6210e0bfba77e8fd2487eb24422f",
-"authors": [
-"T. Tsuji",
-"Yasuhiro Kato",
-"Gokhan Solak",
-"Heng Zhang",
-"Tadej Petrič",
-"F. Nori",
-"A. Ajoudani"
-],
-"date": "2025-06-16",
-"venue": "IJRR",
-"score": 3.8273381294964026,
 "why": "70 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3557,31 +3559,6 @@
 "why": "41 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Learning Native Continuation for Action Chunking Flow Policies",
-"abstract": "Action chunking enables Vision Language Action (VLA) models to run in real time, but naive chunked execution often exhibits discontinuities at chunk boundaries. Real-Time Chunking (RTC) alleviates this issue but is external to the policy, leading to spurious multimodal switching and trajectories that are not intrinsically smooth. We propose Legato, a training-time continuation method for action-chunked flow-based VLA policies. Specifically, Legato initializes denoising from a schedule-shaped mixture of known actions and noise, exposing the model to partial action information. Moreover, Legato reshapes the learned flow dynamics to ensure that the denoising process remains consistent between training and inference under per-step guidance. Legato further uses randomized schedule condition during training to support varying inference delays and achieve controllable smoothness. Empirically, Legato produces smoother trajectories and reduces spurious multimodal switching during execution, leading to less hesitation and shorter task completion time. Extensive real-world experiments show that Legato consistently outperforms RTC across five manipulation tasks, achieving approximately 10% improvements in both trajectory smoothness and task completion time.",
-"arxiv": "2602.12978",
-"doi": "10.48550/arXiv.2602.12978",
-"link": "https://www.semanticscholar.org/paper/d1e75e3df37ed2b2cfea1a28bbbf30c505095b55",
-"authors": [
-"Yu-Feng Liu",
-"Hang Yu",
-"Jun-Tu Zhao",
-"Bo-Cheng Li",
-"Di Zhang",
-"Ming-Zhe Li",
-"Wenxuan Wu",
-"Ying-Dong Hu",
-"Jun-Yuan Xie",
-"Jun-Liang Guo",
-"De-Quan Wang",
-"Yang Gao"
-],
-"date": "2026-02-13",
-"venue": "RSS",
-"score": 3.775796178343949,
-"why": "39 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "LocoFormer: Generalist Locomotion via Long-context Adaptation",
 "abstract": "Modern locomotion controllers are manually tuned for specific embodiments. We present LocoFormer, a generalist omni-bodied locomotion model that can control previously unseen legged and wheeled robots, even without precise knowledge of their kinematics. LocoFormer is able to adapt to changes in morphology and dynamics at test time. We find that two key choices enable adaptation. First, we train massive scale RL on procedurally generated robots with aggressive domain randomization. Second, in contrast to previous policies that are myopic with short context lengths, we extend context by orders of magnitude to span episode boundaries. We deploy the same LocoFormer to varied robots and show robust control even with large disturbances such as weight change and motor failures. In extreme scenarios, we see emergent adaptation across episodes, LocoFormer learns from falls in early episodes to improve control strategies in later ones. We believe that this simple, yet general recipe can be used to train foundation models for other robotic skills in the future. Videos at generalist-locomotion.github.io.",
 "arxiv": "2509.23745",
@@ -3613,6 +3590,27 @@
 "venue": "RSS",
 "score": 3.7561779242174627,
 "why": "75 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "MAP-VLA: Memory-Augmented Prompting for Vision-Language-Action Model in Robotic Manipulation",
+"abstract": "Pre-trained Vision-Language-Action (VLA) models have achieved remarkable success in improving robustness and generalization for end-to-end robotic manipulation. However, these models struggle with long-horizon tasks due to their lack of memory and reliance solely on immediate sensory inputs. To address this limitation, we propose Memory-Augmented Prompting for Vision-Language-Action model (MAP-VLA), a novel framework that empowers pre-trained VLA models with demonstration-derived memory prompts to augment action generation for long-horizon robotic manipulation tasks. To achieve this, MAP-VLA first constructs a memory library from historical demonstrations, where each memory unit captures information about a specific stage of a task. These memory units are implemented as learnable soft prompts optimized through prompt tuning. Then, during real-time task execution, MAP-VLA retrieves relevant memory through trajectory similarity matching and dynamically integrates it into the VLA model for augmented action generation. Importantly, this prompt tuning and retrieval augmentation approach operates as a plug-and-play module for a frozen VLA model, offering a lightweight and flexible solution to improve task performance. Experimental results show that MAP-VLA delivers up to 7.0% absolute performance gains in the simulation benchmark and 25.0% on real robot evaluations for long-horizon tasks, surpassing the current state-of-the-art methods.",
+"arxiv": "2511.09516",
+"doi": "10.1109/ICRA57385.2026.11697046",
+"link": "https://www.semanticscholar.org/paper/b3ce808124eac22ed7cb5ce014a64044637f1066",
+"authors": [
+"Run-Hao Li",
+"Wen-Kai Guo",
+"Zhen-Yu Wu",
+"Chang-Yuan Wang",
+"Hao-Yuan Deng",
+"Zhen-Yu Weng",
+"Yap-peng Tan",
+"Zi-Wei Wang"
+],
+"date": "2025-11-12",
+"venue": "ICRA",
+"score": 3.7346437346437344,
+"why": "50 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Dexora: Open-source VLA for High-DoF Bimanual Dexterity",
@@ -3673,6 +3671,32 @@
 "why": "49 citations, among the most cited recent papers at the main robotics venues"
 },
 {
+"title": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
+"abstract": "Reinforcement learning (RL) is a core approach for robot control when expert demonstrations are unavailable. On-policy methods such as Proximal Policy Optimization (PPO) are widely used for their stability, but their reliance on narrowly distributed on-policy data limits accurate policy evaluation in high-dimensional state and action spaces. Off-policy methods can overcome this limitation by learning from a broader state-action distribution, yet suffer from slow convergence and instability, as fitting a value function over diverse data requires many gradient updates, causing critic errors to accumulate through bootstrapping. We present FlashSAC, a fast and stable off-policy RL algorithm built on Soft Actor-Critic. Motivated by scaling laws observed in supervised learning, FlashSAC sharply reduces gradient updates while compensating with larger models and higher data throughput. To maintain stability at increased scale, FlashSAC explicitly bounds weight, feature, and gradient norms, curbing critic error accumulation. Across over 60 tasks in 10 simulators, FlashSAC consistently outperforms PPO and strong off-policy baselines in both final performance and training efficiency, with the largest gains on high-dimensional tasks such as dexterous manipulation. In sim-to-real humanoid locomotion, FlashSAC reduces training time from hours to minutes, demonstrating the promise of off-policy RL for sim-to-real transfer.",
+"arxiv": "2604.04539",
+"doi": "10.48550/arXiv.2604.04539",
+"link": "https://www.semanticscholar.org/paper/e565cfbcc0021b436482e3587ffa652ca4a16c4f",
+"authors": [
+"Donghu Kim",
+"Youngdon Lee",
+"Minho Park",
+"Ki-Nam Kim",
+"I. M. A. Nahendra",
+"Takuma Seno",
+"Sehee Min",
+"Daniel Palenicek",
+"Florian Vogt",
+"D. Kragic",
+"Jan Peters",
+"J. Choo",
+"Hojoon Lee"
+],
+"date": "2026-04-06",
+"venue": "RSS",
+"score": 3.712977099236641,
+"why": "32 citations, among the most cited recent papers at the main robotics venues"
+},
+{
 "title": "CLARE: Continual Learning for Vision-Language-Action Models via Autonomous Adapter Routing and Expansion",
 "abstract": "To teach robots complex manipulation tasks, it is now common practice to fine-tune a pre-trained vision-language-action model (VLA) on task-specific data. However, since this recipe updates existing representations, it is unsuitable for long-term operation in the real world, where robots must continually adapt to new tasks and environments while retaining the knowledge they have already acquired. Existing continual learning methods for robotics commonly require storing previous data (exemplars), struggle with long task sequences, or rely on task identifiers for deployment. To address these limitations, we propose CLARE, a general, parameter-efficient framework for exemplar-free continual learning with VLAs. CLARE introduces lightweight modular adapters into selected VLA modules and autonomously expands the model only where necessary when learning a new task, guided by layer-wise feature similarity. During deployment, an autoencoder-based routing mechanism dynamically activates the most relevant adapters without requiring task labels. Through extensive experiments on the LIBERO benchmark and five real-world tasks, we show that CLARE achieves high performance on new tasks without catastrophic forgetting of earlier tasks, significantly outperforming even exemplar-based methods. Code, data, and videos are available at our project website: tum-lsy.github.io/clare.",
 "arxiv": "2601.09512",
@@ -3690,27 +3714,6 @@
 "why": "42 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "MAP-VLA: Memory-Augmented Prompting for Vision-Language-Action Model in Robotic Manipulation",
-"abstract": "Pre-trained Vision-Language-Action (VLA) models have achieved remarkable success in improving robustness and generalization for end-to-end robotic manipulation. However, these models struggle with long-horizon tasks due to their lack of memory and reliance solely on immediate sensory inputs. To address this limitation, we propose Memory-Augmented Prompting for Vision-Language-Action model (MAP-VLA), a novel framework that empowers pre-trained VLA models with demonstration-derived memory prompts to augment action generation for long-horizon robotic manipulation tasks. To achieve this, MAP-VLA first constructs a memory library from historical demonstrations, where each memory unit captures information about a specific stage of a task. These memory units are implemented as learnable soft prompts optimized through prompt tuning. Then, during real-time task execution, MAP-VLA retrieves relevant memory through trajectory similarity matching and dynamically integrates it into the VLA model for augmented action generation. Importantly, this prompt tuning and retrieval augmentation approach operates as a plug-and-play module for a frozen VLA model, offering a lightweight and flexible solution to improve task performance. Experimental results show that MAP-VLA delivers up to 7.0% absolute performance gains in the simulation benchmark and 25.0% on real robot evaluations for long-horizon tasks, surpassing the current state-of-the-art methods.",
-"arxiv": "2511.09516",
-"doi": "10.1109/ICRA57385.2026.11697046",
-"link": "https://www.semanticscholar.org/paper/b3ce808124eac22ed7cb5ce014a64044637f1066",
-"authors": [
-"Run-Hao Li",
-"Wen-Kai Guo",
-"Zhen-Yu Wu",
-"Chang-Yuan Wang",
-"Hao-Yuan Deng",
-"Zhen-Yu Weng",
-"Yap-peng Tan",
-"Zi-Wei Wang"
-],
-"date": "2025-11-12",
-"venue": "ICRA",
-"score": 3.6599508599508597,
-"why": "49 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "Training Strategies for Efficient Embodied Reasoning",
 "abstract": "Robot chain-of-thought reasoning (CoT) -- wherein a model predicts helpful intermediate representations before choosing actions -- provides an effective method for improving the generalization and performance of robot policies, especially vision-language-action models (VLAs). While such approaches have been shown to improve performance and generalization, they suffer from core limitations, like needing specialized robot reasoning data and slow inference speeds. To design new robot reasoning approaches that address these issues, a more complete characterization of why reasoning helps policy performance is critical. We hypothesize several mechanisms by which robot reasoning improves policies -- (1) better representation learning, (2) improved learning curricularization, and (3) increased expressivity -- then devise simple variants of robot CoT reasoning to isolate and test each one. We find that learning to generate reasonings does lead to better VLA representations, while attending to the reasonings aids in actually leveraging these features for improved action prediction. Our results provide us with a better understanding of why CoT reasoning helps VLAs, which we use to introduce two simple and lightweight alternative recipes for robot reasoning. Our proposed approaches achieve significant performance gains over non-reasoning policies, state-of-the-art results on the LIBERO-90 benchmark, and a 3x inference speedup compared to standard robot reasoning.",
 "arxiv": "2505.08243",
@@ -3724,6 +3727,25 @@
 "Danny Driess",
 "Karl Pertsch",
 "S. Levine"
+],
+"date": "2025-05-13",
+"venue": "CoRL",
+"score": 3.6583050847457623,
+"why": "71 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "UniSkill: Imitating Human Videos via Cross-Embodiment Skill Representations",
+"abstract": "Mimicry is a fundamental learning mechanism in humans, enabling individuals to learn new tasks by observing and imitating experts. However, applying this ability to robots presents significant challenges due to the inherent differences between human and robot embodiments in both their visual appearance and physical capabilities. While previous methods bridge this gap using cross-embodiment datasets with shared scenes and tasks, collecting such aligned data between humans and robots at scale is not trivial. In this paper, we propose UniSkill, a novel framework that learns embodiment-agnostic skill representations from large-scale cross-embodiment video data without any labels, enabling skills extracted from human video prompts to effectively transfer to robot policies trained only on robot data. Our experiments in both simulation and real-world environments show that our cross-embodiment skills successfully guide robots in selecting appropriate actions, even with unseen video prompts. The project website can be found at: https://kimhanjung.github.io/UniSkill.",
+"arxiv": "2505.08787",
+"doi": "10.48550/arXiv.2505.08787",
+"link": "https://www.semanticscholar.org/paper/cd6b61e13bc6be1250ff795a97fc54a53850353b",
+"authors": [
+"Hanjung Kim",
+"Jaehyun Kang",
+"Hyolim Kang",
+"Meedeum Cho",
+"Seon Joo Kim",
+"Youngwoon Lee"
 ],
 "date": "2025-05-13",
 "venue": "CoRL",
@@ -3852,32 +3874,6 @@
 "why": "65 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
-"abstract": "Reinforcement learning (RL) is a core approach for robot control when expert demonstrations are unavailable. On-policy methods such as Proximal Policy Optimization (PPO) are widely used for their stability, but their reliance on narrowly distributed on-policy data limits accurate policy evaluation in high-dimensional state and action spaces. Off-policy methods can overcome this limitation by learning from a broader state-action distribution, yet suffer from slow convergence and instability, as fitting a value function over diverse data requires many gradient updates, causing critic errors to accumulate through bootstrapping. We present FlashSAC, a fast and stable off-policy RL algorithm built on Soft Actor-Critic. Motivated by scaling laws observed in supervised learning, FlashSAC sharply reduces gradient updates while compensating with larger models and higher data throughput. To maintain stability at increased scale, FlashSAC explicitly bounds weight, feature, and gradient norms, curbing critic error accumulation. Across over 60 tasks in 10 simulators, FlashSAC consistently outperforms PPO and strong off-policy baselines in both final performance and training efficiency, with the largest gains on high-dimensional tasks such as dexterous manipulation. In sim-to-real humanoid locomotion, FlashSAC reduces training time from hours to minutes, demonstrating the promise of off-policy RL for sim-to-real transfer.",
-"arxiv": "2604.04539",
-"doi": "10.48550/arXiv.2604.04539",
-"link": "https://www.semanticscholar.org/paper/e565cfbcc0021b436482e3587ffa652ca4a16c4f",
-"authors": [
-"Donghu Kim",
-"Youngdon Lee",
-"Minho Park",
-"Ki-Nam Kim",
-"I. M. A. Nahendra",
-"Takuma Seno",
-"Sehee Min",
-"Daniel Palenicek",
-"Florian Vogt",
-"D. Kragic",
-"Jan Peters",
-"J. Choo",
-"Hojoon Lee"
-],
-"date": "2026-04-06",
-"venue": "RSS",
-"score": 3.596946564885496,
-"why": "31 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation",
 "abstract": "Achieving autonomous and versatile whole-body loco-manipulation remains a central barrier to making humanoids practically useful. Yet existing approaches are fundamentally constrained: retargeted data are often scarce or low-quality; methods struggle to scale to large skill repertoires; and, most importantly, they rely on tracking predefined motion references rather than generating behavior from perception and high-level task specifications. To address these limitations, we propose ULTRA, a unified framework with two key components. First, we introduce a physics-driven neural retargeting algorithm that translates large-scale motion capture to humanoid embodiments while preserving physical plausibility for contact-rich interactions. Second, we learn a unified multimodal controller that supports both dense references and sparse task specifications, under sensing ranging from accurate motion-capture state to noisy egocentric visual inputs. We distill a universal tracking policy into this controller, compress motor skills into a compact latent space, and apply reinforcement learning finetuning to expand coverage and improve robustness under out-of-distribution scenarios. This enables coordinated whole-body behavior from sparse intent without test-time reference motions. We evaluate ULTRA in simulation and on a real Unitree G1 humanoid. Results show that ULTRA generalizes to autonomous, goal-conditioned whole-body loco-manipulation from egocentric perception, consistently outperforming tracking-only baselines with limited skills.",
 "arxiv": "2603.03279",
@@ -3941,23 +3937,26 @@
 "why": "51 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "UniSkill: Imitating Human Videos via Cross-Embodiment Skill Representations",
-"abstract": "Mimicry is a fundamental learning mechanism in humans, enabling individuals to learn new tasks by observing and imitating experts. However, applying this ability to robots presents significant challenges due to the inherent differences between human and robot embodiments in both their visual appearance and physical capabilities. While previous methods bridge this gap using cross-embodiment datasets with shared scenes and tasks, collecting such aligned data between humans and robots at scale is not trivial. In this paper, we propose UniSkill, a novel framework that learns embodiment-agnostic skill representations from large-scale cross-embodiment video data without any labels, enabling skills extracted from human video prompts to effectively transfer to robot policies trained only on robot data. Our experiments in both simulation and real-world environments show that our cross-embodiment skills successfully guide robots in selecting appropriate actions, even with unseen video prompts. The project website can be found at: https://kimhanjung.github.io/UniSkill.",
-"arxiv": "2505.08787",
-"doi": "10.48550/arXiv.2505.08787",
-"link": "https://www.semanticscholar.org/paper/cd6b61e13bc6be1250ff795a97fc54a53850353b",
+"title": "Dex1B: Learning with 1B Demonstrations for Dexterous Manipulation",
+"abstract": "Generating large-scale demonstrations for dexterous hand manipulation remains challenging, and several approaches have been proposed in recent years to address this. Among them, generative models have emerged as a promising paradigm, enabling the efficient creation of diverse and physically plausible demonstrations. In this paper, we introduce Dex1B, a large-scale, diverse, and high-quality demonstration dataset produced with generative models. The dataset contains one billion demonstrations for two fundamental tasks: grasping and articulation. To construct it, we propose a generative model that integrates geometric constraints to improve feasibility and applies additional conditions to enhance diversity. We validate the model on both established and newly introduced simulation benchmarks, where it significantly outperforms prior state-of-the-art methods. Furthermore, we demonstrate its effectiveness and robustness through real-world robot experiments. Our project page is at https://jianglongye.com/dex1b",
+"arxiv": "2506.17198",
+"doi": "10.48550/arXiv.2506.17198",
+"link": "https://www.semanticscholar.org/paper/34f0fea596da08d8a2bf57f0e2fe362a950f7744",
 "authors": [
-"Hanjung Kim",
-"Jaehyun Kang",
-"Hyolim Kang",
-"Meedeum Cho",
-"Seon Joo Kim",
-"Youngwoon Lee"
+"Jianglong Ye",
+"Ke-Yi Wang",
+"Chengjing Yuan",
+"Ruihan Yang",
+"Yi-Quan Li",
+"Ji-Yue Zhu",
+"Yuzhe Qin",
+"Xue-Yan Zou",
+"Xiaolong Wang"
 ],
-"date": "2025-05-13",
-"venue": "CoRL",
-"score": 3.5552542372881355,
-"why": "69 citations, among the most cited recent papers at the main robotics venues"
+"date": "2025-06-20",
+"venue": "RSS",
+"score": 3.52463768115942,
+"why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "CAST: Counterfactual Labels Improve Instruction Following in Vision-Language-Action Models",
@@ -3995,46 +3994,27 @@
 "why": "78 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Dex1B: Learning with 1B Demonstrations for Dexterous Manipulation",
-"abstract": "Generating large-scale demonstrations for dexterous hand manipulation remains challenging, and several approaches have been proposed in recent years to address this. Among them, generative models have emerged as a promising paradigm, enabling the efficient creation of diverse and physically plausible demonstrations. In this paper, we introduce Dex1B, a large-scale, diverse, and high-quality demonstration dataset produced with generative models. The dataset contains one billion demonstrations for two fundamental tasks: grasping and articulation. To construct it, we propose a generative model that integrates geometric constraints to improve feasibility and applies additional conditions to enhance diversity. We validate the model on both established and newly introduced simulation benchmarks, where it significantly outperforms prior state-of-the-art methods. Furthermore, we demonstrate its effectiveness and robustness through real-world robot experiments. Our project page is at https://jianglongye.com/dex1b",
-"arxiv": "2506.17198",
-"doi": "10.48550/arXiv.2506.17198",
-"link": "https://www.semanticscholar.org/paper/34f0fea596da08d8a2bf57f0e2fe362a950f7744",
+"title": "Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity",
+"abstract": "Achieving humanlike dexterity with anthropomorphic multifingered robotic hands requires precise finger coordination. However, dexterous manipulation remains highly challenging because of high-dimensional action-observation spaces, complex hand-object contact dynamics, and frequent occlusions. To address this, we drew inspiration from the human learning paradigm of observation and practice and propose a two-stage learning framework by learning visual-tactile integration representations via self-supervised learning from human demonstrations. We trained a unified multitask policy through reinforcement learning and online imitation learning. This decoupled learning enabled the robot to acquire generalizable manipulation skills using only monocular images and simple binary tactile signals. With the unified policy, we built a multifingered hand manipulation system that performs multiple complicated tasks with low-cost sensing. It achieved an 85% success rate across five complex tasks and 25 objects and further generalized to three unseen tasks that share similar hand-object coordination patterns with the training tasks.",
+"arxiv": null,
+"doi": "10.1126/scirobotics.ady2869",
+"link": "https://www.semanticscholar.org/paper/1951f96472f54f3d04799a74d6652741404870ca",
 "authors": [
-"Jianglong Ye",
-"Ke-Yi Wang",
-"Chengjing Yuan",
-"Ruihan Yang",
-"Yi-Quan Li",
-"Ji-Yue Zhu",
-"Yuzhe Qin",
-"Xue-Yan Zou",
-"Xiaolong Wang"
+"Qi Ye",
+"Qing-Tao Liu",
+"Si-Yu Wang",
+"Jia-Yin Chen",
+"Yu Cui",
+"Ke Jin",
+"Hua-Jin Chen",
+"Xuan Cai",
+"Gao-Feng Li",
+"Ji-Ming Chen"
 ],
-"date": "2025-06-20",
-"venue": "RSS",
-"score": 3.4695652173913043,
-"why": "63 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "KungfuBot2: Learning Versatile Motion Skills for Humanoid Whole-Body Control",
-"abstract": "Learning versatile whole-body skills by tracking various human motions is a fundamental step toward general-purpose humanoid robots. This task is particularly challenging because a single policy must master a broad repertoire of motion skills while ensuring stability over long-horizon sequences. To this end, we present VMS, a unified whole-body controller that enables humanoid robots to learn diverse and dynamic behaviors within a single policy. Our framework integrates a hybrid tracking objective that balances local motion fidelity with global trajectory consistency, and an Orthogonal Mixture-of-Experts (OMoE) architecture that encourages skill specialization while enhancing generalization across motions. A segment-level tracking reward is further introduced to relax rigid step-wise matching, enhancing robustness when handling global displacements and transient inaccuracies. We validate VMS extensively in both simulation and real-world experiments, demonstrating accurate imitation of dynamic skills, stable performance over minute-long sequences, and strong generalization to unseen motions. These results highlight the potential of VMS as a scalable foundation for versatile humanoid whole-body control. The project page is available at kungfubot2-humanoid.github.io.",
-"arxiv": "2509.16638",
-"doi": "10.1109/ICRA57385.2026.11696508",
-"link": "https://www.semanticscholar.org/paper/8f56d2340de4999badad85b38d6cd520e90a440e",
-"authors": [
-"Jin-Rui Han",
-"Wei-Ji Xie",
-"Jia-Kun Zheng",
-"Ji-Yuan Shi",
-"Wei-Nan Zhang",
-"Ting Xiao",
-"Chen-Jia Bai"
-],
-"date": "2025-09-20",
-"venue": "ICRA",
-"score": 3.4365217391304346,
-"why": "52 citations, among the most cited recent papers at the main robotics venues"
+"date": "2026-01-28",
+"venue": "Science Robotics",
+"score": 3.50060606060606,
+"why": "38 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "GSWorld: Closed-Loop Photorealistic Simulation Suite for Robot Manipulation",
@@ -4055,8 +4035,51 @@
 ],
 "date": "2025-10-23",
 "venue": "ICRA",
-"score": 3.4173302107728336,
-"why": "48 citations, among the most cited recent papers at the main robotics venues"
+"score": 3.488524590163934,
+"why": "49 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "World4RL: Diffusion World Models for Policy Refinement With Reinforcement Learning for Robotic Manipulation",
+"abstract": "Robotic manipulation policies are commonly initialized through imitation learning, but their performance is limited by the scarcity and narrow coverage of expert data. Reinforcement learning can refine policies to alleviate this limitation, yet real-robot training is costly and unsafe, while training in simulators suffers from the sim-to-real gap. Recent advances in generative models have demonstrated remarkable capabilities in real-world simulation, with diffusion models in particular excelling at generation. This raises the question of how diffusion model-based world models can be combined to enhance pre-trained policies in robotic manipulation. In this work, we propose World4RL, a two-stage system-level framework for robotic manipulation that uses a frozen diffusion visual world model as an imagined environment for reinforcement-learning-based policy refinement. Unlike prior works that primarily employ world models for planning, our framework enables direct end-to-end policy optimization. World4RL is designed around two principles: pre-training a diffusion world model that captures diverse dynamics on multi-task datasets and refining policies entirely within a frozen world model to avoid online real-world interactions. Extensive simulation and real-world experiments demonstrate that World4RL provides high-fidelity environment modeling and enables consistent policy refinement, yielding significantly higher success rates compared to imitation learning and other baselines.",
+"arxiv": "2509.19080",
+"doi": "10.1109/LRA.2026.3728345",
+"link": "https://www.semanticscholar.org/paper/2083f2f7cf24d23793c0ba4495a407a4717f8db7",
+"authors": [
+"Zhen Jiang",
+"Kai Liu",
+"Yu-Xing Qin",
+"Shuai Tian",
+"Yu-Peng Zheng",
+"Ming-Cai Zhou",
+"Zheng-Tao Zhang",
+"Chao Yu",
+"Hao-Ran Li",
+"Dong-Bin Zhao"
+],
+"date": "2025-09-23",
+"venue": "RA-L",
+"score": 3.459080962800875,
+"why": "52 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "KungfuBot2: Learning Versatile Motion Skills for Humanoid Whole-Body Control",
+"abstract": "Learning versatile whole-body skills by tracking various human motions is a fundamental step toward general-purpose humanoid robots. This task is particularly challenging because a single policy must master a broad repertoire of motion skills while ensuring stability over long-horizon sequences. To this end, we present VMS, a unified whole-body controller that enables humanoid robots to learn diverse and dynamic behaviors within a single policy. Our framework integrates a hybrid tracking objective that balances local motion fidelity with global trajectory consistency, and an Orthogonal Mixture-of-Experts (OMoE) architecture that encourages skill specialization while enhancing generalization across motions. A segment-level tracking reward is further introduced to relax rigid step-wise matching, enhancing robustness when handling global displacements and transient inaccuracies. We validate VMS extensively in both simulation and real-world experiments, demonstrating accurate imitation of dynamic skills, stable performance over minute-long sequences, and strong generalization to unseen motions. These results highlight the potential of VMS as a scalable foundation for versatile humanoid whole-body control. The project page is available at kungfubot2-humanoid.github.io.",
+"arxiv": "2509.16638",
+"doi": "10.1109/ICRA57385.2026.11696508",
+"link": "https://www.semanticscholar.org/paper/8f56d2340de4999badad85b38d6cd520e90a440e",
+"authors": [
+"Jin-Rui Han",
+"Wei-Ji Xie",
+"Jia-Kun Zheng",
+"Ji-Yuan Shi",
+"Wei-Nan Zhang",
+"Ting Xiao",
+"Chen-Jia Bai"
+],
+"date": "2025-09-20",
+"venue": "ICRA",
+"score": 3.4365217391304346,
+"why": "52 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "CRAB-EDM: A Multi-Modal Underwater Crab-Inspired Robot With Temporally Sequenced Electro-Discharge Modulation",
@@ -4102,27 +4125,43 @@
 "why": "80 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "World4RL: Diffusion World Models for Policy Refinement With Reinforcement Learning for Robotic Manipulation",
-"abstract": "Robotic manipulation policies are commonly initialized through imitation learning, but their performance is limited by the scarcity and narrow coverage of expert data. Reinforcement learning can refine policies to alleviate this limitation, yet real-robot training is costly and unsafe, while training in simulators suffers from the sim-to-real gap. Recent advances in generative models have demonstrated remarkable capabilities in real-world simulation, with diffusion models in particular excelling at generation. This raises the question of how diffusion model-based world models can be combined to enhance pre-trained policies in robotic manipulation. In this work, we propose World4RL, a two-stage system-level framework for robotic manipulation that uses a frozen diffusion visual world model as an imagined environment for reinforcement-learning-based policy refinement. Unlike prior works that primarily employ world models for planning, our framework enables direct end-to-end policy optimization. World4RL is designed around two principles: pre-training a diffusion world model that captures diverse dynamics on multi-task datasets and refining policies entirely within a frozen world model to avoid online real-world interactions. Extensive simulation and real-world experiments demonstrate that World4RL provides high-fidelity environment modeling and enables consistent policy refinement, yielding significantly higher success rates compared to imitation learning and other baselines.",
-"arxiv": "2509.19080",
-"doi": "10.1109/LRA.2026.3728345",
-"link": "https://www.semanticscholar.org/paper/2083f2f7cf24d23793c0ba4495a407a4717f8db7",
+"title": "Articulate AnyMesh: Open-Vocabulary 3D Articulated Objects Modeling",
+"abstract": "3D articulated objects modeling has long been a challenging problem, since it requires to capture both accurate surface geometries and semantically meaningful and spatially precise structures, parts, and joints. Existing methods heavily depend on training data from a limited set of handcrafted articulated object categories (e.g., cabinets and drawers), which restricts their ability to model a wide range of articulated objects in an open-vocabulary context. To address these limitations, we propose Articulate Anymesh, an automated framework that is able to convert any rigid 3D mesh into its articulated counterpart in an open-vocabulary manner. Given a 3D mesh, our framework utilizes advanced Vision-Language Models and visual prompting techniques to extract semantic information, allowing for both the segmentation of object parts and the construction of functional joints. Our experiments show that Articulate Anymesh can generate large-scale, high-quality 3D articulated objects, including tools, toys, mechanical devices, and vehicles, significantly expanding the coverage of existing 3D articulated object datasets. Additionally, we show that these generated assets can facilitate the acquisition of new articulated object manipulation skills in simulation, which can then be transferred to a real robotic system. Our Github website is https://articulate-anymesh.github.io.",
+"arxiv": "2502.02590",
+"doi": "10.48550/arXiv.2502.02590",
+"link": "https://www.semanticscholar.org/paper/373c49b21ff6b68ab4c0ab825fb182802262e5d5",
 "authors": [
-"Zhen Jiang",
-"Kai Liu",
-"Yu-Xing Qin",
-"Shuai Tian",
-"Yu-Peng Zheng",
-"Ming-Cai Zhou",
-"Zheng-Tao Zhang",
-"Chao Yu",
-"Hao-Ran Li",
-"Dong-Bin Zhao"
+"Xiao-Wen Qiu",
+"Jin-Cheng Yang",
+"Yian Wang",
+"Zhe-Huan Chen",
+"Yu-Fei Wang",
+"T. Wang",
+"Zhou Xian",
+"Chuang Gan"
 ],
-"date": "2025-09-23",
+"date": "2025-02-04",
+"venue": "CoRL",
+"score": 3.402325581395349,
+"why": "77 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "DexForce: Extracting Force-Informed Actions From Kinesthetic Demonstrations for Dexterous Manipulation",
+"abstract": "Imitation learning requires high-quality demonstrations consisting of sequences of state-action pairs. For contact-rich dexterous manipulation tasks that require dexterity, the actions in these state-action pairs must produce the right forces. Current widely-used methods for collecting dexterous manipulation demonstrations are difficult to use for demonstrating contact-rich tasks due to unintuitive human-to-robot motion retargeting and the lack of direct haptic feedback. Motivated by these concerns, we propose DexForce. DexForce leverages contact forces, measured during kinesthetic demonstrations, to compute force-informed actions for policy learning. We collect demonstrations for six tasks and show that policies trained on our force-informed actions achieve an average success rate of 76% across all tasks. In contrast, policies trained directly on actions that do not account for contact forces have near-zero success rates. We also conduct a study ablating the inclusion of force data in policy observations. We find that while using force data never hurts policy performance, it helps most for tasks that require advanced levels of precision and coordination, like opening an AirPods case and unscrewing a nut.",
+"arxiv": "2501.10356",
+"doi": "10.1109/LRA.2025.3568318",
+"link": "https://www.semanticscholar.org/paper/a50d39814913d8dd9db23932922f759678842b66",
+"authors": [
+"Claire Chen",
+"Zhongchun Yu",
+"Hojung Choi",
+"M. Cutkosky",
+"Jeannette Bohg"
+],
+"date": "2025-01-17",
 "venue": "RA-L",
-"score": 3.3925601750547045,
-"why": "51 citations, among the most cited recent papers at the main robotics venues"
+"score": 3.4016997167138805,
+"why": "79 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "OAT: Ordered Action Tokenization",
@@ -4208,45 +4247,6 @@
 "why": "60 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "DexForce: Extracting Force-Informed Actions From Kinesthetic Demonstrations for Dexterous Manipulation",
-"abstract": "Imitation learning requires high-quality demonstrations consisting of sequences of state-action pairs. For contact-rich dexterous manipulation tasks that require dexterity, the actions in these state-action pairs must produce the right forces. Current widely-used methods for collecting dexterous manipulation demonstrations are difficult to use for demonstrating contact-rich tasks due to unintuitive human-to-robot motion retargeting and the lack of direct haptic feedback. Motivated by these concerns, we propose DexForce. DexForce leverages contact forces, measured during kinesthetic demonstrations, to compute force-informed actions for policy learning. We collect demonstrations for six tasks and show that policies trained on our force-informed actions achieve an average success rate of 76% across all tasks. In contrast, policies trained directly on actions that do not account for contact forces have near-zero success rates. We also conduct a study ablating the inclusion of force data in policy observations. We find that while using force data never hurts policy performance, it helps most for tasks that require advanced levels of precision and coordination, like opening an AirPods case and unscrewing a nut.",
-"arxiv": "2501.10356",
-"doi": "10.1109/LRA.2025.3568318",
-"link": "https://www.semanticscholar.org/paper/a50d39814913d8dd9db23932922f759678842b66",
-"authors": [
-"Claire Chen",
-"Zhongchun Yu",
-"Hojung Choi",
-"M. Cutkosky",
-"Jeannette Bohg"
-],
-"date": "2025-01-17",
-"venue": "RA-L",
-"score": 3.3586402266288946,
-"why": "78 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Articulate AnyMesh: Open-Vocabulary 3D Articulated Objects Modeling",
-"abstract": "3D articulated objects modeling has long been a challenging problem, since it requires to capture both accurate surface geometries and semantically meaningful and spatially precise structures, parts, and joints. Existing methods heavily depend on training data from a limited set of handcrafted articulated object categories (e.g., cabinets and drawers), which restricts their ability to model a wide range of articulated objects in an open-vocabulary context. To address these limitations, we propose Articulate Anymesh, an automated framework that is able to convert any rigid 3D mesh into its articulated counterpart in an open-vocabulary manner. Given a 3D mesh, our framework utilizes advanced Vision-Language Models and visual prompting techniques to extract semantic information, allowing for both the segmentation of object parts and the construction of functional joints. Our experiments show that Articulate Anymesh can generate large-scale, high-quality 3D articulated objects, including tools, toys, mechanical devices, and vehicles, significantly expanding the coverage of existing 3D articulated object datasets. Additionally, we show that these generated assets can facilitate the acquisition of new articulated object manipulation skills in simulation, which can then be transferred to a real robotic system. Our Github website is https://articulate-anymesh.github.io.",
-"arxiv": "2502.02590",
-"doi": "10.48550/arXiv.2502.02590",
-"link": "https://www.semanticscholar.org/paper/373c49b21ff6b68ab4c0ab825fb182802262e5d5",
-"authors": [
-"Xiao-Wen Qiu",
-"Jin-Cheng Yang",
-"Yian Wang",
-"Zhe-Huan Chen",
-"Yu-Fei Wang",
-"T. Wang",
-"Zhou Xian",
-"Chuang Gan"
-],
-"date": "2025-02-04",
-"venue": "CoRL",
-"score": 3.358139534883721,
-"why": "76 citations, among the most cited recent papers at the main robotics venues"
-},
-{
 "title": "Learning Long-Context Diffusion Policies via Past-Token Prediction",
 "abstract": "Reasoning over long sequences of observations and actions is essential for many robotic tasks. Yet, learning effective long-context policies from demonstrations remains challenging. As context length increases, training becomes increasingly expensive due to rising memory demands, and policy performance often degrades as a result of spurious correlations. Recent methods typically sidestep these issues by truncating context length, discarding historical information that may be critical for subsequent decisions. In this paper, we propose an alternative approach that explicitly regularizes the retention of past information. We first revisit the copycat problem in imitation learning and identify an opposite challenge in recent diffusion policies: rather than over-relying on prior actions, they often fail to capture essential dependencies between past and future actions. To address this, we introduce Past-Token Prediction (PTP), an auxiliary task in which the policy learns to predict past action tokens alongside future ones. This regularization significantly improves temporal modeling in the policy head, with minimal reliance on visual representations. Building on this observation, we further introduce a multistage training strategy: pre-train the visual encoder with short contexts, and fine-tune the policy head using cached long-context embeddings. This strategy preserves the benefits of PTP while greatly reducing memory and computational overhead. Finally, we extend PTP into a self-verification mechanism at test time, enabling the policy to score and select candidates consistent with past actions during inference. Experiments across four real-world and six simulated tasks demonstrate that our proposed method improves the performance of long-context diffusion policies by 3x and accelerates policy training by more than 10x.",
 "arxiv": "2505.09561",
@@ -4299,27 +4299,43 @@
 "why": "38 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity",
-"abstract": "Achieving humanlike dexterity with anthropomorphic multifingered robotic hands requires precise finger coordination. However, dexterous manipulation remains highly challenging because of high-dimensional action-observation spaces, complex hand-object contact dynamics, and frequent occlusions. To address this, we drew inspiration from the human learning paradigm of observation and practice and propose a two-stage learning framework by learning visual-tactile integration representations via self-supervised learning from human demonstrations. We trained a unified multitask policy through reinforcement learning and online imitation learning. This decoupled learning enabled the robot to acquire generalizable manipulation skills using only monocular images and simple binary tactile signals. With the unified policy, we built a multifingered hand manipulation system that performs multiple complicated tasks with low-cost sensing. It achieved an 85% success rate across five complex tasks and 25 objects and further generalized to three unseen tasks that share similar hand-object coordination patterns with the training tasks.",
-"arxiv": null,
-"doi": "10.1126/scirobotics.ady2869",
-"link": "https://www.semanticscholar.org/paper/1951f96472f54f3d04799a74d6652741404870ca",
+"title": "SoftMimic: Learning Compliant Whole-body Control from Examples",
+"abstract": "We introduce SoftMimic, a framework for learning compliant whole-body control policies for humanoid robots from example motions. Imitating human motions with reinforcement learning allows humanoids to quickly learn new skills, but existing methods incentivize stiff control that aggressively corrects deviations from a reference motion, leading to brittle and unsafe behavior when the robot encounters unexpected contacts. In contrast, SoftMimic enables robots to respond compliantly to external forces while maintaining balance and posture. Our approach leverages an inverse kinematics solver to generate an augmented dataset of feasible compliant motions, which we use to train a reinforcement learning policy. By rewarding the policy for matching compliant responses rather than rigidly tracking the reference motion, SoftMimic learns to absorb disturbances and generalize to varied tasks from a single motion clip. We validate our method through simulations and real-world experiments, demonstrating safe and effective interaction with the environment.",
+"arxiv": "2510.17792",
+"doi": "10.1109/ICRA57385.2026.11696338",
+"link": "https://www.semanticscholar.org/paper/459b4746d95f6fdf6fae6510389259c4c97b75bf",
 "authors": [
-"Qi Ye",
-"Qing-Tao Liu",
-"Si-Yu Wang",
-"Jia-Yin Chen",
-"Yu Cui",
-"Ke Jin",
-"Hua-Jin Chen",
-"Xuan Cai",
-"Gao-Feng Li",
-"Ji-Ming Chen"
+"G. Margolis",
+"Michelle Wang",
+"Nolan Fey",
+"Pulkit Agrawal"
 ],
-"date": "2026-01-28",
-"venue": "Science Robotics",
-"score": 3.316363636363636,
-"why": "36 citations, among the most cited recent papers at the main robotics venues"
+"date": "2025-10-20",
+"venue": "ICRA",
+"score": 3.3227906976744186,
+"why": "47 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "ImplicitRDP: An End-to-End Visual-Force Diffusion Policy With Structural Slow-Fast Learning",
+"abstract": "Human-level contact-rich manipulation relies on the distinct roles of two key modalities: vision provides spatially rich but temporally slow global context, while force sensing captures rapid local contact dynamics. Integrating these signals is challenging due to their fundamental frequency and informational disparities. In this work, we propose ImplicitRDP, a unified end-to-end visual-force diffusion policy that integrates visual planning and reactive force control within a single network. We introduce Structural Slow-Fast Learning, a mechanism utilizing causal attention to simultaneously process asynchronous visual and force tokens, allowing the policy to perform rapid force control at the action rate while maintaining the temporal coherence of action chunks. Furthermore, to mitigate modality collapse where end-to-end models fail to adjust the weights across different modalities, we propose Virtual-target-based Representation Regularization. This auxiliary objective maps force feedback into the same space as the action, providing a stronger, physics-grounded learning signal than raw force prediction. Extensive experiments on contact-rich tasks demonstrate that ImplicitRDP significantly outperforms both vision-only and hierarchical baselines, achieving superior reactivity and success rates with a streamlined training pipeline.",
+"arxiv": "2512.10946",
+"doi": "10.1109/LRA.2026.3710031",
+"link": "https://www.semanticscholar.org/paper/a41379d49cc3f06a6e6c12b72896b42671aa3ffc",
+"authors": [
+"Wen-Di Chen",
+"Han Xue",
+"Yi Wang",
+"Fangyuan Zhou",
+"Jun Lv",
+"Yang Jin",
+"Shi-Run Tang",
+"Chuan Wen",
+"Ce-Wu Lu"
+],
+"date": "2025-12-11",
+"venue": "RA-L",
+"score": 3.2973544973544975,
+"why": "41 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation",
@@ -4344,23 +4360,6 @@
 "venue": "CoRL",
 "score": 3.2864864864864867,
 "why": "60 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "SoftMimic: Learning Compliant Whole-body Control from Examples",
-"abstract": "We introduce SoftMimic, a framework for learning compliant whole-body control policies for humanoid robots from example motions. Imitating human motions with reinforcement learning allows humanoids to quickly learn new skills, but existing methods incentivize stiff control that aggressively corrects deviations from a reference motion, leading to brittle and unsafe behavior when the robot encounters unexpected contacts. In contrast, SoftMimic enables robots to respond compliantly to external forces while maintaining balance and posture. Our approach leverages an inverse kinematics solver to generate an augmented dataset of feasible compliant motions, which we use to train a reinforcement learning policy. By rewarding the policy for matching compliant responses rather than rigidly tracking the reference motion, SoftMimic learns to absorb disturbances and generalize to varied tasks from a single motion clip. We validate our method through simulations and real-world experiments, demonstrating safe and effective interaction with the environment.",
-"arxiv": "2510.17792",
-"doi": "10.1109/ICRA57385.2026.11696338",
-"link": "https://www.semanticscholar.org/paper/459b4746d95f6fdf6fae6510389259c4c97b75bf",
-"authors": [
-"G. Margolis",
-"Michelle Wang",
-"Nolan Fey",
-"Pulkit Agrawal"
-],
-"date": "2025-10-20",
-"venue": "ICRA",
-"score": 3.2520930232558136,
-"why": "46 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Force Policy: Learning Hybrid Force-Position Control Policy under Interaction Frame for Contact-Rich Manipulation",
@@ -4405,26 +4404,28 @@
 "why": "47 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "ImplicitRDP: An End-to-End Visual-Force Diffusion Policy With Structural Slow-Fast Learning",
-"abstract": "Human-level contact-rich manipulation relies on the distinct roles of two key modalities: vision provides spatially rich but temporally slow global context, while force sensing captures rapid local contact dynamics. Integrating these signals is challenging due to their fundamental frequency and informational disparities. In this work, we propose ImplicitRDP, a unified end-to-end visual-force diffusion policy that integrates visual planning and reactive force control within a single network. We introduce Structural Slow-Fast Learning, a mechanism utilizing causal attention to simultaneously process asynchronous visual and force tokens, allowing the policy to perform rapid force control at the action rate while maintaining the temporal coherence of action chunks. Furthermore, to mitigate modality collapse where end-to-end models fail to adjust the weights across different modalities, we propose Virtual-target-based Representation Regularization. This auxiliary objective maps force feedback into the same space as the action, providing a stronger, physics-grounded learning signal than raw force prediction. Extensive experiments on contact-rich tasks demonstrate that ImplicitRDP significantly outperforms both vision-only and hierarchical baselines, achieving superior reactivity and success rates with a streamlined training pipeline.",
-"arxiv": "2512.10946",
-"doi": "10.1109/LRA.2026.3710031",
-"link": "https://www.semanticscholar.org/paper/a41379d49cc3f06a6e6c12b72896b42671aa3ffc",
+"title": "SAIL: Faster-than-Demonstration Execution of Imitation Learning Policies",
+"abstract": "Offline Imitation Learning (IL) methods such as Behavior Cloning are effective at acquiring complex robotic manipulation skills. However, existing IL-trained policies are confined to executing the task at the same speed as shown in demonstration data. This limits the task throughput of a robotic system, a critical requirement for applications such as industrial automation. In this paper, we introduce and formalize the novel problem of enabling faster-than-demonstration execution of visuomotor policies and identify fundamental challenges in robot dynamics and state-action distribution shifts. We instantiate the key insights as SAIL (Speed Adaptation for Imitation Learning), a full-stack system integrating four tightly-connected components: (1) a consistency-preserving action inference algorithm for smooth motion at high speed, (2) high-fidelity tracking of controller-invariant motion targets, (3) adaptive speed modulation that dynamically adjusts execution speed based on motion complexity, and (4) action scheduling to handle real-world system latencies. Experiments on 12 tasks across simulation and two real, distinct robot platforms show that SAIL achieves up to a 4x speedup over demonstration speed in simulation and up to 3.2x speedup in the real world. Additional detail is available at https://nadunranawaka1.github.io/sail-policy",
+"arxiv": "2506.11948",
+"doi": "10.48550/arXiv.2506.11948",
+"link": "https://www.semanticscholar.org/paper/af0b77f432078c217b821c898647933cddc1b79d",
 "authors": [
-"Wen-Di Chen",
-"Han Xue",
-"Yi Wang",
-"Fangyuan Zhou",
-"Jun Lv",
-"Yang Jin",
-"Shi-Run Tang",
-"Chuan Wen",
-"Ce-Wu Lu"
+"N. R. Arachchige",
+"Zhenyang Chen",
+"Wonsuhk Jung",
+"Woo-Chul Shin",
+"Rohan Bansal",
+"Pierre Barroso",
+"Yu-Hang He",
+"Y. Lin",
+"Benjamin Joffe",
+"Shreyas Kousik",
+"Dan-Fei Xu"
 ],
-"date": "2025-12-11",
-"venue": "RA-L",
-"score": 3.2169312169312168,
-"why": "40 citations, among the most cited recent papers at the main robotics venues"
+"date": "2025-06-13",
+"venue": "CoRL",
+"score": 3.208586762075134,
+"why": "59 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "RoboBallet: Planning for multirobot reaching with graph neural networks and reinforcement learning",
@@ -4506,28 +4507,21 @@
 "why": "34 citations, among the most cited recent papers at the main robotics venues"
 },
 {
-"title": "SAIL: Faster-than-Demonstration Execution of Imitation Learning Policies",
-"abstract": "Offline Imitation Learning (IL) methods such as Behavior Cloning are effective at acquiring complex robotic manipulation skills. However, existing IL-trained policies are confined to executing the task at the same speed as shown in demonstration data. This limits the task throughput of a robotic system, a critical requirement for applications such as industrial automation. In this paper, we introduce and formalize the novel problem of enabling faster-than-demonstration execution of visuomotor policies and identify fundamental challenges in robot dynamics and state-action distribution shifts. We instantiate the key insights as SAIL (Speed Adaptation for Imitation Learning), a full-stack system integrating four tightly-connected components: (1) a consistency-preserving action inference algorithm for smooth motion at high speed, (2) high-fidelity tracking of controller-invariant motion targets, (3) adaptive speed modulation that dynamically adjusts execution speed based on motion complexity, and (4) action scheduling to handle real-world system latencies. Experiments on 12 tasks across simulation and two real, distinct robot platforms show that SAIL achieves up to a 4x speedup over demonstration speed in simulation and up to 3.2x speedup in the real world. Additional detail is available at https://nadunranawaka1.github.io/sail-policy",
-"arxiv": "2506.11948",
-"doi": "10.48550/arXiv.2506.11948",
-"link": "https://www.semanticscholar.org/paper/af0b77f432078c217b821c898647933cddc1b79d",
+"title": "MoE-Loco: Mixture of Experts for Multitask Locomotion",
+"abstract": "We present MoE-Loco, a Mixture of Experts (MoE) framework for multitask locomotion for legged robots. Our method enables a single policy to handle diverse terrains, including bars, pits, stairs, slopes, and baffles, while supporting quadrupedal and bipedal gaits. Using MoE, we mitigate the gradient conflicts that typically arise in multitask reinforcement learning, improving both training efficiency and performance. Our experiments demonstrate that different experts naturally specialize in distinct locomotion behaviors, which can be leveraged for task migration and skill composition. We further validate our approach in both simulation and real-world deployment, showcasing its robustness and adaptability.",
+"arxiv": "2503.08564",
+"doi": "10.1109/IROS60139.2025.11246585",
+"link": "https://www.semanticscholar.org/paper/fc6e70bf459eb0d7340dd47940a27e97ce3cbe8d",
 "authors": [
-"N. R. Arachchige",
-"Zhenyang Chen",
-"Wonsuhk Jung",
-"Woo-Chul Shin",
-"Rohan Bansal",
-"Pierre Barroso",
-"Yu-Hang He",
-"Y. Lin",
-"Benjamin Joffe",
-"Shreyas Kousik",
-"Dan-Fei Xu"
+"Run-Han Huang",
+"Shao-Ting Zhu",
+"Yilun Du",
+"Hang Zhao"
 ],
-"date": "2025-06-13",
-"venue": "CoRL",
-"score": 3.1542039355992846,
-"why": "58 citations, among the most cited recent papers at the main robotics venues"
+"date": "2025-03-11",
+"venue": "IROS",
+"score": 3.165696784073507,
+"why": "68 citations, among the most cited recent papers at the main robotics venues"
 }
 ]
 }
