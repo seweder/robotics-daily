@@ -2,7 +2,7 @@ name: Daily edition
 
 on:
   schedule:
-    - cron: "23 4 * * *" # 05:23 in Zurich in winter, 06:23 in summer
+    - cron: "24 4 * * *" # 05:24 in Zurich in winter, 06:24 in summer
   workflow_dispatch:
   push:
     branches: [main]
