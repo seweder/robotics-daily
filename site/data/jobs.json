@@ -1,5 +1,5 @@
 {
-"date": "2026-12-23",
+"date": "2026-12-24",
 "jobs": [
 {
 "title": "Engineering Manager, Model Development Platform",
@@ -7,6 +7,15 @@
 "company": "Wayve",
 "place": "London, United Kingdom",
 "region": "eu",
+"type": "job",
+"date": "2026-12-23"
+},
+{
+"title": "Mechanical Engineer, Pathfinding",
+"url": "https://boards.greenhouse.io/neuralink/jobs/8242806003?gh_jid=8242806003",
+"company": "Neuralink",
+"place": "South San Francisco, California, United States",
+"region": "us",
 "type": "job",
 "date": "2026-12-23"
 },
@@ -3705,8 +3714,8 @@
 "title": "Intern, Spatial AI",
 "url": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
 "company": "Wayve",
-"place": "Vancouver, Canada",
-"region": "other",
+"place": "Office - Sunnyvale USA",
+"region": "us",
 "type": "intern",
 "date": "2026-12-01"
 },

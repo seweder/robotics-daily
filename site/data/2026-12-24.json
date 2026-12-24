@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-24",
+ "built": "2026-12-24T08:03+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
+   "url": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-18",
+   "summary": "Max Planck researchers built a robot leg with bioinspired circuitry that decides ground impact force in about a fifth of a millisecond, far faster than human reflexes. It could enable quicker, more stable locomotion."
+  },
+  {
+   "title": "Italy's Kyon robot switches between feet and wheels with disaster response in mind",
+   "url": "https://techxplore.com/news/2026-12-italy-kyon-robot-feet-wheels.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-15",
+   "summary": "Italian Institute of Technology researchers developed Kyon, a modular quadruped prototype with two arms that can switch between feet and wheels. It is aimed at disaster response applications."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.35514",
+   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+   "url": "https://arxiv.org/abs/2612.35514",
+   "authors": [
+    "Runpei Dong",
+    "Xialin He",
+    "Saurabh Gupta",
+    "C. Karen Liu"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "78 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Humanoid motion learning usually needs motion priors or a trained walking policy, and language-only self-improvement cannot verify physical execution."
+    },
+    {
+     "label": "Idea",
+     "text": "A coding agent writes 50 Hz whole-body motion programs, runs them through a physical verifier (HERO-S, an odometry-aware tracker), diagnoses failures, and distills reusable skills without weight updates."
+    },
+    {
+     "label": "Result",
+     "text": "Solves 98.4% of 1,856 simulated scenes in one session (100% across eight), beating a learned-walking agent (76.5%); 89/90 SIMPLE layouts; 48.3% on HumanoidDojo; 53/60 real trials."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid robotics researchers and developers who want generalist whole-body skills without training walking policies or collecting demonstrations."
+    }
+   ]
+  },
+  {
+   "id": "2501.15830",
+   "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
+   "url": "https://arxiv.org/abs/2501.15830",
+   "authors": [
+    "De-Lin Qu",
+    "Hao-Ming Song",
+    "Qi-Zhi Chen",
+    "Yuan-Qi Yao",
+    "Xin-Yi Ye",
+    "Yani Ding",
+    "Zhi-Gang Wang",
+    "Jia-Yuan Gu",
+    "Bin Zhao",
+    "Dong Wang",
+    "Xue-Long Li"
+   ],
+   "date": "2025-01-27",
+   "venue": "RSS",
+   "why": "816 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robot foundation models often lack explicit 3D spatial understanding, limiting generalization and transfer of manipulation skills across robots."
+    },
+    {
+     "label": "Idea",
+     "text": "Adds Ego3D position encoding (3D info in observations) and adaptive action grids (discretized action space) to a vision-language-action model, pre-trained on 1.1M real robot episodes."
+    },
+    {
+     "label": "Result",
+     "text": "Abstract reports superior zero-shot and multi-task results in simulation and real robots, plus effective fine-tuning by re-discretizing action grids for new setups; no numbers given."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers building generalist manipulation policies and teams adapting one model to new robot hardware."
+    }
+   ]
+  },
+  {
+   "id": "2612.30173",
+   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+   "url": "https://arxiv.org/abs/2612.30173",
+   "authors": [
+    "Wei Wang",
+    "Xinchen Yu",
+    "Junchen Zhu",
+    "Chunze Lin",
+    "Qing Luan",
+    "Li Yi"
+   ],
+   "date": "2026-12-18",
+   "venue": "arXiv",
+   "why": "56 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Existing agentic robot systems handle single fixed-goal manipulation and pause during deliberation, which fails for robots standing in public spaces with changing people."
+    },
+    {
+     "label": "Idea",
+     "text": "A dual-rate runtime: System 1 handles live speech and safety stops, System 2 plans asynchronously, with event-sourced memory, causal output ownership, and guarded skills."
+    },
+    {
+     "label": "Result",
+     "text": "On-robot runs stayed stable with no observed rise in interaction latency during concurrent reasoning; ablations and a reproducible evaluation protocol are reported, no numbers."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Developers of service and social robots that must interact continuously with people in open, changing environments."
+    }
+   ]
+  },
+  {
+   "id": "2511.07820",
+   "title": "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control",
+   "url": "https://arxiv.org/abs/2511.07820",
+   "authors": [
+    "Zheng-Yi Luo",
+    "Ye Yuan",
+    "Ting-Wu Wang",
+    "Chen-Ran Li",
+    "Fernando Castañeda",
+    "Sirui Chen",
+    "Zi-Ang Cao",
+    "Jie-Feng Li",
+    "David Minor",
+    "Qingwei Ben",
+    "Jinhyung D. Park",
+    "David Sami"
+   ],
+   "date": "2025-11-11",
+   "venue": "Science Robotics",
+   "why": "467 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Humanoid neural controllers stay small, cover few behaviors, and train on few GPUs, so scaling gains seen in foundation models have not appeared."
+    },
+    {
+     "label": "Idea",
+     "text": "Scale motion tracking as the training task: larger networks, more motion-capture data, and more compute, with a real-time kinematic planner and a unified token space for teleoperation and VLA models."
+    },
+    {
+     "label": "Result",
+     "text": "Scaled from 1.2M to 42M parameters, over 100M frames (700 hours of motion capture), and 21,000 GPU hours; performance improved with compute and data diversity and generalized to unseen motions."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid control researchers and teams wanting one generalist whole-body policy for navigation, VR teleoperation, and vision-language-action control."
+    }
+   ]
+  },
+  {
+   "id": "2612.27404",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "authors": [
+    "Jin Hyeon Kim",
+    "Seonghu Jeon",
+    "Hyunkoo Lee",
+    "Tongmin Kim",
+    "Junsu Kim",
+    "MinSeo Kim",
+    "Jiwon Kang",
+    "Junhyeok Choi",
+    "Suhwan Choi",
+    "Jaeyoon Jung",
+    "Woojin Cheong",
+    "Jaeeun Lee"
+   ],
+   "date": "2026-12-16",
+   "venue": "arXiv",
+   "why": "51 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Existing embodied benchmarks test robots alone, with scripted partners, or ignore inference latency, so real human-robot collaboration ability is unclear."
+    },
+    {
+     "label": "Idea",
+     "text": "COOK-E: five long-horizon kitchen tasks with an adaptive VLM-driven human partner and a state engine, covering sequential and parallel collaboration, timing, and shared resources."
+    },
+    {
+     "label": "Result",
+     "text": "Frontier agents (GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, Claude Fable 5.2) and VLA models formed teams that on average performed worse than humans alone, in simulation and reality."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Researchers and developers evaluating embodied policies for real human-robot collaboration, especially in shared workspaces like kitchens."
+    }
+   ]
+  }
+ ]
+}

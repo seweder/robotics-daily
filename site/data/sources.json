@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "news": [
   {
    "name": "IEEE Spectrum",
@@ -78,19 +78,19 @@
   {
    "name": "CoRL",
    "ok": true,
-   "recent": 2,
+   "recent": 77,
    "why": "no papers found, check the full name"
   },
   {
    "name": "T-RO",
    "ok": true,
-   "recent": 107,
+   "recent": 108,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 210,
+   "recent": 209,
    "why": "no papers found, check the full name"
   },
   {
@@ -261,7 +261,7 @@
    "name": "Neuralink",
    "url": "https://boards.greenhouse.io/neuralink",
    "ok": true,
-   "recent": 56
+   "recent": 57
   },
   {
    "name": "Waymo",
