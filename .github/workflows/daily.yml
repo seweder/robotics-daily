@@ -2,7 +2,12 @@ name: Daily edition
 
 on:
   schedule:
-    - cron: "23 4 * * *" # 05:23 in Zurich in winter, 06:23 in summer
+    # GitHub sometimes skips or delays scheduled runs, so there are several tries.
+    # The first one that runs builds the edition, the others then have nothing to do.
+    - cron: "11 3 * * *" # 04:11 in Zurich in winter, 05:11 in summer
+    - cron: "37 4 * * *"
+    - cron: "52 5 * * *"
+    - cron: "19 7 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -29,9 +34,10 @@ jobs:
           BEFORE: ${{ github.event.before }}
         run: |
           if [ -n "$BEFORE" ] && git diff --name-only "$BEFORE" HEAD 2>/dev/null | grep -qx sources.txt; then echo "sources=yes" >> "$GITHUB_OUTPUT"; fi
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ -f "site/data/$(date -u +%F).json" ]; then echo "done=yes" >> "$GITHUB_OUTPUT"; fi
       - name: Build today's edition
         # A push only redeploys the site, unless the source list changed or there is no edition yet.
-        if: github.event_name != 'push' || hashFiles('site/data/index.json') == '' || steps.changed.outputs.sources == 'yes'
+        if: (github.event_name != 'push' && steps.changed.outputs.done != 'yes') || hashFiles('site/data/index.json') == '' || steps.changed.outputs.sources == 'yes'
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           S2_API_KEY: ${{ secrets.S2_API_KEY }}
