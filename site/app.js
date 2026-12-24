@@ -133,7 +133,10 @@ async function route() {
   $("tools").hidden = tab !== "papers"; $("newsbox").hidden = tab === "papers" || tab === "jobs"; $("srcbox").hidden = tab === "archive"; $("jobbox").hidden = tab !== "jobs"; $("paperbox").hidden = tab === "news" || tab === "jobs"; // a past edition shows both
   document.querySelectorAll("nav a").forEach(a => a.hash === "#" + tab ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   try {
-    if (!index.length) index = await load("index");
+    if (!index.length) {
+      const all = await load("index"), due = all.filter(x => x.date <= now()); // tomorrow's edition may be ready early; it shows from midnight
+      index = due.length ? due : all;
+    }
     if (arch) { drawArchive(); scrollTo(0, 0); return }
     const d = index.some(x => x.date === h) ? h : index[0].date;
     if (edition?.date !== d) { edition = await load(d); const c = store.get("pick", {}); pick = c.date === d && picks()[c.id] ? c.id : 0 }

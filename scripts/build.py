@@ -55,6 +55,9 @@ SOURCES = read_sources((ROOT / "sources.txt").read_text())
 STATUS = {"news": [], "papers": [], "jobs": [], "theses": []}
 NOW = dt.datetime.now(dt.timezone.utc)
 TODAY = NOW.date()
+# The schedule is set for the evening before, since GitHub starts scheduled runs up to half a day late.
+# Whenever it starts, it builds the next morning's edition: from 16:00 UTC on, that is tomorrow's.
+EDITION = (NOW + dt.timedelta(hours=8)).date() if os.environ.get("GITHUB_EVENT_NAME") == "schedule" else TODAY
 ROBOT = re.compile(r"\brobot|humanoid|quadruped|\bgrasp|legged|manipulator|dexterous|sim-to-real|vision-language-action|\bVLA\b", re.I)
 VENUE = re.compile(r"\b(ICRA|IROS|CoRL|RSS|Humanoids|RoboSoft|RA-L|T-RO|TRO|IJRR|Science Robotics)\b(?:\s*'?(20\d\d))?")
 
@@ -125,7 +128,7 @@ def shorten(text, n):
 def history():
     news, papers = set(), set()
     for f in DATA.glob("20*.json"):
-        if f.stem == str(TODAY):
+        if f.stem == str(EDITION):
             continue
         ed = json.loads(f.read_text())
         recent = (TODAY - dt.date.fromisoformat(f.stem)).days <= 21
@@ -438,7 +441,7 @@ def collect_papers(seen):
     fresh = sorted(pools["huggingface"] + pools["arxiv"], key=lambda p: -p["score"])
     proven = sorted(pools["semanticscholar"], key=lambda p: -p["score"])
     # Alternate established and brand-new papers; which kind leads flips each day.
-    lanes = [proven, fresh] if TODAY.toordinal() % 2 else [fresh, proven]
+    lanes = [proven, fresh] if EDITION.toordinal() % 2 else [fresh, proven]
     out, used = [], set(seen)
     while any(lanes) and len(out) < CFG["papers_per_day"]:
         for lane in lanes:
@@ -526,7 +529,7 @@ def main():
         sys.exit("Every source failed; keeping yesterday's edition.")
     ai = summarise(news, papers)
     edition = {
-        "date": str(TODAY), "built": NOW.isoformat(timespec="minutes"), "ai": ai,
+        "date": str(EDITION), "built": NOW.isoformat(timespec="minutes"), "ai": ai,
         "news": [{"title": n["title"], "url": n["url"], "source": n["source"], "date": n["when"].date().isoformat(), "summary": n["summary"]} for n in news],
         "papers": [{"id": p.get("arxiv") or p.get("doi") or key(p["title"])[:60], "title": p["title"], "url": p["url"], "authors": p["authors"][:12],
                     "date": p["date"], "venue": p["venue"], "why": p["why"], "bullets": p["bullets"]} for p in papers]}
@@ -539,14 +542,14 @@ def main():
             if not s["ok"]:  # remember since when it has been failing
                 s["since"] = before.get(s["name"], {}).get("since") or str(TODAY)
     (DATA / "sources.json").write_text(json.dumps({"checked": str(TODAY), **STATUS}, ensure_ascii=False, indent=1))
-    (DATA / f"{TODAY}.json").write_text(json.dumps(edition, ensure_ascii=False, indent=1))
+    (DATA / f"{EDITION}.json").write_text(json.dumps(edition, ensure_ascii=False, indent=1))
     index = []
     for f in sorted(DATA.glob("20*.json"), reverse=True):
         ed = json.loads(f.read_text())
         index.append({"date": ed["date"], "news": [{k: n[k] for k in ("title", "url", "source")} for n in ed["news"]],
                       "papers": [{k: p[k] for k in ("id", "title", "url", "venue")} for p in ed["papers"][:1]]})
     (DATA / "index.json").write_text(json.dumps(index, ensure_ascii=False))
-    log(f"edition {TODAY}: {len(news)} news, {len(papers)} papers, ai={ai}")
+    log(f"edition {EDITION}: {len(news)} news, {len(papers)} papers, ai={ai}")
 
 
 if __name__ == "__main__":

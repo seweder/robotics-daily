@@ -2,7 +2,7 @@ name: Daily edition
 
 on:
   schedule:
-    - cron: "35 8 * * *" # 09:35 in Zurich in winter, 10:35 in summer
+    - cron: "7 17 * * *" # 18:07 in Zurich in winter. GitHub starts it up to half a day late, so the edition is ready by morning
   workflow_dispatch:
   push:
     branches: [main]
