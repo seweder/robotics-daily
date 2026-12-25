@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "news": [
   {
    "name": "IEEE Spectrum",
@@ -11,7 +11,7 @@
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 11
+   "recent": 8
   },
   {
    "name": "New Atlas",
@@ -22,9 +22,8 @@
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
-   "ok": false,
-   "why": "it sent a normal web page instead of its feed. This is often temporary",
-   "since": "2026-12-24"
+   "ok": true,
+   "recent": 3
   },
   {
    "name": "TechCrunch",
@@ -42,7 +41,7 @@
    "name": "Robohub",
    "url": "https://robohub.org/feed/",
    "ok": true,
-   "recent": 5
+   "recent": 4
   },
   {
    "name": "ScienceDaily",
@@ -268,7 +267,7 @@
    "name": "Waymo",
    "url": "https://boards.greenhouse.io/waymo",
    "ok": true,
-   "recent": 173
+   "recent": 172
   }
  ],
  "theses": [

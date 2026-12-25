@@ -1,0 +1,210 @@
+{
+ "date": "2026-12-26",
+ "built": "2026-12-25T21:55+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
+   "url": "https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-22",
+   "summary": "Kinodynamic planning, which ensures robot motions respect dynamics constraints, is often slow and inefficient. The research highlights ultrafast planning as an opportunity for safer, more accurate robot operation."
+  },
+  {
+   "title": "Where should a robot keep its eyes? A smarter way to place LiDAR sensors",
+   "url": "https://techxplore.com/news/2026-12-robot-eyes-smarter-lidar-sensors.html",
+   "source": "Tech Xplore",
+   "date": "2026-12-18",
+   "summary": "Large robots need multiple LiDAR sensors because one cannot see all around. The article examines smarter ways to decide where to place those sensors on a pavement-cleaning robot sharing space with people and obstacles."
+  },
+  {
+   "title": "From waste to walls: Growing buildings out of seaweed",
+   "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+   "source": "MIT News",
+   "date": "2026-12-17",
+   "summary": "MIT Media Lab researchers use robotic electrospinning to turn waste seaweed into ultralight building membranes, using far less material than standard films. The water-soluble membranes can be dissolved and reused, offering a low-energy circular construction model."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.37079",
+   "title": "Parallelizing Flows for One-Pass Action Generation",
+   "url": "https://arxiv.org/abs/2612.37079",
+   "authors": [
+    "Kangye Ji",
+    "Yanze Zou",
+    "Hanyun Cui",
+    "Zhijian Fang",
+    "Yuzhi Huang",
+    "Jingyan Jiang",
+    "Chenglei Wu",
+    "Yuan Meng",
+    "Zhi Wang"
+   ],
+   "date": "2026-12-22",
+   "venue": "arXiv",
+   "why": "94 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Flow-based robot policies denoise actions iteratively, which slows closed-loop response. Prior speedups cut computation and lose generality or action quality."
+    },
+    {
+     "label": "Idea",
+     "text": "OneFlow keeps a rolling pipeline of action chunks at staggered noise levels, denoising several timesteps in parallel within one forward pass."
+    },
+    {
+     "label": "Result",
+     "text": "Matches or beats multi-step performance with one pass; execution engine gives up to 30x speedup, 9.77 ms latency for GR00T N1.7 and 16.62 ms for Fast-WAM."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning engineers deploying flow-matching, vision-language-action, or world action policies who need low-latency control."
+    }
+   ]
+  },
+  {
+   "id": "2510.02252",
+   "title": "Retargeting Matters: General Motion Retargeting for Humanoid Motion Tracking",
+   "url": "https://arxiv.org/abs/2510.02252",
+   "authors": [
+    "João Pedro Araújo",
+    "Yanjie Ze",
+    "Pei Xu",
+    "Jia-Jun Wu",
+    "C. K. Liu"
+   ],
+   "date": "2025-10-02",
+   "venue": "ICRA",
+   "why": "328 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Retargeting human motion to humanoids leaves artifacts like foot sliding and self-penetration, forcing heavy reward tuning and domain randomization to fix."
+    },
+    {
+     "label": "Idea",
+     "text": "General Motion Retargeting (GMR) produces cleaner reference trajectories, and the study isolates retargeting quality by suppressing reward tuning."
+    },
+    {
+     "label": "Result",
+     "text": "Artifacts reduce policy robustness, especially on dynamic or long sequences. GMR beats open-source retargeters and nears a closed-source baseline in fidelity and success."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid researchers and engineers building motion tracking policies for teleoperation or hierarchical controllers."
+    }
+   ]
+  },
+  {
+   "id": "2612.34004",
+   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+   "url": "https://arxiv.org/abs/2612.34004",
+   "authors": [
+    "Heqing Yang",
+    "Yang Yi",
+    "Zitong Bai",
+    "Xuanyu Yin",
+    "Fengjiao Chen",
+    "Zhe Tang",
+    "Qi Lv",
+    "Minzhe Niu",
+    "Ziwen Wang",
+    "Xuezhi Cao",
+    "Linjiang Huang",
+    "Si Liu"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "39 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Existing embodied benchmarks rely on heavy task-specific fine-tuning, which can hide or harm generalization, and lack real-world work tasks."
+    },
+    {
+     "label": "Idea",
+     "text": "EmbodiGrade splits generalization into 10 controlled dimensions with few-shot, zero-shot, and in-context tracks across 568 lab and 50 real tasks."
+    },
+    {
+     "label": "Result",
+     "text": "New object positions and actions are hardest; background, camera, and embodiment shifts are handled well. IWDE, an open-loop metric, correlates above 0.90 with closed-loop rankings."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Researchers and benchmark designers evaluating vision-language-action and vision-language models for embodied generalization."
+    }
+   ]
+  },
+  {
+   "id": "10.1109/ICRA57385.2026.11695972",
+   "title": "GRAPE: Generalizing Robot Policy via Preference Alignment",
+   "url": "https://doi.org/10.1109/ICRA57385.2026.11695972",
+   "authors": [
+    "Zijian Zhang",
+    "Kai-Yuan Zheng",
+    "Zhaorun Chen",
+    "Joel Jang",
+    "Yi Li",
+    "Siwei Han",
+    "Chao-Qi Wang",
+    "Ming-Yu Ding",
+    "D. Fox",
+    "Hua-Xiu Yao"
+   ],
+   "date": "2026-06-01",
+   "venue": "ICRA",
+   "why": "149 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Vision-language-action models trained only by behavior cloning on expert successes generalize poorly and cannot target goals like safety or efficiency."
+    },
+    {
+     "label": "Idea",
+     "text": "GRAPE aligns policies on trajectories, learns implicit rewards from successes and failures, and uses vision-language-model keypoints with spatiotemporal constraints per task stage."
+    },
+    {
+     "label": "Result",
+     "text": "Success rises 51.79% in-domain and 58.20% on unseen tasks; collisions drop 37.44% and rollout length drops 11.15% under safety and efficiency objectives."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning teams wanting VLA policies that adapt to new tasks and customizable objectives without new expert demonstrations."
+    }
+   ]
+  },
+  {
+   "id": "2612.34071",
+   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.34071",
+   "authors": [
+    "Yongwei Chen",
+    "Zexin He",
+    "Zhi Hou",
+    "Xingang Pan"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "39 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Real-world robot trial and error is expensive, so robots get little experience. Simulated experience is often not faithful or photorealistic enough to transfer."
+    },
+    {
+     "label": "Idea",
+     "text": "CoSiT builds 3D scenes from images via a vision-language agent, simulates physics, and renders proxy videos photorealistically with a video diffusion renderer."
+    },
+    {
+     "label": "Result",
+     "text": "Beats four baselines on six rollout metrics; physics proxy cuts LPIPS by 10.4%. Using the simulation trial record cuts action segments 62.0% and active execution time 39.7%."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Manipulation researchers and engineers seeking cheap simulated experience that improves real-robot policy execution."
+    }
+   ]
+  }
+ ]
+}
