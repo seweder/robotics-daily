@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25",
+ "checked": "2026-12-26",
  "news": [
   {
    "name": "IEEE Spectrum",
@@ -17,25 +17,25 @@
    "name": "New Atlas",
    "url": "https://newatlas.com/robotics/index.rss",
    "ok": true,
-   "recent": 2
+   "recent": 1
   },
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
    "ok": true,
-   "recent": 3
+   "recent": 1
   },
   {
    "name": "TechCrunch",
    "url": "https://techcrunch.com/category/robotics/feed/",
    "ok": true,
-   "recent": 1
+   "recent": 0
   },
   {
    "name": "MIT News",
    "url": "https://news.mit.edu/topic/mitrobotics-rss.xml",
    "ok": true,
-   "recent": 1
+   "recent": 0
   },
   {
    "name": "Robohub",
@@ -60,13 +60,13 @@
   {
    "name": "ICRA",
    "ok": true,
-   "recent": 226,
+   "recent": 227,
    "why": "no papers found, check the full name"
   },
   {
    "name": "IROS",
    "ok": true,
-   "recent": 149,
+   "recent": 148,
    "why": "no papers found, check the full name"
   },
   {
@@ -90,7 +90,7 @@
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 206,
+   "recent": 205,
    "why": "no papers found, check the full name"
   },
   {
@@ -120,13 +120,13 @@
   {
    "name": "HRI",
    "ok": true,
-   "recent": 25,
+   "recent": 26,
    "why": "no papers found, check the full name"
   },
   {
    "name": "Journal of Field Robotics",
    "ok": true,
-   "recent": 2,
+   "recent": 3,
    "why": "no papers found, check the full name"
   },
   {

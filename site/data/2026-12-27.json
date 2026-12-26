@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-27",
+ "built": "2026-12-26T20:46+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "RoboSense to unveil 3D spatial perception camera for robot learning at CES 2027",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/robosense-to-unveil-3d-spatial-perception-camera-for-robot-learning-at-ces-2027/109329/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "RoboSense will unveil a next-generation Space Camera at CES 2027 for collecting spatial data used in robot learning and perceiving objects and people during physical tasks. It marks the lidar maker's expansion into robotics cameras."
+  },
+  {
+   "title": "Japan’s OPTOWL to demonstrate flat optics for robotic vision and automotive sensing at CES 2027",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/japans-optowl-to-demonstrate-flat-optics-for-robotic-vision-and-automotive-sensing-at-ces-2027/109328/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "OPTOWL will show two metasurface optics applications at CES 2027: a compact driver-monitoring camera and a component for 3D sensing in robotic picking. Thin optics could replace lens and reflector assemblies, saving sensor space."
+  },
+  {
+   "title": "Humanoid Robots Take a Step Back From Legs",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "source": "IEEE Spectrum",
+   "date": "2026-12-24",
+   "summary": "Some robotics firms are choosing wheeled bases over legs for humanoid upper bodies, citing cost, battery life, complexity and fall risk. Walden Robotics plans to scale its wheeled Walden 1 in 2027, betting wheels suit factories and warehouses."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2512.15692",
+   "title": "mimic-video: Video-Action Models for Generalizable Robot Control Beyond VLAs",
+   "url": "https://arxiv.org/abs/2512.15692",
+   "authors": [
+    "Jonas Pai",
+    "Liam Achenbach",
+    "Oliver Sanchez",
+    "Stefanos Charalambous",
+    "Victoriano Montesinos",
+    "Benedek Forrai",
+    "Oier Mees",
+    "Elvis Nava"
+   ],
+   "date": "2025-12-17",
+   "venue": "RSS",
+   "why": "242 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Vision-language-action models learn semantics from static web data but must infer physics and timing from robot trajectories, so they need large amounts of expert data."
+    },
+    {
+     "label": "Idea",
+     "text": "Pair a pretrained video model with a flow-matching action decoder that reads its latent plans and outputs low-level robot actions, like an inverse dynamics model."
+    },
+    {
+     "label": "Result",
+     "text": "Reports state-of-the-art simulated and real manipulation performance, with 10x better sample efficiency and 2x faster convergence than standard vision-language-action models."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers and engineers who want policies that generalize with less expert demonstration data."
+    }
+   ]
+  },
+  {
+   "id": "2612.29342",
+   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+   "url": "https://arxiv.org/abs/2612.29342",
+   "authors": [
+    "Hao Chen",
+    "Guodong Lv",
+    "Kewei Zhang",
+    "Wenbo Huang",
+    "Yintianrun Zhang",
+    "Daquan Zhou"
+   ],
+   "date": "2026-12-17",
+   "venue": "arXiv",
+   "why": "35 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "World-action models are fast and task-specific but rely on huge pretrained backbones, causing latency too high for high-frequency closed-loop control on consumer GPUs."
+    },
+    {
+     "label": "Idea",
+     "text": "Train a small latent flow-matching world-action model from scratch on frozen compact visual features, using rolling near and far horizon plans and a language-blind inverse dynamics model."
+    },
+    {
+     "label": "Result",
+     "text": "Reaches 78.7% average on RoboTwin 2.0 C2R, 80.7% on LIBERO paraphrasing, 97.1% on LIBERO-Para, and 66.4% on MIKASA-Robo-VLA; a 0.63B variant runs at 15-30 Hz on one RTX 4090."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robotics engineers deploying real-time manipulation on modest hardware, and researchers studying efficient world models."
+    }
+   ]
+  },
+  {
+   "id": "2509.26633",
+   "title": "OmniRetarget: Interaction-Preserving Data Generation for Humanoid Whole-Body Loco-Manipulation and Scene Interaction",
+   "url": "https://arxiv.org/abs/2509.26633",
+   "authors": [
+    "Lu-Jie Yang",
+    "Xiao-Yu Huang",
+    "Zhen Wu",
+    "Angjoo Kanazawa",
+    "Pieter Abbeel",
+    "Carmelo Sferrazza",
+    "C. K. Liu",
+    "Rocky Duan",
+    "Guan-Ya Shi"
+   ],
+   "date": "2025-09-30",
+   "venue": "ICRA",
+   "why": "283 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Retargeting human motion to humanoids often causes foot-skating and penetration and ignores human-object and human-environment interactions needed for loco-manipulation."
+    },
+    {
+     "label": "Idea",
+     "text": "Use an interaction mesh that preserves spatial and contact relationships among agent, terrain, and objects, minimizing Laplacian deformation between human and robot meshes under kinematic constraints."
+    },
+    {
+     "label": "Result",
+     "text": "Generates over 8 hours of trajectories with better kinematic constraint satisfaction and contact preservation than baselines, enabling 30-second parkour and loco-manipulation on a Unitree G1 with only 5 reward terms."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid robotics teams that train reinforcement learning policies from human demonstrations for whole-body skills and scene interaction."
+    }
+   ]
+  },
+  {
+   "id": "2612.37032",
+   "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+   "url": "https://arxiv.org/abs/2612.37032",
+   "authors": [
+    "Yifan Yang",
+    "Yanlin Jin",
+    "Bowen Yang",
+    "Yunliang Wang",
+    "Zishuo Li",
+    "Zhaowen Zhou",
+    "Changtao Miao",
+    "Zhao Zhang",
+    "Qun Zhang",
+    "Yingtian Xu",
+    "Bo Zhang",
+    "Zhe Li"
+   ],
+   "date": "2026-12-22",
+   "venue": "arXiv",
+   "why": "34 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robots learning dexterous manipulation from egocentric human video lack supervision for hand-object approach, contact onset, and tactile changes during contact."
+    },
+    {
+     "label": "Idea",
+     "text": "Define a shared hand-mesh interface for pose, surface interaction field, contact, and relative tactile response, and train FeelFormer to predict these from four RGB frames and camera intrinsics."
+    },
+    {
+     "label": "Result",
+     "text": "Reduces aligned joint error by 2.0 mm on real gloved video and raises response cIoU by 9.0 percentage points on edited bare-hand video; improves response vIoU over tactile specialists."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Researchers in imitation learning and tactile sensing who want scalable supervision from egocentric video, plus users of the released datasets and annotations."
+    }
+   ]
+  },
+  {
+   "id": "2506.15799",
+   "title": "Steering Your Diffusion Policy with Latent Space Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2506.15799",
+   "authors": [
+    "Andrew J. Wagenmaker",
+    "Mitsuhiko Nakamoto",
+    "Yun-Chu Zhang",
+    "Seohong Park",
+    "Waleed Yagoub",
+    "Anusha Nagabandi",
+    "Abhishek Gupta",
+    "S. Levine"
+   ],
+   "date": "2025-06-18",
+   "venue": "CoRL",
+   "why": "342 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Behavior-cloning policies often need more human demonstrations to improve in new settings, while standard reinforcement learning needs too many samples for real-world use."
+    },
+    {
+     "label": "Idea",
+     "text": "Run reinforcement learning over the latent-noise space of a diffusion policy, treating the base policy as a black box and never changing its weights."
+    },
+    {
+     "label": "Result",
+     "text": "Demonstrates high sample efficiency and effective autonomous policy improvement in simulation, real-world robot tasks, and adaptation of pretrained generalist policies."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning practitioners who want to improve existing demonstration-trained policies online without collecting new demonstrations or finetuning weights."
+    }
+   ]
+  }
+ ]
+}
