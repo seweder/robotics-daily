@@ -1,23 +1,23 @@
 {
- "checked": "2026-12-26",
+ "checked": "2026-12-27",
  "news": [
   {
    "name": "IEEE Spectrum",
    "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
    "ok": true,
-   "recent": 4
+   "recent": 3
   },
   {
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 8
+   "recent": 4
   },
   {
    "name": "New Atlas",
    "url": "https://newatlas.com/robotics/index.rss",
    "ok": true,
-   "recent": 1
+   "recent": 0
   },
   {
    "name": "Humanoid Robotics Technology",
@@ -41,7 +41,7 @@
    "name": "Robohub",
    "url": "https://robohub.org/feed/",
    "ok": true,
-   "recent": 4
+   "recent": 3
   },
   {
    "name": "ScienceDaily",

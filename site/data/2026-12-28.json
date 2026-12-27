@@ -1,0 +1,226 @@
+{
+ "date": "2026-12-28",
+ "built": "2026-12-27T21:23+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "NEURA Robotics Unveils NEURA Gym Stuttgart for Physical AI Robot Training",
+   "url": "https://humanoidroboticstechnology.com/news/neura-robotics-unveils-neura-gym-stuttgart-for-physical-ai-robot-training/",
+   "source": "Humanoid Robotics Technology",
+   "date": "2026-12-19",
+   "summary": "NEURA Robotics announced NEURA Gym Stuttgart, a 6,800 square meter robot training center opening spring 2027 on the Bosch Power Tools Campus. It is the largest planned NEURA Gym, part of a network of over 30 sites for Physical AI training."
+  },
+  {
+   "title": "Lights-out manufacturing: Are factories digitally ready for fully autonomous operations?",
+   "url": "https://roboticsandautomationnews.com/2026/12/23/lights-out-manufacturing-are-factories-digitally-ready-for-fully-autonomous-operations/109369/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-23",
+   "summary": "A commentary argues lights-out manufacturing is becoming viable, but requires connected systems, autonomous decision-making and trusted data. UK manufacturers face rising raw material costs and higher customer expectations."
+  },
+  {
+   "title": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
+   "url": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
+   "source": "Robohub",
+   "date": "2026-12-21",
+   "summary": "A UK-RAS podcast episode features Professor Shan Luo of King's College London discussing his research career in tactile sensing and robot perception. He offers early-career advice on funding, rejection, imposter syndrome and seeking feedback."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.38306",
+   "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+   "url": "https://arxiv.org/abs/2612.38306",
+   "authors": [
+    "Guangyang Wu",
+    "Zhibin Qin",
+    "Wenting Luan",
+    "Xiufeng Song",
+    "Wenzhen Li",
+    "Xinchao Wang",
+    "Yongbin Zheng",
+    "Xiaohong Liu"
+   ],
+   "date": "2026-12-23",
+   "venue": "arXiv",
+   "why": "31 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robot-use agents learn by trial and error on the robot, with no undo, and largely relearn each task."
+    },
+    {
+     "label": "Idea",
+     "text": "The agent grows a persistent world model, rehearses programs in it, and runs only steps it certifies as safe."
+    },
+    {
+     "label": "Result",
+     "text": "90.6% success on RoboTwin 2.0 versus 85.0% baseline, 37% less time; 8 of 12 real trials versus 5."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Developers of language-model agents controlling robots without robot-specific training data."
+    }
+   ]
+  },
+  {
+   "id": "2502.01143",
+   "title": "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills",
+   "url": "https://arxiv.org/abs/2502.01143",
+   "authors": [
+    "Tairan He",
+    "Jia-Wei Gao",
+    "Wenli Xiao",
+    "Yuan-Hang Zhang",
+    "Zi Wang",
+    "Jia-Shun Wang",
+    "Zheng-Yi Luo",
+    "Guan-Qi He",
+    "Nikhil Sobanbabu",
+    "Chao-Yi Pan",
+    "Ze-Ji Yi",
+    "Guan-Nan Qu"
+   ],
+   "date": "2025-02-03",
+   "venue": "RSS",
+   "why": "410 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Simulation-to-real dynamics mismatch makes humanoid policies either laboriously tuned or too conservative to be agile."
+    },
+    {
+     "label": "Idea",
+     "text": "Pre-train motion tracking in simulation, then learn a residual action model from real data and fine-tune with it in simulation."
+    },
+    {
+     "label": "Result",
+     "text": "Lower tracking error than system identification, domain randomization, and delta dynamics baselines across three transfer scenarios, including a Unitree G1."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid researchers and engineers transferring agile whole-body skills from simulation to hardware."
+    }
+   ]
+  },
+  {
+   "id": "2612.37522",
+   "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+   "url": "https://arxiv.org/abs/2612.37522",
+   "authors": [
+    "Douyu Wu",
+    "Yinghua Hong",
+    "Gengxiong Zhuang",
+    "Zhixu Yue",
+    "Zhiyuan Zhu",
+    "Hong-Wei Ding",
+    "Ji Wu",
+    "Xirui Li",
+    "Shu Han",
+    "Fengyuan Yang",
+    "Jinli Liao",
+    "Luying Huang"
+   ],
+   "date": "2026-12-22",
+   "venue": "arXiv",
+   "why": "29 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Mobile manipulation surveys study embodiments or methods in isolation, not how systems actually coordinate body and hands."
+    },
+    {
+     "label": "Idea",
+     "text": "Separate coordination functions (Planning, Acting, Controlling) from the modules performing them, and compare across wheeled, legged, and hybrid robots."
+    },
+    {
+     "label": "Result",
+     "text": "A survey, no quantitative results; it analyzes when coordination is needed, its gains, and open reliability challenges."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robotics researchers and system designers deciding how to split coordination across planners, policies, and controllers."
+    }
+   ]
+  },
+  {
+   "id": "2508.07917",
+   "title": "MolmoAct: Action Reasoning Models that can Reason in Space",
+   "url": "https://arxiv.org/abs/2508.07917",
+   "authors": [
+    "Jason Lee",
+    "Jiafei Duan",
+    "Haoquan Fang",
+    "Yu-Quan Deng",
+    "Shuo Liu",
+    "Bo-Yang Li",
+    "Bohan Fang",
+    "Jie-Yu Zhang",
+    "Yi-Ru Wang",
+    "Sang-Ho Lee",
+    "Winson Han",
+    "Wilbert Pumacay"
+   ],
+   "date": "2025-08-11",
+   "venue": "ICRA",
+   "why": "298 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Most robot foundation models map perception and instructions directly to control, limiting adaptability and explainability."
+    },
+    {
+     "label": "Idea",
+     "text": "A three-stage pipeline: depth perception tokens, 2D spatial plans, then fine-grained actions, making behavior steerable."
+    },
+    {
+     "label": "Result",
+     "text": "70.5% zero-shot on SimplerEnv Visual Matching, 86.6% on LIBERO, plus 10% and 22.7% real-world fine-tuning gains over pi0-FAST."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers wanting an open blueprint and dataset for spatially reasoning action models."
+    }
+   ]
+  },
+  {
+   "id": "2612.33998",
+   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+   "url": "https://arxiv.org/abs/2612.33998",
+   "authors": [
+    "Runyang Xia",
+    "Ziyi Zhang",
+    "Zihan Zhang",
+    "Linan Yue",
+    "Huirui Xu",
+    "Can Xie",
+    "Yizhi Wang",
+    "Yichen Xiao",
+    "Weibo Gao",
+    "Qisheng Su",
+    "Dongnan Gui",
+    "Zubin Zheng"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "27 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Reliable physical operation depends on runtime systems around models, but these are fragmented and rarely studied as architecture."
+    },
+    {
+     "label": "Idea",
+     "text": "Treat the embodied agent harness as a research object, analyzing grounding, continuity, and experience gaps in a closed-loop framework."
+    },
+    {
+     "label": "Result",
+     "text": "A conceptual framework and metric synthesis, no experiments; it notes benchmarks struggle to separate model from harness contributions."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Engineers deploying generalist robots long-term, and researchers studying system-level reliability and safety."
+    }
+   ]
+  }
+ ]
+}
