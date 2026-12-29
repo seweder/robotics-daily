@@ -1,10 +1,10 @@
 {
-"date": "2026-12-27",
+"date": "2026-12-29",
 "status": [
 {
 "name": "ICRA",
 "ok": true,
-"recent": 227,
+"recent": 226,
 "why": "no papers found, check the full name"
 },
 {
@@ -16,7 +16,7 @@
 {
 "name": "RSS",
 "ok": true,
-"recent": 149,
+"recent": 150,
 "why": "no papers found, check the full name"
 },
 {
@@ -28,13 +28,13 @@
 {
 "name": "T-RO",
 "ok": true,
-"recent": 108,
+"recent": 107,
 "why": "no papers found, check the full name"
 },
 {
 "name": "RA-L",
 "ok": true,
-"recent": 205,
+"recent": 206,
 "why": "no papers found, check the full name"
 },
 {
@@ -94,7 +94,7 @@
 ],
 "date": "2025-02-27",
 "venue": "RSS",
-"score": 73.77005988023953,
+"score": 73.54985074626865,
 "why": "1621 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -119,7 +119,7 @@
 ],
 "date": "2026-01-29",
 "venue": "RSS",
-"score": 62.63132530120481,
+"score": 62.2562874251497,
 "why": "684 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -141,14 +141,14 @@
 ],
 "date": "2025-01-16",
 "venue": "RSS",
-"score": 46.15661971830986,
-"why": "1078 citations, among the most cited recent papers at the main robotics venues"
+"score": 46.06966292134831,
+"why": "1079 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "SpatialVLA: Exploring Spatial Representations for Visual-Language-Action Model",
-"abstract": "In this paper, we claim that spatial understanding is the keypoint in robot manipulation, and propose SpatialVLA to explore effective spatial representations for the robot foundation model. Specifically, we introduce Ego3D Position Encoding to inject 3D information into the input observations of the visual-language-action model, and propose Adaptive Action Grids to represent spatial robot movement actions with adaptive discretized action grids, facilitating learning generalizable and transferrable spatial action knowledge for cross-robot control. SpatialVLA is first pre-trained on top of a vision-language model with 1.1 Million real-world robot episodes, to learn a generalist manipulation policy across multiple robot environments and tasks. After pre-training, SpatialVLA is directly applied to perform numerous tasks in a zero-shot manner. The superior results in both simulation and real-world robots demonstrate its advantage of inferring complex robot motion trajectories and its strong in-domain multi-task generalization ability. We further show the proposed Adaptive Action Grids offer a new and effective way to fine-tune the pre-trained SpatialVLA model for new simulation and real-world setups, where the pre-learned action grids are re-discretized to capture robot-specific spatial action movements of new setups. The superior results from extensive evaluations demonstrate the exceptional in-distribution generalization and out-of-distribution adaptation capability, highlighting the crucial benefit of the proposed spatial-aware representations for generalist robot policy learning. All the details and codes will be open-sourced.",
+"abstract": "and real-world setups, where the pre-learned action grids are re-discretized to capture robot-specific spatial action movements of new setups.The superior results from extensive evaluations demonstrate the exceptional in-distribution generalization and out-of-distribution adaptation capability, highlighting the crucial benefit of the proposed spatial-aware representations for generalist robot policy learning.All the details and codes are opensourced.",
 "arxiv": "2501.15830",
-"doi": "10.48550/arXiv.2501.15830",
+"doi": "10.15607/rss.2025.xxi.011",
 "link": "https://www.semanticscholar.org/paper/10301766e5686bda76722ef2af1362213b934cc0",
 "authors": [
 "De-Lin Qu",
@@ -156,17 +156,17 @@
 "Qi-Zhi Chen",
 "Yuan-Qi Yao",
 "Xin-Yi Ye",
-"Yani Ding",
-"Zhi-Gang Wang",
 "Jia-Yuan Gu",
+"Zhi-Gang Wang",
+"Yan-Fang Ding",
 "Bin Zhao",
 "Dong Wang",
 "Xue-Long Li"
 ],
 "date": "2025-01-27",
 "venue": "RSS",
-"score": 35.83633762517883,
-"why": "824 citations, among the most cited recent papers at the main robotics venues"
+"score": 35.7774607703281,
+"why": "825 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "SONIC: Supersizing Motion Tracking for Natural Humanoid Whole-Body Control",
@@ -206,7 +206,7 @@
 ],
 "date": "2025-11-11",
 "venue": "Science Robotics",
-"score": 35.429683698296834,
+"score": 35.25811138014528,
 "why": "479 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -226,7 +226,7 @@
 ],
 "date": "2025-08-11",
 "venue": "Science Robotics",
-"score": 33.119681908548706,
+"score": 32.98851485148515,
 "why": "548 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -291,7 +291,7 @@
 ],
 "date": "2025-03-09",
 "venue": "IROS",
-"score": 31.508814589665654,
+"score": 31.41333333333333,
 "why": "682 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -310,7 +310,7 @@
 ],
 "date": "2025-04-03",
 "venue": "RSS",
-"score": 24.30078988941548,
+"score": 24.224251968503935,
 "why": "506 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -328,7 +328,7 @@
 ],
 "date": "2025-10-02",
 "venue": "ICRA",
-"score": 22.24390243902439,
+"score": 22.14569536423841,
 "why": "330 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -351,7 +351,7 @@
 ],
 "date": "2026-06-01",
 "venue": "ICRA",
-"score": 21.672727272727272,
+"score": 21.467298578199053,
 "why": "149 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -372,7 +372,7 @@
 ],
 "date": "2025-12-17",
 "venue": "RSS",
-"score": 19.618133333333333,
+"score": 19.514058355437665,
 "why": "242 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -394,7 +394,7 @@
 ],
 "date": "2025-09-30",
 "venue": "ICRA",
-"score": 18.9916114790287,
+"score": 18.908131868131868,
 "why": "283 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -415,8 +415,25 @@
 ],
 "date": "2025-06-18",
 "venue": "CoRL",
-"score": 18.665709156193895,
+"score": 18.59892665474061,
 "why": "342 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Unified Video Action Model",
+"abstract": "A unified video and action model holds significant promise for robotics, where videos provide rich scene information for action prediction, and actions provide dynamics information for video prediction. However, effectively combining video generation and action prediction remains challenging, and current video generation-based methods struggle to match the performance of direct policy learning in action accuracy and inference speed. To bridge this gap, we introduce the Unified Video Action model (UVA), which jointly optimizes video and action predictions to achieve both high accuracy and efficient action inference. The key lies in learning a joint video-action latent representation and decoupling video-action decoding. The joint latent representation bridges the visual and action domains, effectively modeling the relationship between video and action sequences. Meanwhile, the decoupled decoding, powered by two lightweight diffusion heads, enables high-speed action inference by bypassing video generation during inference. Such a unified framework further enables versatile functionality through masked input training. By selectively masking actions or videos, a single model can tackle diverse tasks beyond policy learning, such as forward and inverse dynamics modeling and video generation. Via an extensive set of experiments, we demonstrate that UVA can serve as a general-purpose solution for a wide range of robotics tasks, such as policy learning, forward/inverse dynamics and video observation prediction, without compromising performance compared to methods tailored for specific applications. Results are best viewed on https://unified-video-action-model.github.io/.",
+"arxiv": "2503.00200",
+"doi": "10.48550/arXiv.2503.00200",
+"link": "https://www.semanticscholar.org/paper/8b0ca97a94de3b2f411e0a7ad014ef6d59e1a4a0",
+"authors": [
+"Shuang Li",
+"Yi-Huai Gao",
+"Dorsa Sadigh",
+"Shu-Ran Song"
+],
+"date": "2025-02-28",
+"venue": "RSS",
+"score": 17.99461883408072,
+"why": "396 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ASAP: Aligning Simulation and Real-World Physics for Learning Agile Humanoid Whole-Body Skills",
@@ -446,7 +463,7 @@
 ],
 "date": "2025-02-03",
 "venue": "RSS",
-"score": 18.01156069364162,
+"score": 17.95965417867435,
 "why": "410 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -478,25 +495,8 @@
 ],
 "date": "2025-08-11",
 "venue": "ICRA",
-"score": 18.010337972166997,
+"score": 17.9390099009901,
 "why": "298 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Unified Video Action Model",
-"abstract": "A unified video and action model holds significant promise for robotics, where videos provide rich scene information for action prediction, and actions provide dynamics information for video prediction. However, effectively combining video generation and action prediction remains challenging, and current video generation-based methods struggle to match the performance of direct policy learning in action accuracy and inference speed. To bridge this gap, we introduce the Unified Video Action model (UVA), which jointly optimizes video and action predictions to achieve both high accuracy and efficient action inference. The key lies in learning a joint video-action latent representation and decoupling video-action decoding. The joint latent representation bridges the visual and action domains, effectively modeling the relationship between video and action sequences. Meanwhile, the decoupled decoding, powered by two lightweight diffusion heads, enables high-speed action inference by bypassing video generation during inference. Such a unified framework further enables versatile functionality through masked input training. By selectively masking actions or videos, a single model can tackle diverse tasks beyond policy learning, such as forward and inverse dynamics modeling and video generation. Via an extensive set of experiments, we demonstrate that UVA can serve as a general-purpose solution for a wide range of robotics tasks, such as policy learning, forward/inverse dynamics and video observation prediction, without compromising performance compared to methods tailored for specific applications. Results are best viewed on https://unified-video-action-model.github.io/.",
-"arxiv": "2503.00200",
-"doi": "10.48550/arXiv.2503.00200",
-"link": "https://www.semanticscholar.org/paper/8b0ca97a94de3b2f411e0a7ad014ef6d59e1a4a0",
-"authors": [
-"Shuang Li",
-"Yi-Huai Gao",
-"Dorsa Sadigh",
-"Shu-Ran Song"
-],
-"date": "2025-02-28",
-"venue": "RSS",
-"score": 18.002998500749623,
-"why": "395 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
@@ -548,7 +548,7 @@
 ],
 "date": "2026-04-08",
 "venue": "RSS",
-"score": 17.107224334600758,
+"score": 16.978113207547167,
 "why": "148 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -589,7 +589,7 @@
 ],
 "date": "2025-05-19",
 "venue": "CoRL",
-"score": 16.209880749574104,
+"score": 16.15483870967742,
 "why": "313 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -610,7 +610,7 @@
 ],
 "date": "2025-03-04",
 "venue": "RSS",
-"score": 16.13996983408748,
+"score": 16.091428571428573,
 "why": "352 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -630,7 +630,7 @@
 ],
 "date": "2025-05-05",
 "venue": "CoRL",
-"score": 15.832279534109816,
+"score": 15.77976782752902,
 "why": "313 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -660,7 +660,7 @@
 ],
 "date": "2026-03-02",
 "venue": "RSS",
-"score": 15.605333333333334,
+"score": 15.501986754966888,
 "why": "154 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -681,7 +681,7 @@
 ],
 "date": "2026-04-10",
 "venue": "RSS",
-"score": 15.258237547892719,
+"score": 15.142205323193915,
 "why": "131 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -702,7 +702,7 @@
 ],
 "date": "2025-05-24",
 "venue": "IROS",
-"score": 14.312027491408934,
+"score": 14.263013698630136,
 "why": "274 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -730,7 +730,7 @@
 ],
 "date": "2025-07-16",
 "venue": "IROS",
-"score": 14.021928166351605,
+"score": 13.969114877589455,
 "why": "244 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -749,7 +749,7 @@
 ],
 "date": "2025-02-09",
 "venue": "CoRL",
-"score": 13.648979591836733,
+"score": 13.609302325581396,
 "why": "308 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -768,7 +768,7 @@
 ],
 "date": "2025-06-17",
 "venue": "IROS",
-"score": 12.857347670250897,
+"score": 12.811428571428571,
 "why": "236 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -790,7 +790,7 @@
 ],
 "date": "2025-11-04",
 "venue": "ICRA",
-"score": 12.581818181818182,
+"score": 12.521904761904763,
 "why": "173 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -808,7 +808,7 @@
 ],
 "date": "2025-03-19",
 "venue": "Nature Machine Intelligence",
-"score": 12.525925925925925,
+"score": 12.487384615384615,
 "why": "267 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -828,7 +828,7 @@
 ],
 "date": "2025-05-28",
 "venue": "CoRL",
-"score": 11.781314878892733,
+"score": 11.740689655172412,
 "why": "224 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -856,7 +856,7 @@
 ],
 "date": "2026-03-12",
 "venue": "RSS",
-"score": 11.740689655172412,
+"score": 11.660273972602738,
 "why": "112 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -883,7 +883,7 @@
 ],
 "date": "2025-05-15",
 "venue": "Science Robotics",
-"score": 11.419289340101521,
+"score": 11.380775716694773,
 "why": "222 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -917,7 +917,7 @@
 ],
 "date": "2025-05-21",
 "venue": "CoRL",
-"score": 11.276581196581196,
+"score": 11.2381601362862,
 "why": "217 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -936,7 +936,7 @@
 ],
 "date": "2025-02-08",
 "venue": "RSS",
-"score": 11.151091703056768,
+"score": 11.118722786647314,
 "why": "252 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -955,7 +955,7 @@
 ],
 "date": "2025-02-18",
 "venue": "RSS",
-"score": 11.13618906942393,
+"score": 11.103387334315169,
 "why": "248 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -978,7 +978,7 @@
 ],
 "date": "2025-11-30",
 "venue": "IROS",
-"score": 10.93469387755102,
+"score": 10.879187817258883,
 "why": "141 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1009,7 +1009,7 @@
 ],
 "date": "2026-04-30",
 "venue": "IJRR",
-"score": 10.721991701244812,
+"score": 10.633744855967077,
 "why": "85 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1034,7 +1034,7 @@
 ],
 "date": "2025-05-06",
 "venue": "CoRL",
-"score": 9.981333333333334,
+"score": 9.948172757475083,
 "why": "197 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1070,7 +1070,7 @@
 ],
 "date": "2026-02-12",
 "venue": "RSS",
-"score": 9.942138364779874,
+"score": 9.879999999999999,
 "why": "104 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1093,7 +1093,7 @@
 ],
 "date": "2025-05-06",
 "venue": "CoRL",
-"score": 9.778666666666666,
+"score": 9.746179401993354,
 "why": "193 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1123,7 +1123,7 @@
 ],
 "date": "2025-10-24",
 "venue": "ICRA",
-"score": 9.637296037296036,
+"score": 9.592575406032482,
 "why": "136 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1147,7 +1147,7 @@
 ],
 "date": "2025-11-12",
 "venue": "IROS",
-"score": 9.416585365853658,
+"score": 9.370873786407765,
 "why": "127 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1172,7 +1172,7 @@
 ],
 "date": "2026-02-17",
 "venue": "RSS",
-"score": 8.93546325878594,
+"score": 8.878730158730159,
 "why": "92 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1190,7 +1190,7 @@
 ],
 "date": "2026-07-01",
 "venue": "RA-L",
-"score": 8.831284916201117,
+"score": 8.733701657458562,
 "why": "52 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1205,7 +1205,7 @@
 ],
 "date": "2026-01-27",
 "venue": "RSS",
-"score": 8.646706586826348,
+"score": 8.595238095238095,
 "why": "95 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1250,8 +1250,8 @@
 ],
 "date": "2025-06-22",
 "venue": "CoRL",
-"score": 8.520795660036166,
-"why": "155 citations, among the most cited recent papers at the main robotics venues"
+"score": 8.544864864864865,
+"why": "156 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Phantom: Training Robots Without Robots Using Only Human Videos",
@@ -1266,7 +1266,7 @@
 ],
 "date": "2025-03-02",
 "venue": "CoRL",
-"score": 7.954285714285715,
+"score": 7.930434782608695,
 "why": "174 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1285,7 +1285,7 @@
 ],
 "date": "2025-02-24",
 "venue": "RSS",
-"score": 7.928464977645305,
+"score": 7.904903417533432,
 "why": "175 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1304,7 +1304,7 @@
 ],
 "date": "2025-05-06",
 "venue": "RSS",
-"score": 7.6000000000000005,
+"score": 7.574750830564783,
 "why": "150 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1324,7 +1324,7 @@
 ],
 "date": "2025-01-28",
 "venue": "ICRA",
-"score": 7.360458452722062,
+"score": 7.339428571428571,
 "why": "169 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1345,7 +1345,7 @@
 ],
 "date": "2025-06-21",
 "venue": "CoRL",
-"score": 7.298194945848376,
+"score": 7.271942446043165,
 "why": "133 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1367,7 +1367,7 @@
 ],
 "date": "2025-10-16",
 "venue": "Science Robotics",
-"score": 7.165217391304348,
+"score": 7.132574031890661,
 "why": "103 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1390,7 +1390,7 @@
 ],
 "date": "2026-03-09",
 "venue": "RSS",
-"score": 7.159044368600682,
+"score": 7.110508474576271,
 "why": "69 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1418,7 +1418,7 @@
 ],
 "date": "2025-03-17",
 "venue": "CoRL",
-"score": 7.015384615384615,
+"score": 6.993865030674846,
 "why": "150 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1441,7 +1441,7 @@
 ],
 "date": "2025-03-11",
 "venue": "RSS",
-"score": 6.858536585365853,
+"score": 6.837689969604863,
 "why": "148 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1460,7 +1460,7 @@
 ],
 "date": "2025-06-11",
 "venue": "Science Robotics",
-"score": 6.845390070921986,
+"score": 6.821201413427562,
 "why": "127 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1487,7 +1487,7 @@
 ],
 "date": "2025-12-18",
 "venue": "RSS",
-"score": 6.827807486631016,
+"score": 6.791489361702128,
 "why": "84 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1508,7 +1508,7 @@
 ],
 "date": "2025-12-09",
 "venue": "IROS",
-"score": 6.826109660574412,
+"score": 6.79064935064935,
 "why": "86 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1534,7 +1534,7 @@
 ],
 "date": "2025-09-17",
 "venue": "ICRA",
-"score": 6.784549356223176,
+"score": 6.7555555555555555,
 "why": "104 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1553,7 +1553,7 @@
 ],
 "date": "2025-08-12",
 "venue": "IROS",
-"score": 6.661354581673306,
+"score": 6.634920634920634,
 "why": "110 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1575,7 +1575,7 @@
 ],
 "date": "2026-02-10",
 "venue": "RSS",
-"score": 6.6499999999999995,
+"score": 6.608695652173912,
 "why": "70 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1595,8 +1595,51 @@
 ],
 "date": "2025-02-14",
 "venue": "RSS",
-"score": 6.517474302496328,
+"score": 6.498389458272327,
 "why": "146 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Safety-assured high-speed navigation for MAVs",
+"abstract": "Micro air vehicles (MAVs) capable of high-speed autonomous navigation in unknown environments have the potential to improve applications like search and rescue and disaster relief, where timely and safe navigation is critical. However, achieving autonomous, safe, and high-speed MAV navigation faces systematic challenges, necessitating reduced vehicle weight and size for high-speed maneuvering, strong sensing capability for detecting obstacles at a distance, and advanced planning and control algorithms maximizing flight speed while ensuring obstacle avoidance. Here, we present the safety-assured high-speed aerial robot (SUPER), a compact MAV with a 280-millimeter wheelbase and a thrust-to-weight ratio greater than 5.0, enabling agile flight in cluttered environments. SUPER uses a lightweight three-dimensional light detection and ranging (LIDAR) sensor for accurate, long-range obstacle detection. To ensure high-speed flight while maintaining safety, we introduced an efficient planning framework that directly plans trajectories using LIDAR point clouds. In each replanning cycle, two trajectories were generated: one in known free spaces to ensure safety and another in both known and unknown spaces to maximize speed. Compared with baseline methods, this framework reduced failure rates by 35.9 times while flying faster and with half the planning time. In real-world tests, SUPER achieved autonomous flights at speeds exceeding 20 meters per second, successfully avoiding thin obstacles and navigating narrow spaces. SUPER represents a milestone in autonomous MAV systems, bridging the gap from laboratory research to real-world applications.",
+"arxiv": null,
+"doi": "10.1126/scirobotics.ado6187",
+"link": "https://www.semanticscholar.org/paper/d98c501436bd362fa1b8df8563dc3142adf5dc0c",
+"authors": [
+"Yun-Fan Ren",
+"Fang-Cheng Zhu",
+"Guozheng Lu",
+"Yi-Xi Cai",
+"Long-Ji Yin",
+"Fan-Ze Kong",
+"Jia-Rong Lin",
+"Nan Chen",
+"Fu Zhang"
+],
+"date": "2025-01-29",
+"venue": "Science Robotics",
+"score": 6.3931330472103,
+"why": "147 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Emergence of Human to Robot Transfer in Vision-Language-Action Models",
+"abstract": "Vision-language-action (VLA) models can enable broad open world generalization, but require large and diverse datasets. It is appealing to consider whether some of this data can come from human videos, which cover diverse real-world situations and are easy to obtain. However, it is difficult to train VLAs with human videos alone, and establishing a mapping between humans and robots requires manual engineering and presents a major research challenge. Drawing inspiration from advances in large language models, where the ability to learn from diverse supervision emerges with scale, we ask whether a similar phenomenon holds for VLAs that incorporate human video data. We introduce a simple co-training recipe, and find that human-to-robot transfer emerges once the VLA is pre-trained on sufficient scenes, tasks, and embodiments. Our analysis suggests that this emergent capability arises because diverse pretraining produces embodiment-agnostic representations for human and robot data. We validate these findings through a series of experiments probing human to robot skill transfer and find that with sufficiently diverse robot pre-training our method can nearly double the performance on generalization settings seen only in human data.",
+"arxiv": "2512.22414",
+"doi": "10.48550/arXiv.2512.22414",
+"link": "https://www.semanticscholar.org/paper/b8e34568d1b631b37449085da7f825ad78c0949a",
+"authors": [
+"Simar Kareer",
+"Karl Pertsch",
+"James Darpinian",
+"Judy Hoffman",
+"Dan-Fei Xu",
+"S. Levine",
+"C. Finn",
+"Suraj Nair"
+],
+"date": "2025-12-27",
+"venue": "RSS",
+"score": 6.378201634877384,
+"why": "77 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "TacVLA: Contact-Aware Tactile Fusion for Robust Vision-Language-Action Manipulation",
@@ -1618,51 +1661,8 @@
 ],
 "date": "2026-03-13",
 "venue": "IROS",
-"score": 6.416608996539792,
+"score": 6.372508591065292,
 "why": "61 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Emergence of Human to Robot Transfer in Vision-Language-Action Models",
-"abstract": "Vision-language-action (VLA) models can enable broad open world generalization, but require large and diverse datasets. It is appealing to consider whether some of this data can come from human videos, which cover diverse real-world situations and are easy to obtain. However, it is difficult to train VLAs with human videos alone, and establishing a mapping between humans and robots requires manual engineering and presents a major research challenge. Drawing inspiration from advances in large language models, where the ability to learn from diverse supervision emerges with scale, we ask whether a similar phenomenon holds for VLAs that incorporate human video data. We introduce a simple co-training recipe, and find that human-to-robot transfer emerges once the VLA is pre-trained on sufficient scenes, tasks, and embodiments. Our analysis suggests that this emergent capability arises because diverse pretraining produces embodiment-agnostic representations for human and robot data. We validate these findings through a series of experiments probing human to robot skill transfer and find that with sufficiently diverse robot pre-training our method can nearly double the performance on generalization settings seen only in human data.",
-"arxiv": "2512.22414",
-"doi": "10.48550/arXiv.2512.22414",
-"link": "https://www.semanticscholar.org/paper/b8e34568d1b631b37449085da7f825ad78c0949a",
-"authors": [
-"Simar Kareer",
-"Karl Pertsch",
-"James Darpinian",
-"Judy Hoffman",
-"Dan-Fei Xu",
-"S. Levine",
-"C. Finn",
-"Suraj Nair"
-],
-"date": "2025-12-27",
-"venue": "RSS",
-"score": 6.413150684931507,
-"why": "77 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Safety-assured high-speed navigation for MAVs",
-"abstract": "Micro air vehicles (MAVs) capable of high-speed autonomous navigation in unknown environments have the potential to improve applications like search and rescue and disaster relief, where timely and safe navigation is critical. However, achieving autonomous, safe, and high-speed MAV navigation faces systematic challenges, necessitating reduced vehicle weight and size for high-speed maneuvering, strong sensing capability for detecting obstacles at a distance, and advanced planning and control algorithms maximizing flight speed while ensuring obstacle avoidance. Here, we present the safety-assured high-speed aerial robot (SUPER), a compact MAV with a 280-millimeter wheelbase and a thrust-to-weight ratio greater than 5.0, enabling agile flight in cluttered environments. SUPER uses a lightweight three-dimensional light detection and ranging (LIDAR) sensor for accurate, long-range obstacle detection. To ensure high-speed flight while maintaining safety, we introduced an efficient planning framework that directly plans trajectories using LIDAR point clouds. In each replanning cycle, two trajectories were generated: one in known free spaces to ensure safety and another in both known and unknown spaces to maximize speed. Compared with baseline methods, this framework reduced failure rates by 35.9 times while flying faster and with half the planning time. In real-world tests, SUPER achieved autonomous flights at speeds exceeding 20 meters per second, successfully avoiding thin obstacles and navigating narrow spaces. SUPER represents a milestone in autonomous MAV systems, bridging the gap from laboratory research to real-world applications.",
-"arxiv": null,
-"doi": "10.1126/scirobotics.ado6187",
-"link": "https://www.semanticscholar.org/paper/d98c501436bd362fa1b8df8563dc3142adf5dc0c",
-"authors": [
-"Yun-Fan Ren",
-"Fang-Cheng Zhu",
-"Guozheng Lu",
-"Yi-Xi Cai",
-"Long-Ji Yin",
-"Fan-Ze Kong",
-"Jia-Rong Lin",
-"Nan Chen",
-"Fu Zhang"
-],
-"date": "2025-01-29",
-"venue": "Science Robotics",
-"score": 6.411477761836442,
-"why": "147 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "VisuoTactile 6D Pose Estimation of an In-Hand Object using Vision and Tactile Sensor Data",
@@ -1681,7 +1681,7 @@
 ],
 "date": "2026-01-04",
 "venue": "RA-L",
-"score": 6.38655462184874,
+"score": 6.350974930362117,
 "why": "75 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1704,7 +1704,7 @@
 ],
 "date": "2025-09-17",
 "venue": "Science Robotics",
-"score": 6.327896995708154,
+"score": 6.300854700854701,
 "why": "97 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1724,7 +1724,7 @@
 ],
 "date": "2025-06-10",
 "venue": "CoRL",
-"score": 6.295221238938052,
+"score": 6.273015873015873,
 "why": "117 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1743,7 +1743,7 @@
 ],
 "date": "2025-09-23",
 "venue": "ICRA",
-"score": 6.278260869565218,
+"score": 6.251082251082251,
 "why": "95 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1761,7 +1761,7 @@
 ],
 "date": "2025-06-19",
 "venue": "RSS",
-"score": 6.123741007194244,
+"score": 6.101792114695341,
 "why": "112 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1796,7 +1796,7 @@
 ],
 "date": "2025-07-16",
 "venue": "Science Robotics",
-"score": 6.034026465028355,
+"score": 6.011299435028249,
 "why": "105 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1817,7 +1817,7 @@
 ],
 "date": "2025-05-16",
 "venue": "CoRL",
-"score": 5.976949152542373,
+"score": 5.956756756756757,
 "why": "116 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1838,7 +1838,7 @@
 ],
 "date": "2026-06-01",
 "venue": "ICRA",
-"score": 5.963636363636364,
+"score": 5.907109004739336,
 "why": "41 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1864,25 +1864,8 @@
 ],
 "date": "2025-08-27",
 "venue": "CoRL",
-"score": 5.86776180698152,
+"score": 5.8437627811860935,
 "why": "94 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning",
-"abstract": "Robotic manipulation remains one of the most difficult challenges in robotics, with approaches ranging from classical model-based control to modern imitation learning. Although these methods have enabled substantial progress, they often require extensive manual design, struggle with performance, and demand large-scale data collection. These limitations hinder their real-world deployment at scale, where reliability, speed, and robustness are essential. Reinforcement learning (RL) offers a powerful alternative by enabling robots to autonomously acquire complex manipulation skills through interaction. However, realizing the full potential of RL in the real world remains challenging because of issues of sample efficiency and safety. We present a human-in-the-loop, vision-based RL system that achieved strong performance on a wide range of dexterous manipulation tasks, including precise assembly, dynamic manipulation, and dual-arm coordination. These tasks reflect realistic industrial tolerances, with small but critical variations in initial object placements that demand sophisticated reactive control. Our method integrates demonstrations, human corrections, sample-efficient RL algorithms, and system-level design to directly learn RL policies in the real world. Within 1 to 2.5 hours of real-world training, our approach outperformed other baselines by improving task success by 2×, achieving near-perfect success rates, and executing 1.8× faster on average. Through extensive experiments and analysis, our results suggest that RL can learn a wide range of complex vision-based manipulation policies directly in the real world within practical training times. We hope that this work will inspire a new generation of learned robotic manipulation techniques, benefiting both industrial applications and research advancements.",
-"arxiv": null,
-"doi": "10.1126/scirobotics.ads5033",
-"link": "https://www.semanticscholar.org/paper/edd0dfa2d6db354539c4fac053890216abe5b7b7",
-"authors": [
-"Jian-Lan Luo",
-"Charles Xu",
-"Jeffrey Wu",
-"S. Levine"
-],
-"date": "2025-08-20",
-"venue": "Science Robotics",
-"score": 5.846153846153846,
-"why": "95 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "NavDP: Learning Sim-to-Real Navigation Diffusion Policy with Privileged Information Guidance",
@@ -1903,8 +1886,25 @@
 ],
 "date": "2025-05-13",
 "venue": "ICRA",
-"score": 5.844182124789207,
+"score": 5.82453781512605,
 "why": "114 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Precise and dexterous robotic manipulation via human-in-the-loop reinforcement learning",
+"abstract": "Robotic manipulation remains one of the most difficult challenges in robotics, with approaches ranging from classical model-based control to modern imitation learning. Although these methods have enabled substantial progress, they often require extensive manual design, struggle with performance, and demand large-scale data collection. These limitations hinder their real-world deployment at scale, where reliability, speed, and robustness are essential. Reinforcement learning (RL) offers a powerful alternative by enabling robots to autonomously acquire complex manipulation skills through interaction. However, realizing the full potential of RL in the real world remains challenging because of issues of sample efficiency and safety. We present a human-in-the-loop, vision-based RL system that achieved strong performance on a wide range of dexterous manipulation tasks, including precise assembly, dynamic manipulation, and dual-arm coordination. These tasks reflect realistic industrial tolerances, with small but critical variations in initial object placements that demand sophisticated reactive control. Our method integrates demonstrations, human corrections, sample-efficient RL algorithms, and system-level design to directly learn RL policies in the real world. Within 1 to 2.5 hours of real-world training, our approach outperformed other baselines by improving task success by 2×, achieving near-perfect success rates, and executing 1.8× faster on average. Through extensive experiments and analysis, our results suggest that RL can learn a wide range of complex vision-based manipulation policies directly in the real world within practical training times. We hope that this work will inspire a new generation of learned robotic manipulation techniques, benefiting both industrial applications and research advancements.",
+"arxiv": null,
+"doi": "10.1126/scirobotics.ads5033",
+"link": "https://www.semanticscholar.org/paper/edd0dfa2d6db354539c4fac053890216abe5b7b7",
+"authors": [
+"Jian-Lan Luo",
+"Charles Xu",
+"Jeffrey Wu",
+"S. Levine"
+],
+"date": "2025-08-20",
+"venue": "Science Robotics",
+"score": 5.82258064516129,
+"why": "95 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ManiFlow: A General Robot Manipulation Policy via Consistency Flow Training",
@@ -1927,7 +1927,7 @@
 ],
 "date": "2025-09-01",
 "venue": "CoRL",
-"score": 5.802489626556016,
+"score": 5.7785123966942145,
 "why": "92 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1944,7 +1944,7 @@
 ],
 "date": "2026-02-18",
 "venue": "RSS",
-"score": 5.748717948717949,
+"score": 5.712101910828025,
 "why": "59 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1962,7 +1962,7 @@
 ],
 "date": "2025-05-12",
 "venue": "RSS",
-"score": 5.68080808080808,
+"score": 5.661744966442953,
 "why": "111 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -1983,7 +1983,7 @@
 ],
 "date": "2026-01-15",
 "venue": "ICRA",
-"score": 5.623121387283237,
+"score": 5.590804597701149,
 "why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2008,7 +2008,7 @@
 ],
 "date": "2025-03-04",
 "venue": "IROS",
-"score": 5.5481146304675715,
+"score": 5.531428571428571,
 "why": "121 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2025,7 +2025,7 @@
 ],
 "date": "2025-09-23",
 "venue": "ICRA",
-"score": 5.485217391304348,
+"score": 5.461471861471861,
 "why": "83 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2042,7 +2042,7 @@
 ],
 "date": "2025-04-17",
 "venue": "CoRL",
-"score": 5.402261712439419,
+"score": 5.384863123993559,
 "why": "110 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2063,7 +2063,7 @@
 ],
 "date": "2026-02-20",
 "venue": "IJRR",
-"score": 5.393548387096774,
+"score": 5.358974358974359,
 "why": "55 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2084,7 +2084,7 @@
 ],
 "date": "2025-04-17",
 "venue": "RSS",
-"score": 5.353150242326333,
+"score": 5.335909822866344,
 "why": "109 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2103,7 +2103,7 @@
 ],
 "date": "2025-02-24",
 "venue": "RSS",
-"score": 5.346050670640834,
+"score": 5.330163447251114,
 "why": "118 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2119,7 +2119,7 @@
 ],
 "date": "2025-08-13",
 "venue": "ICRA",
-"score": 5.339720558882235,
+"score": 5.318489065606362,
 "why": "88 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2137,7 +2137,7 @@
 ],
 "date": "2025-03-10",
 "venue": "RA-L",
-"score": 5.321156773211568,
+"score": 5.305007587253414,
 "why": "115 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2154,7 +2154,7 @@
 ],
 "date": "2025-02-03",
 "venue": "RSS",
-"score": 5.315606936416185,
+"score": 5.30028818443804,
 "why": "121 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2175,8 +2175,29 @@
 ],
 "date": "2025-05-14",
 "venue": "CoRL",
-"score": 5.289189189189189,
+"score": 5.271380471380471,
 "why": "103 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "OmniVTLA: Vision-Tactile-Language-Action Models With Semantic-Aligned Tactile Sensing",
+"abstract": "Recent vision-language-action (VLA) models build upon vision-language foundation models, and have achieved promising results and exhibit the potential of task generalization in robot manipulation. However, due to the difficulty of acquiring tactile data, current VLA models significantly overlook the importance of tactile perception and fail in contact-rich tasks. To address this issue, this paper proposes OmniVTLA, a novel framework that models vision, tactile, and language for end-to-end contact-rich manipulation tasks. Specifically, we introduce ObjTac, a comprehensive tactile dataset comprising textual, visual, and tactile information for 56 objects across 10 categories. Leveraging its 135 K tri-modal samples, we train a semantically-aligned tactile vision transformer (SA-ViT) to ground tactile signals in visual and linguistic contexts. Through carefully controlled parameter-matched experiments, OmniVTLA presents a well-designed dual-encoder architecture for tactile perception. Real-world experiments demonstrate substantial improvements over widely-used VLA baselines for two tasks. OmniVTLA achieving 96.9% success rates with grippers, (21.9% higher over baseline) and 100% success rates with dexterous hands (6.2% higher over baseline) on pick-and-place task and 83.3% success rates, (33.3% higher over baseline) on peg-insertion task. Besides, OmniVTLA significantly reduces task completion time and generates smoother trajectories through tactile sensing compared to existing VLA.",
+"arxiv": "2508.08706",
+"doi": "10.1109/LRA.2026.3710060",
+"link": "https://www.semanticscholar.org/paper/976dc1ec90805575ce224ffb5096a0ac97da42af",
+"authors": [
+"Zheng-Xue Cheng",
+"Yi-Qian Zhang",
+"Anni Tang",
+"Ke-Yu Wang",
+"Wen-Kang Zhang",
+"Hao-Yu Li",
+"Heng-Di Zhang",
+"Li Song"
+],
+"date": "2025-08-12",
+"venue": "RA-L",
+"score": 5.247619047619047,
+"why": "87 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Steerable Vision-Language-Action Policies for Embodied Reasoning and Hierarchical Control",
@@ -2197,29 +2218,8 @@
 ],
 "date": "2026-02-13",
 "venue": "RSS",
-"score": 5.274447949526814,
+"score": 5.241379310344827,
 "why": "55 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "OmniVTLA: Vision-Tactile-Language-Action Models With Semantic-Aligned Tactile Sensing",
-"abstract": "Recent vision-language-action (VLA) models build upon vision-language foundation models, and have achieved promising results and exhibit the potential of task generalization in robot manipulation. However, due to the difficulty of acquiring tactile data, current VLA models significantly overlook the importance of tactile perception and fail in contact-rich tasks. To address this issue, this paper proposes OmniVTLA, a novel framework that models vision, tactile, and language for end-to-end contact-rich manipulation tasks. Specifically, we introduce ObjTac, a comprehensive tactile dataset comprising textual, visual, and tactile information for 56 objects across 10 categories. Leveraging its 135 K tri-modal samples, we train a semantically-aligned tactile vision transformer (SA-ViT) to ground tactile signals in visual and linguistic contexts. Through carefully controlled parameter-matched experiments, OmniVTLA presents a well-designed dual-encoder architecture for tactile perception. Real-world experiments demonstrate substantial improvements over widely-used VLA baselines for two tasks. OmniVTLA achieving 96.9% success rates with grippers, (21.9% higher over baseline) and 100% success rates with dexterous hands (6.2% higher over baseline) on pick-and-place task and 83.3% success rates, (33.3% higher over baseline) on peg-insertion task. Besides, OmniVTLA significantly reduces task completion time and generates smoother trajectories through tactile sensing compared to existing VLA.",
-"arxiv": "2508.08706",
-"doi": "10.1109/LRA.2026.3710060",
-"link": "https://www.semanticscholar.org/paper/976dc1ec90805575ce224ffb5096a0ac97da42af",
-"authors": [
-"Zheng-Xue Cheng",
-"Yi-Qian Zhang",
-"Anni Tang",
-"Ke-Yu Wang",
-"Wen-Kang Zhang",
-"Hao-Yu Li",
-"Heng-Di Zhang",
-"Li Song"
-],
-"date": "2025-08-12",
-"venue": "RA-L",
-"score": 5.268525896414342,
-"why": "87 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Sim-to-Real Reinforcement Learning for Vision-Based Dexterous Manipulation on Humanoids",
@@ -2236,7 +2236,7 @@
 ],
 "date": "2025-02-27",
 "venue": "CoRL",
-"score": 5.233532934131737,
+"score": 5.217910447761194,
 "why": "115 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2256,7 +2256,7 @@
 ],
 "date": "2025-10-09",
 "venue": "ICRA",
-"score": 5.203603603603603,
+"score": 5.180269058295964,
 "why": "76 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2278,8 +2278,26 @@
 ],
 "date": "2025-02-12",
 "venue": "RSS",
-"score": 5.163103953147877,
+"score": 5.148029197080292,
 "why": "116 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
+"abstract": "Scalable and reproducible policy evaluation has been a long-standing challenge in robot learning. Evaluations are critical to assess progress and build better policies, but evaluation in the real world, especially at a scale that would provide statistically reliable results, is costly in terms of human time and hard to obtain. Evaluation of increasingly generalist robot policies requires an increasingly diverse repertoire of evaluation environments, making the evaluation bottleneck even more pronounced. To make real-world evaluation of robotic policies more practical, we propose AutoEval, a system to autonomously evaluate generalist robot policies around the clock with minimal human intervention. Users interact with AutoEval by submitting evaluation jobs to the AutoEval queue, much like how software jobs are submitted with a cluster scheduling system, and AutoEval will schedule the policies for evaluation within a framework supplying automatic success detection and automatic scene resets. We show that AutoEval can nearly fully eliminate human involvement in the evaluation process, permitting around the clock evaluations, and the evaluation results correspond closely to ground truth evaluations conducted by hand. To facilitate the evaluation of generalist policies in the robotics community, we provide public access to multiple AutoEval scenes in the popular BridgeData robot setup with WidowX robot arms. In the future, we hope that AutoEval scenes can be set up across institutions to form a diverse and distributed evaluation network.",
+"arxiv": "2503.24278",
+"doi": "10.48550/arXiv.2503.24278",
+"link": "https://www.semanticscholar.org/paper/aa324482b5acc4ea66ef642d1c60039b2d5c2822",
+"authors": [
+"Zhi-Yuan Zhou",
+"Pranav Atreya",
+"You-Liang Tan",
+"Karl Pertsch",
+"S. Levine"
+],
+"date": "2025-03-31",
+"venue": "CoRL",
+"score": 5.146081504702194,
+"why": "108 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Miniature deep-sea morphable robot with multimodal locomotion",
@@ -2308,7 +2326,7 @@
 ],
 "date": "2025-03-19",
 "venue": "Science Robotics",
-"score": 5.160493827160494,
+"score": 5.144615384615385,
 "why": "110 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2327,7 +2345,7 @@
 ],
 "date": "2025-10-15",
 "venue": "ICRA",
-"score": 5.13607305936073,
+"score": 5.112727272727272,
 "why": "74 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2348,7 +2366,7 @@
 ],
 "date": "2025-08-28",
 "venue": "ICRA",
-"score": 5.129218106995884,
+"score": 5.108196721311475,
 "why": "82 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2371,26 +2389,8 @@
 ],
 "date": "2025-07-17",
 "venue": "ICRA",
-"score": 5.124242424242424,
+"score": 5.104905660377358,
 "why": "89 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "AutoEval: Autonomous Evaluation of Generalist Robot Manipulation Policies in the Real World",
-"abstract": "Scalable and reproducible policy evaluation has been a long-standing challenge in robot learning. Evaluations are critical to assess progress and build better policies, but evaluation in the real world, especially at a scale that would provide statistically reliable results, is costly in terms of human time and hard to obtain. Evaluation of increasingly generalist robot policies requires an increasingly diverse repertoire of evaluation environments, making the evaluation bottleneck even more pronounced. To make real-world evaluation of robotic policies more practical, we propose AutoEval, a system to autonomously evaluate generalist robot policies around the clock with minimal human intervention. Users interact with AutoEval by submitting evaluation jobs to the AutoEval queue, much like how software jobs are submitted with a cluster scheduling system, and AutoEval will schedule the policies for evaluation within a framework supplying automatic success detection and automatic scene resets. We show that AutoEval can nearly fully eliminate human involvement in the evaluation process, permitting around the clock evaluations, and the evaluation results correspond closely to ground truth evaluations conducted by hand. To facilitate the evaluation of generalist policies in the robotics community, we provide public access to multiple AutoEval scenes in the popular BridgeData robot setup with WidowX robot arms. In the future, we hope that AutoEval scenes can be set up across institutions to form a diverse and distributed evaluation network.",
-"arxiv": "2503.24278",
-"doi": "10.48550/arXiv.2503.24278",
-"link": "https://www.semanticscholar.org/paper/aa324482b5acc4ea66ef642d1c60039b2d5c2822",
-"authors": [
-"Zhi-Yuan Zhou",
-"Pranav Atreya",
-"You-Liang Tan",
-"Karl Pertsch",
-"S. Levine"
-],
-"date": "2025-03-31",
-"venue": "CoRL",
-"score": 5.114465408805031,
-"why": "107 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "HoMMI: Learning Whole-Body Mobile Manipulation from Human Demonstrations",
@@ -2411,7 +2411,7 @@
 ],
 "date": "2026-03-03",
 "venue": "RSS",
-"score": 5.0836120401337785,
+"score": 5.049833887043189,
 "why": "50 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2434,7 +2434,7 @@
 ],
 "date": "2026-04-19",
 "venue": "RA-L",
-"score": 5.0666666666666655,
+"score": 5.026771653543307,
 "why": "42 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2457,7 +2457,7 @@
 ],
 "date": "2025-11-06",
 "venue": "ICRA",
-"score": 5.042307692307692,
+"score": 5.0181818181818185,
 "why": "69 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2480,7 +2480,7 @@
 ],
 "date": "2026-02-27",
 "venue": "RSS",
-"score": 5.016501650165016,
+"score": 4.9836065573770485,
 "why": "50 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2501,7 +2501,7 @@
 ],
 "date": "2025-02-01",
 "venue": "Nature Machine Intelligence",
-"score": 4.993659942363112,
+"score": 4.979310344827586,
 "why": "114 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2521,7 +2521,7 @@
 ],
 "date": "2025-09-09",
 "venue": "T-RO",
-"score": 4.938396624472573,
+"score": 4.917647058823529,
 "why": "77 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2544,7 +2544,7 @@
 ],
 "date": "2025-07-10",
 "venue": "RA-L",
-"score": 4.886728971962617,
+"score": 4.86852886405959,
 "why": "86 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2562,7 +2562,7 @@
 ],
 "date": "2025-12-31",
 "venue": "ICRA",
-"score": 4.88421052631579,
+"score": 4.8573002754820935,
 "why": "58 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2587,27 +2587,8 @@
 ],
 "date": "2026-02-10",
 "venue": "RSS",
-"score": 4.845,
+"score": 4.814906832298136,
 "why": "51 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Amplify: Actionless Motion Priors for Robot Learning from Videos",
-"abstract": "Action-labeled data for robotics is scarce and expensive, limiting the generalization of learned policies. In contrast, vast amounts of action-free video data are readily available, but translating these observations into effective policies remains a challenge. We introduce Amplify, a framework that leverages large-scale video data by encoding visual dynamics into compact, discrete motion tokens derived from keypoint trajectories. Our modular approach separates visual motion prediction from action inference, decoupling the challenges of learning what motion defines a task from how robots can perform it. We train a forward dynamics model on abundant action-free videos and an inverse dynamics model on a limited set of action-labeled examples, allowing for independent scaling. Extensive evaluations demonstrate our dynamics model achieves over 2× better point track prediction accuracy compared to the prior state-of-the-art. In downstream policy learning, our dynamics predictions enable a 1.2-2.2× success rate improvement in low-data regimes, a 1.4× average improvement by learning from action-free human videos, and the first generalization to LIBERO tasks with zero in-distribution action data. Beyond robotic control, we find the latent dynamics learned by Amplify to enhance video prediction quality. Our results present a novel paradigm leveraging heterogeneous data sources to build efficient, generalizable world models. More information can be found at amplify-robotics.github.io.",
-"arxiv": null,
-"doi": "10.1109/ICRA57385.2026.11696671",
-"link": "https://www.semanticscholar.org/paper/a766618fac74d2b4b711d339925488600ee51bb4",
-"authors": [
-"Jeremy A. Collins",
-"Loránd Cheng",
-"Kunal Aneja",
-"Albert Wilcox",
-"Benjamin Joffe",
-"Animesh Garg"
-],
-"date": "2026-06-01",
-"venue": "ICRA",
-"score": 4.8,
-"why": "33 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Sim-and-Real Co-Training: A Simple Recipe for Vision-Based Robotic Manipulation",
@@ -2634,8 +2615,27 @@
 ],
 "date": "2025-03-31",
 "venue": "RSS",
-"score": 4.779874213836478,
+"score": 4.764890282131661,
 "why": "100 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Amplify: Actionless Motion Priors for Robot Learning from Videos",
+"abstract": "Action-labeled data for robotics is scarce and expensive, limiting the generalization of learned policies. In contrast, vast amounts of action-free video data are readily available, but translating these observations into effective policies remains a challenge. We introduce Amplify, a framework that leverages large-scale video data by encoding visual dynamics into compact, discrete motion tokens derived from keypoint trajectories. Our modular approach separates visual motion prediction from action inference, decoupling the challenges of learning what motion defines a task from how robots can perform it. We train a forward dynamics model on abundant action-free videos and an inverse dynamics model on a limited set of action-labeled examples, allowing for independent scaling. Extensive evaluations demonstrate our dynamics model achieves over 2× better point track prediction accuracy compared to the prior state-of-the-art. In downstream policy learning, our dynamics predictions enable a 1.2-2.2× success rate improvement in low-data regimes, a 1.4× average improvement by learning from action-free human videos, and the first generalization to LIBERO tasks with zero in-distribution action data. Beyond robotic control, we find the latent dynamics learned by Amplify to enhance video prediction quality. Our results present a novel paradigm leveraging heterogeneous data sources to build efficient, generalizable world models. More information can be found at amplify-robotics.github.io.",
+"arxiv": null,
+"doi": "10.1109/ICRA57385.2026.11696671",
+"link": "https://www.semanticscholar.org/paper/a766618fac74d2b4b711d339925488600ee51bb4",
+"authors": [
+"Jeremy A. Collins",
+"Loránd Cheng",
+"Kunal Aneja",
+"Albert Wilcox",
+"Benjamin Joffe",
+"Animesh Garg"
+],
+"date": "2026-06-01",
+"venue": "ICRA",
+"score": 4.754502369668247,
+"why": "33 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Embodying soft robots with octopus-inspired hierarchical suction intelligence",
@@ -2655,7 +2655,7 @@
 ],
 "date": "2025-05-14",
 "venue": "Science Robotics",
-"score": 4.724324324324325,
+"score": 4.708417508417508,
 "why": "92 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2672,7 +2672,7 @@
 ],
 "date": "2025-08-30",
 "venue": "CoRL",
-"score": 4.710743801652892,
+"score": 4.6913580246913575,
 "why": "75 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2691,8 +2691,24 @@
 ],
 "date": "2025-08-15",
 "venue": "T-RO",
-"score": 4.690981963927856,
+"score": 4.672255489021956,
 "why": "77 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Generalizing Safety Beyond Collision-Avoidance via Latent-Space Reachability Analysis",
+"abstract": "Hamilton-Jacobi (HJ) reachability is a rigorous mathematical framework that enables robots to simultaneously detect unsafe states and generate actions that prevent future failures. While in theory, HJ reachability can synthesize safe controllers for nonlinear systems and nonconvex constraints, in practice, it has been limited to hand-engineered collision-avoidance constraints modeled via low-dimensional state-space representations and first-principles dynamics. In this work, our goal is to generalize safe robot controllers to prevent failures that are hard--if not impossible--to write down by hand, but can be intuitively identified from high-dimensional observations: for example, spilling the contents of a bag. We propose Latent Safety Filters, a latent-space generalization of HJ reachability that tractably operates directly on raw observation data (e.g., RGB images) to automatically compute safety-preserving actions without explicit recovery demonstrations by performing safety analysis in the latent embedding space of a generative world model. Our method leverages diverse robot observation-action data of varying quality (including successes, random exploration, and unsafe demonstrations) to learn a world model. Constraint specification is then transformed into a classification problem in the latent space of the learned world model. In simulation and hardware experiments, we compute an approximation of Latent Safety Filters to safeguard arbitrary policies (from imitation- learned policies to direct teleoperation) from complex safety hazards, like preventing a Franka Research 3 manipulator from spilling the contents of a bag or toppling cluttered objects.",
+"arxiv": "2502.00935",
+"doi": "10.15607/RSS.2025.XXI.113",
+"link": "https://www.semanticscholar.org/paper/73b6391b4ef112d385dccf1b639be4c693e4723a",
+"authors": [
+"Kensuke Nakamura",
+"Lasse Peters",
+"A. Bajcsy"
+],
+"date": "2025-02-02",
+"venue": "RSS",
+"score": 4.636546762589928,
+"why": "106 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Humanoid Everyday: A Comprehensive Robotic Dataset for Open-World Humanoid Manipulation",
@@ -2714,24 +2730,8 @@
 ],
 "date": "2025-10-09",
 "venue": "ICRA",
-"score": 4.655855855855855,
+"score": 4.634977578475336,
 "why": "68 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Generalizing Safety Beyond Collision-Avoidance via Latent-Space Reachability Analysis",
-"abstract": "Hamilton-Jacobi (HJ) reachability is a rigorous mathematical framework that enables robots to simultaneously detect unsafe states and generate actions that prevent future failures. While in theory, HJ reachability can synthesize safe controllers for nonlinear systems and nonconvex constraints, in practice, it has been limited to hand-engineered collision-avoidance constraints modeled via low-dimensional state-space representations and first-principles dynamics. In this work, our goal is to generalize safe robot controllers to prevent failures that are hard--if not impossible--to write down by hand, but can be intuitively identified from high-dimensional observations: for example, spilling the contents of a bag. We propose Latent Safety Filters, a latent-space generalization of HJ reachability that tractably operates directly on raw observation data (e.g., RGB images) to automatically compute safety-preserving actions without explicit recovery demonstrations by performing safety analysis in the latent embedding space of a generative world model. Our method leverages diverse robot observation-action data of varying quality (including successes, random exploration, and unsafe demonstrations) to learn a world model. Constraint specification is then transformed into a classification problem in the latent space of the learned world model. In simulation and hardware experiments, we compute an approximation of Latent Safety Filters to safeguard arbitrary policies (from imitation- learned policies to direct teleoperation) from complex safety hazards, like preventing a Franka Research 3 manipulator from spilling the contents of a bag or toppling cluttered objects.",
-"arxiv": "2502.00935",
-"doi": "10.15607/RSS.2025.XXI.113",
-"link": "https://www.semanticscholar.org/paper/73b6391b4ef112d385dccf1b639be4c693e4723a",
-"authors": [
-"Kensuke Nakamura",
-"Lasse Peters",
-"A. Bajcsy"
-],
-"date": "2025-02-02",
-"venue": "RSS",
-"score": 4.64992784992785,
-"why": "106 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Motion Tracks: A Unified Representation for Human-Robot Transfer in Few-Shot Imitation Learning",
@@ -2748,7 +2748,7 @@
 ],
 "date": "2025-01-13",
 "venue": "ICRA",
-"score": 4.647405329593267,
+"score": 4.634405594405594,
 "why": "109 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2769,26 +2769,8 @@
 ],
 "date": "2026-02-11",
 "venue": "RSS",
-"score": 4.574294670846395,
+"score": 4.545794392523365,
 "why": "48 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
-"abstract": "General-purpose robots operating in partially observable environments, such as homes, require memory to support autonomy. They must recall diverse information from the past, such as where objects were placed, which tasks a human partner has completed, and when an appliance was turned on. Achieving this versatility requires a general memory retrieval mechanism. Transformer architectures that use attention over long contexts for memory retrieval provide a promising approach, as they learn retrieval from data rather than relying on task-specific or hand-designed rules. However, directly incorporating them into imitation learning from offline data introduces two key challenges: (1) the policy may learn spurious correlations between past information and predicted actions, and (2) errors accumulate in memory due to prediction inaccuracies and their compounding interactions with the environment, causing model drift and cascading failures. To address both challenges, we introduce HALO, a visuomotor policy with an attention-based memory retrieval mechanism for long-horizon control. First, to suppress spurious correlations, HALO distills vision-language model (VLM) priors into the policy. It generates memory-dependent question--answer pairs from demonstration trajectories and trains jointly with a video question--answering objective, steering retrieval toward task-relevant information. Second, to reduce the impact of accumulated errors in memory during closed-loop control, HALO uses sparse attention that restricts retrieval to only the most relevant parts of the history. Together, these components enable more reliable long-horizon control by guiding the policy to retrieve task-relevant information from up to eight minutes of past experience. Project website: https://robin-lab.cs.utexas.edu/HALO",
-"arxiv": "2606.25136",
-"doi": "10.48550/arXiv.2606.25136",
-"link": "https://www.semanticscholar.org/paper/18ec164b9df262023023b44214fbbca250cf535d",
-"authors": [
-"Rutav M. Shah",
-"Yi-Su Li",
-"Femi Bello",
-"Yu-Ke Zhu",
-"R. Martín-Martín"
-],
-"date": "2026-06-23",
-"venue": "RSS",
-"score": 4.551871657754011,
-"why": "28 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "BPP: Long-Context Robot Imitation Learning by Focusing on Key History Frames",
@@ -2807,7 +2789,7 @@
 ],
 "date": "2026-02-16",
 "venue": "RSS",
-"score": 4.5503184713375795,
+"score": 4.521518987341772,
 "why": "47 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2827,8 +2809,26 @@
 ],
 "date": "2025-05-15",
 "venue": "IROS",
-"score": 4.526565143824026,
+"score": 4.511298482293423,
 "why": "88 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Memory Retrieval in Visuomotor Policies for Long-Horizon Robot Control",
+"abstract": "General-purpose robots operating in partially observable environments, such as homes, require memory to support autonomy. They must recall diverse information from the past, such as where objects were placed, which tasks a human partner has completed, and when an appliance was turned on. Achieving this versatility requires a general memory retrieval mechanism. Transformer architectures that use attention over long contexts for memory retrieval provide a promising approach, as they learn retrieval from data rather than relying on task-specific or hand-designed rules. However, directly incorporating them into imitation learning from offline data introduces two key challenges: (1) the policy may learn spurious correlations between past information and predicted actions, and (2) errors accumulate in memory due to prediction inaccuracies and their compounding interactions with the environment, causing model drift and cascading failures. To address both challenges, we introduce HALO, a visuomotor policy with an attention-based memory retrieval mechanism for long-horizon control. First, to suppress spurious correlations, HALO distills vision-language model (VLM) priors into the policy. It generates memory-dependent question--answer pairs from demonstration trajectories and trains jointly with a video question--answering objective, steering retrieval toward task-relevant information. Second, to reduce the impact of accumulated errors in memory during closed-loop control, HALO uses sparse attention that restricts retrieval to only the most relevant parts of the history. Together, these components enable more reliable long-horizon control by guiding the policy to retrieve task-relevant information from up to eight minutes of past experience. Project website: https://robin-lab.cs.utexas.edu/HALO",
+"arxiv": "2606.25136",
+"doi": "10.48550/arXiv.2606.25136",
+"link": "https://www.semanticscholar.org/paper/18ec164b9df262023023b44214fbbca250cf535d",
+"authors": [
+"Rutav M. Shah",
+"Yi-Su Li",
+"Femi Bello",
+"Yu-Ke Zhu",
+"R. Martín-Martín"
+],
+"date": "2026-06-23",
+"venue": "RSS",
+"score": 4.503703703703704,
+"why": "28 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models",
@@ -2847,7 +2847,7 @@
 ],
 "date": "2025-10-02",
 "venue": "IROS",
-"score": 4.516186252771618,
+"score": 4.496247240618101,
 "why": "67 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2869,7 +2869,7 @@
 ],
 "date": "2025-02-12",
 "venue": "ICRA",
-"score": 4.450951683748169,
+"score": 4.437956204379562,
 "why": "100 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2886,8 +2886,44 @@
 ],
 "date": "2025-07-23",
 "venue": "Science Robotics",
-"score": 4.426053639846743,
+"score": 4.409160305343511,
 "why": "76 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Vision in Action: Learning Active Perception from Human Demonstrations",
+"abstract": "We present Vision in Action (ViA), an active perception system for bimanual robot manipulation. ViA learns task-relevant active perceptual strategies (e.g., searching, tracking, and focusing) directly from human demonstrations. On the hardware side, ViA employs a simple yet effective 6-DoF robotic neck to enable flexible, human-like head movements. To capture human active perception strategies, we design a VR-based teleoperation interface that creates a shared observation space between the robot and the human operator. To mitigate VR motion sickness caused by latency in the robot's physical movements, the interface uses an intermediate 3D scene representation, enabling real-time view rendering on the operator side while asynchronously updating the scene with the robot's latest observations. Together, these design elements enable the learning of robust visuomotor policies for three complex, multi-stage bimanual manipulation tasks involving visual occlusions, significantly outperforming baseline systems.",
+"arxiv": "2506.15666",
+"doi": "10.48550/arXiv.2506.15666",
+"link": "https://www.semanticscholar.org/paper/4b449a7db649835ac0a9b33bd655ae1022bbc2d6",
+"authors": [
+"Hao-Yu Xiong",
+"Xiao-Meng Xu",
+"Jimmy Wu",
+"Yi-Fan Hou",
+"Jeannette Bohg",
+"Shu-Ran Song"
+],
+"date": "2025-06-18",
+"venue": "CoRL",
+"score": 4.4050089445438285,
+"why": "81 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Learning coordinated badminton skills for legged manipulators",
+"abstract": "Coordinating the motion between lower and upper limbs and aligning limb control with perception are substantial challenges in robotics, particularly in dynamic environments. To this end, we introduce an approach for enabling legged mobile manipulators to play badminton, a task that requires precise coordination of perception, locomotion, and arm swinging. We propose a unified reinforcement learning-based control policy for whole-body visuomotor skills involving all degrees of freedom to achieve effective shuttlecock tracking and striking. This policy is informed by a perception noise model that uses real-world camera data, allowing for consistent perception error levels between simulation and deployment and encouraging learned active perception behaviors. Our method includes a shuttlecock prediction model and constrained reinforcement learning for robust motion control to enhance deployment readiness. Extensive experimental results in a variety of environments validate the robot's capability to predict shuttlecock trajectories, navigate the service area effectively, and execute precise strikes against human players, demonstrating the feasibility of using legged mobile manipulators in complex and dynamic sports scenarios.",
+"arxiv": "2505.22974",
+"doi": "10.1126/scirobotics.adu3922",
+"link": "https://www.semanticscholar.org/paper/73da262bc79e8ca158e8e3ff501ca106a2efdb95",
+"authors": [
+"Yuntao Ma",
+"Andrei Cramariuc",
+"Farbod Farshidian",
+"Marco Hutter"
+],
+"date": "2025-05-28",
+"venue": "Science Robotics",
+"score": 4.402758620689655,
+"why": "84 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Action-to-Action Flow Matching",
@@ -2907,44 +2943,8 @@
 ],
 "date": "2026-02-07",
 "venue": "RSS",
-"score": 4.423529411764706,
+"score": 4.396307692307692,
 "why": "47 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Vision in Action: Learning Active Perception from Human Demonstrations",
-"abstract": "We present Vision in Action (ViA), an active perception system for bimanual robot manipulation. ViA learns task-relevant active perceptual strategies (e.g., searching, tracking, and focusing) directly from human demonstrations. On the hardware side, ViA employs a simple yet effective 6-DoF robotic neck to enable flexible, human-like head movements. To capture human active perception strategies, we design a VR-based teleoperation interface that creates a shared observation space between the robot and the human operator. To mitigate VR motion sickness caused by latency in the robot's physical movements, the interface uses an intermediate 3D scene representation, enabling real-time view rendering on the operator side while asynchronously updating the scene with the robot's latest observations. Together, these design elements enable the learning of robust visuomotor policies for three complex, multi-stage bimanual manipulation tasks involving visual occlusions, significantly outperforming baseline systems.",
-"arxiv": "2506.15666",
-"doi": "10.48550/arXiv.2506.15666",
-"link": "https://www.semanticscholar.org/paper/4b449a7db649835ac0a9b33bd655ae1022bbc2d6",
-"authors": [
-"Hao-Yu Xiong",
-"Xiao-Meng Xu",
-"Jimmy Wu",
-"Yi-Fan Hou",
-"Jeannette Bohg",
-"Shu-Ran Song"
-],
-"date": "2025-06-18",
-"venue": "CoRL",
-"score": 4.420825852782764,
-"why": "81 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Learning coordinated badminton skills for legged manipulators",
-"abstract": "Coordinating the motion between lower and upper limbs and aligning limb control with perception are substantial challenges in robotics, particularly in dynamic environments. To this end, we introduce an approach for enabling legged mobile manipulators to play badminton, a task that requires precise coordination of perception, locomotion, and arm swinging. We propose a unified reinforcement learning-based control policy for whole-body visuomotor skills involving all degrees of freedom to achieve effective shuttlecock tracking and striking. This policy is informed by a perception noise model that uses real-world camera data, allowing for consistent perception error levels between simulation and deployment and encouraging learned active perception behaviors. Our method includes a shuttlecock prediction model and constrained reinforcement learning for robust motion control to enhance deployment readiness. Extensive experimental results in a variety of environments validate the robot's capability to predict shuttlecock trajectories, navigate the service area effectively, and execute precise strikes against human players, demonstrating the feasibility of using legged mobile manipulators in complex and dynamic sports scenarios.",
-"arxiv": "2505.22974",
-"doi": "10.1126/scirobotics.adu3922",
-"link": "https://www.semanticscholar.org/paper/73da262bc79e8ca158e8e3ff501ca106a2efdb95",
-"authors": [
-"Yuntao Ma",
-"Andrei Cramariuc",
-"Farbod Farshidian",
-"Marco Hutter"
-],
-"date": "2025-05-28",
-"venue": "Science Robotics",
-"score": 4.417993079584775,
-"why": "84 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Tactile–Force Alignment in Vision–Language–Action Models for Force-Aware Manipulation",
@@ -2964,7 +2964,7 @@
 ],
 "date": "2026-01-28",
 "venue": "T-RO",
-"score": 4.381981981981982,
+"score": 4.355820895522388,
 "why": "48 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -2987,8 +2987,25 @@
 ],
 "date": "2025-09-16",
 "venue": "ICRA",
-"score": 4.361456102783725,
+"score": 4.3428571428571425,
 "why": "67 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "DOGlove: Dexterous Manipulation with a Low-Cost Open-Source Haptic Force Feedback Glove",
+"abstract": "Dexterous hand teleoperation plays a pivotal role in enabling robots to achieve human-level manipulation dexterity. However, current teleoperation systems often rely on expensive equipment and lack multi-modal sensory feedback, restricting human operators' ability to perceive object properties and perform complex manipulation tasks. To address these limitations, we present DOGlove, a low-cost, precise, and haptic force feedback glove system for teleoperation and manipulation. DoGlove can be assembled in hours at a cost under 600 USD. It features a customized joint structure for 21-DoF motion capture, a compact cable-driven torque transmission mechanism for 5-DoF multidirectional force feedback, and a linear resonate actuator for 5-DoF fingertip haptic feedback. Leveraging action and haptic force retargeting, DOGlove enables precise and immersive teleoperation of dexterous robotic hands, achieving high success rates in complex, contact-rich tasks. We further evaluate DOGlove in scenarios without visual feedback, demonstrating the critical role of haptic force feedback in task performance. In addition, we utilize the collected demonstrations to train imitation learning policies, highlighting the potential and effectiveness of DOGlove. DOGlove's hardware and software system will be fully open-sourced at https://do-glove.github.io/.",
+"arxiv": "2502.07730",
+"doi": "10.48550/arXiv.2502.07730",
+"link": "https://www.semanticscholar.org/paper/2f31f98b91b6632379883b011ab946f150af9fff",
+"authors": [
+"Han Zhang",
+"Song-Bo Hu",
+"Zhe-Cheng Yuan",
+"Hua-Zhe Xu"
+],
+"date": "2025-02-11",
+"venue": "RSS",
+"score": 4.298542274052478,
+"why": "97 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Advancing physical intelligence for autonomous soft robots",
@@ -3013,7 +3030,7 @@
 ],
 "date": "2025-05-28",
 "venue": "Science Robotics",
-"score": 4.31280276816609,
+"score": 4.297931034482758,
 "why": "82 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3034,7 +3051,7 @@
 ],
 "date": "2025-05-28",
 "venue": "Science Robotics",
-"score": 4.31280276816609,
+"score": 4.297931034482758,
 "why": "82 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3053,43 +3070,8 @@
 ],
 "date": "2025-05-28",
 "venue": "CoRL",
-"score": 4.31280276816609,
+"score": 4.297931034482758,
 "why": "82 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "DOGlove: Dexterous Manipulation with a Low-Cost Open-Source Haptic Force Feedback Glove",
-"abstract": "Dexterous hand teleoperation plays a pivotal role in enabling robots to achieve human-level manipulation dexterity. However, current teleoperation systems often rely on expensive equipment and lack multi-modal sensory feedback, restricting human operators' ability to perceive object properties and perform complex manipulation tasks. To address these limitations, we present DOGlove, a low-cost, precise, and haptic force feedback glove system for teleoperation and manipulation. DoGlove can be assembled in hours at a cost under 600 USD. It features a customized joint structure for 21-DoF motion capture, a compact cable-driven torque transmission mechanism for 5-DoF multidirectional force feedback, and a linear resonate actuator for 5-DoF fingertip haptic feedback. Leveraging action and haptic force retargeting, DOGlove enables precise and immersive teleoperation of dexterous robotic hands, achieving high success rates in complex, contact-rich tasks. We further evaluate DOGlove in scenarios without visual feedback, demonstrating the critical role of haptic force feedback in task performance. In addition, we utilize the collected demonstrations to train imitation learning policies, highlighting the potential and effectiveness of DOGlove. DOGlove's hardware and software system will be fully open-sourced at https://do-glove.github.io/.",
-"arxiv": "2502.07730",
-"doi": "10.48550/arXiv.2502.07730",
-"link": "https://www.semanticscholar.org/paper/2f31f98b91b6632379883b011ab946f150af9fff",
-"authors": [
-"Han Zhang",
-"Song-Bo Hu",
-"Zhe-Cheng Yuan",
-"Hua-Zhe Xu"
-],
-"date": "2025-02-11",
-"venue": "RSS",
-"score": 4.311111111111111,
-"why": "97 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Motion Planning Diffusion: Learning and Adapting Robot Motion Planning With Diffusion Models",
-"abstract": "The performance of optimization-based robot motion planning algorithms is highly dependent on the initial solutions, commonly obtained by running a sampling-based planner to obtain a collision-free path. However, these methods can be slow in high-dimensional and complex scenes and produce nonsmooth solutions. Given previously solved path-planning problems, it is highly desirable to learn their distribution and use it as a prior for new similar problems. Several works propose utilizing this prior to bootstrap the motion planning problem, either by sampling initial solutions from it, or using its distribution in a maximum-a-posterior formulation for trajectory optimization. In this work, we introduce motion planning diffusion (MPD), an algorithm that learns trajectory distribution priors with diffusion models. These generative models have shown increasing success in encoding multimodal data and have desirable properties for gradient-based motion planning, such as cost guidance. Given a motion planning problem, we construct a cost function and sample from the posterior distribution using the learned prior combined with the cost function gradients during the denoising process. Instead of learning the prior on all trajectory waypoints, we propose learning a lower dimensional representation of a trajectory using linear motion primitives, particularly B-spline curves. This parametrization guarantees that the generated trajectory is smooth, can be interpolated at higher frequencies, and needs fewer parameters than a dense waypoint representation. We demonstrate the results of our method ranging from simple 2-D to more complex tasks using a 7-DOF robot arm manipulator. In addition to learning from simulated data, we also use human demonstrations on a real-world pick-and-place task. The experiment results show that diffusion models are strong priors for encoding multimodal trajectory distributions for optimization-based motion planning.",
-"arxiv": "2412.19948",
-"doi": "10.1109/TRO.2025.3593109",
-"link": "https://www.semanticscholar.org/paper/e724074b23784a41a8e9dd4de3a7b358848650d3",
-"authors": [
-"João Carvalho",
-"A. T. Le",
-"Piotr Kicki",
-"Dorothea Koert",
-"Jan Peters"
-],
-"date": "2024-12-27",
-"venue": "T-RO",
-"score": 4.289315068493151,
-"why": "103 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Point Policy: Unifying Observations and Actions with Key Points for Robot Manipulation",
@@ -3103,8 +3085,25 @@
 ],
 "date": "2025-02-27",
 "venue": "CoRL",
-"score": 4.232335329341318,
-"why": "93 citations, among the most cited recent papers at the main robotics venues"
+"score": 4.265074626865672,
+"why": "94 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Parkour in the Wild: Learning a General and Extensible Agile Locomotion Policy Using Multi-expert Distillation and RL Fine-tuning",
+"abstract": "Legged robots are well-suited for navigating terrains inaccessible to wheeled robots, making them ideal for applications in search and rescue or space exploration. However, current control methods often struggle to generalize across diverse, unstructured environments. This paper introduces a novel framework for agile locomotion of legged robots by combining multi-expert distillation with reinforcement learning (RL) fine-tuning to achieve robust generalization. Initially, terrain-specific expert policies are trained to develop specialized locomotion skills. These policies are then distilled into a unified generalist policy via the DAgger algorithm. The distilled policy is subsequently fine-tuned using RL on a broader terrain set, including real-world 3D scans. The framework allows further adaptation to new terrains through repeated fine-tuning. The proposed policy leverages depth images as exteroceptive inputs, enabling robust navigation across diverse, unstructured terrains. Experimental results demonstrate significant performance improvements over existing methods in synthesizing multi-terrain skills into a single controller. Deployment on the ANYmal D robot validates the policy’s ability to navigate complex environments with agility and robustness, setting a new benchmark for legged robot locomotion.",
+"arxiv": "2505.11164",
+"doi": "10.48550/arXiv.2505.11164",
+"link": "https://www.semanticscholar.org/paper/4150d571362c2ca17da6176f9911cf271dafa39a",
+"authors": [
+"N. Rudin",
+"Jun-Zhe He",
+"Joshua Aurand",
+"Marco Hutter"
+],
+"date": "2025-05-16",
+"venue": "IJRR",
+"score": 4.210810810810811,
+"why": "82 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FlowVLA: Visual Chain of Thought-Based Motion Reasoning for Vision-Language-Action Models",
@@ -3127,25 +3126,8 @@
 ],
 "date": "2025-08-25",
 "venue": "T-RO",
-"score": 4.227402862985684,
+"score": 4.210183299389002,
 "why": "68 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Parkour in the Wild: Learning a General and Extensible Agile Locomotion Policy Using Multi-expert Distillation and RL Fine-tuning",
-"abstract": "Legged robots are well-suited for navigating terrains inaccessible to wheeled robots, making them ideal for applications in search and rescue or space exploration. However, current control methods often struggle to generalize across diverse, unstructured environments. This paper introduces a novel framework for agile locomotion of legged robots by combining multi-expert distillation with reinforcement learning (RL) fine-tuning to achieve robust generalization. Initially, terrain-specific expert policies are trained to develop specialized locomotion skills. These policies are then distilled into a unified generalist policy via the DAgger algorithm. The distilled policy is subsequently fine-tuned using RL on a broader terrain set, including real-world 3D scans. The framework allows further adaptation to new terrains through repeated fine-tuning. The proposed policy leverages depth images as exteroceptive inputs, enabling robust navigation across diverse, unstructured terrains. Experimental results demonstrate significant performance improvements over existing methods in synthesizing multi-terrain skills into a single controller. Deployment on the ANYmal D robot validates the policy’s ability to navigate complex environments with agility and robustness, setting a new benchmark for legged robot locomotion.",
-"arxiv": "2505.11164",
-"doi": "10.48550/arXiv.2505.11164",
-"link": "https://www.semanticscholar.org/paper/4150d571362c2ca17da6176f9911cf271dafa39a",
-"authors": [
-"N. Rudin",
-"Jun-Zhe He",
-"Joshua Aurand",
-"Marco Hutter"
-],
-"date": "2025-05-16",
-"venue": "IJRR",
-"score": 4.225084745762712,
-"why": "82 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "DexterityGen: Foundation Controller for Unprecedented Dexterity",
@@ -3171,7 +3153,7 @@
 ],
 "date": "2025-02-06",
 "venue": "RSS",
-"score": 4.1915820029027575,
+"score": 4.1794500723589,
 "why": "95 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3190,7 +3172,7 @@
 ],
 "date": "2025-05-06",
 "venue": "IROS",
-"score": 4.1546666666666665,
+"score": 4.140863787375415,
 "why": "82 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3212,7 +3194,7 @@
 ],
 "date": "2026-02-10",
 "venue": "RSS",
-"score": 4.085,
+"score": 4.059627329192546,
 "why": "43 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3237,7 +3219,7 @@
 ],
 "date": "2025-09-04",
 "venue": "IROS",
-"score": 4.0617954070981215,
+"score": 4.044906444906445,
 "why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3254,7 +3236,7 @@
 ],
 "date": "2025-06-18",
 "venue": "RSS",
-"score": 4.0387791741472165,
+"score": 4.02432915921288,
 "why": "74 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3271,7 +3253,7 @@
 ],
 "date": "2025-08-04",
 "venue": "CoRL",
-"score": 3.9937254901960784,
+"score": 3.9781250000000004,
 "why": "67 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3295,7 +3277,7 @@
 ],
 "date": "2025-06-19",
 "venue": "CoRL",
-"score": 3.99136690647482,
+"score": 3.9770609318996417,
 "why": "73 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3317,7 +3299,7 @@
 ],
 "date": "2026-05-12",
 "venue": "RSS",
-"score": 3.982532751091703,
+"score": 3.948051948051948,
 "why": "30 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3350,8 +3332,28 @@
 ],
 "date": "2026-05-12",
 "venue": "RSS",
-"score": 3.982532751091703,
+"score": 3.948051948051948,
 "why": "30 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "LIBERO-X: Robustness Litmus for Vision-Language-Action Models",
+"abstract": "Reliable benchmarking is critical for advancing Vision-Language-Action (VLA) models, as it reveals their generalization, robustness, and alignment of perception with language-driven manipulation tasks. However, existing benchmarks often provide limited or misleading assessments due to insufficient evaluation protocols that inadequately capture real-world distribution shifts. This work systematically rethinks VLA benchmarking from both evaluation and data perspectives, introducing LIBERO-X, a benchmark featuring: 1) A hierarchical evaluation protocol with progressive difficulty levels targeting three core capabilities: spatial generalization, object recognition, and task instruction understanding. This design enables fine-grained analysis of performance degradation under increasing environmental and task complexity; 2) A high-diversity training dataset collected via human teleoperation, where each scene supports multiple fine-grained manipulation objectives to bridge the train-evaluation distribution gap. Experiments with representative VLA models reveal significant performance drops under cumulative perturbations, exposing persistent limitations in scene comprehension and instruction grounding. By integrating hierarchical evaluation with diverse training data, LIBERO-X offers a more reliable foundation for assessing and advancing VLA development.",
+"arxiv": "2602.06556",
+"doi": "10.48550/arXiv.2602.06556",
+"link": "https://www.semanticscholar.org/paper/a377f04f41cdefb7f9c61832e1f7d8a252102031",
+"authors": [
+"Guo-Dong Wang",
+"Chen-Kai Zhang",
+"Qing-Jie Liu",
+"Jin-Jin Zhang",
+"Jian-Cheng Cai",
+"Jun-Jie Liu",
+"Xin-Min Liu"
+],
+"date": "2026-02-06",
+"venue": "RSS",
+"score": 3.9165644171779137,
+"why": "42 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "AtomVLA: Scalable Post-Training for Robotic Manipulation via Predictive Latent World Models",
@@ -3375,28 +3377,8 @@
 ],
 "date": "2026-03-09",
 "venue": "IROS",
-"score": 3.9426621160409554,
+"score": 3.9159322033898305,
 "why": "38 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "LIBERO-X: Robustness Litmus for Vision-Language-Action Models",
-"abstract": "Reliable benchmarking is critical for advancing Vision-Language-Action (VLA) models, as it reveals their generalization, robustness, and alignment of perception with language-driven manipulation tasks. However, existing benchmarks often provide limited or misleading assessments due to insufficient evaluation protocols that inadequately capture real-world distribution shifts. This work systematically rethinks VLA benchmarking from both evaluation and data perspectives, introducing LIBERO-X, a benchmark featuring: 1) A hierarchical evaluation protocol with progressive difficulty levels targeting three core capabilities: spatial generalization, object recognition, and task instruction understanding. This design enables fine-grained analysis of performance degradation under increasing environmental and task complexity; 2) A high-diversity training dataset collected via human teleoperation, where each scene supports multiple fine-grained manipulation objectives to bridge the train-evaluation distribution gap. Experiments with representative VLA models reveal significant performance drops under cumulative perturbations, exposing persistent limitations in scene comprehension and instruction grounding. By integrating hierarchical evaluation with diverse training data, LIBERO-X offers a more reliable foundation for assessing and advancing VLA development.",
-"arxiv": "2602.06556",
-"doi": "10.48550/arXiv.2602.06556",
-"link": "https://www.semanticscholar.org/paper/a377f04f41cdefb7f9c61832e1f7d8a252102031",
-"authors": [
-"Guo-Dong Wang",
-"Chen-Kai Zhang",
-"Qing-Jie Liu",
-"Jin-Jin Zhang",
-"Jian-Cheng Cai",
-"Jun-Jie Liu",
-"Xin-Min Liu"
-],
-"date": "2026-02-06",
-"venue": "RSS",
-"score": 3.94074074074074,
-"why": "42 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Learning Native Continuation for Action Chunking Flow Policies",
@@ -3420,28 +3402,8 @@
 ],
 "date": "2026-02-13",
 "venue": "RSS",
-"score": 3.9318611987381704,
+"score": 3.9072100313479625,
 "why": "41 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "A survey on imitation learning for contact-rich tasks in robotics",
-"abstract": "This paper comprehensively surveys research trends in imitation learning (IL) for contact-rich robotic tasks. Contact-rich tasks, which require complex physical interactions with the environment, represent a central challenge in robotics due to their nonlinear dynamics and sensitivity to small positional deviations. The paper examines demonstration collection methodologies, including teaching methods and sensory modalities crucial for capturing subtle interaction dynamics. We then analyze IL approaches, highlighting their applications to contact-rich manipulation. Recent advances in multimodal learning and foundation models have significantly enhanced performance in complex contact tasks across industrial, household, and healthcare domains. Through systematic organization of current research and identification of challenges, this survey provides a foundation for future advancements in contact-rich robotic manipulation.",
-"arxiv": "2506.13498",
-"doi": "10.1177/02783649261417694",
-"link": "https://www.semanticscholar.org/paper/f9762ec9856e6210e0bfba77e8fd2487eb24422f",
-"authors": [
-"T. Tsuji",
-"Yasuhiro Kato",
-"Gokhan Solak",
-"Heng Zhang",
-"Tadej Petrič",
-"F. Nori",
-"A. Ajoudani"
-],
-"date": "2025-06-16",
-"venue": "IJRR",
-"score": 3.9155635062611807,
-"why": "72 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "BEHAVIOR Robot Suite: Streamlining Real-World Whole-Body Manipulation for Everyday Household Activities",
@@ -3463,8 +3425,28 @@
 ],
 "date": "2025-03-07",
 "venue": "CoRL",
-"score": 3.9151515151515146,
+"score": 3.903323262839879,
 "why": "85 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "A survey on imitation learning for contact-rich tasks in robotics",
+"abstract": "This paper comprehensively surveys research trends in imitation learning (IL) for contact-rich robotic tasks. Contact-rich tasks, which require complex physical interactions with the environment, represent a central challenge in robotics due to their nonlinear dynamics and sensitivity to small positional deviations. The paper examines demonstration collection methodologies, including teaching methods and sensory modalities crucial for capturing subtle interaction dynamics. We then analyze IL approaches, highlighting their applications to contact-rich manipulation. Recent advances in multimodal learning and foundation models have significantly enhanced performance in complex contact tasks across industrial, household, and healthcare domains. Through systematic organization of current research and identification of challenges, this survey provides a foundation for future advancements in contact-rich robotic manipulation.",
+"arxiv": "2506.13498",
+"doi": "10.1177/02783649261417694",
+"link": "https://www.semanticscholar.org/paper/f9762ec9856e6210e0bfba77e8fd2487eb24422f",
+"authors": [
+"T. Tsuji",
+"Yasuhiro Kato",
+"Gokhan Solak",
+"Heng Zhang",
+"Tadej Petrič",
+"F. Nori",
+"A. Ajoudani"
+],
+"date": "2025-06-16",
+"venue": "IJRR",
+"score": 3.9016042780748657,
+"why": "72 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "FlashSAC: Fast and Stable Off-Policy Reinforcement Learning for High-Dimensional Robot Control",
@@ -3489,7 +3471,7 @@
 ],
 "date": "2026-04-06",
 "venue": "RSS",
-"score": 3.900377358490566,
+"score": 3.8711610486891384,
 "why": "34 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3517,7 +3499,7 @@
 ],
 "date": "2026-03-13",
 "venue": "IROS",
-"score": 3.8920415224913496,
+"score": 3.8652920962199313,
 "why": "37 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3533,7 +3515,7 @@
 ],
 "date": "2025-09-28",
 "venue": "CoRL",
-"score": 3.808351648351648,
+"score": 3.7916849015317284,
 "why": "57 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3550,7 +3532,7 @@
 ],
 "date": "2025-04-26",
 "venue": "RSS",
-"score": 3.787540983606557,
+"score": 3.7751633986928104,
 "why": "76 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3573,7 +3555,7 @@
 ],
 "date": "2025-02-12",
 "venue": "RSS",
-"score": 3.783308931185944,
+"score": 3.7722627737226277,
 "why": "85 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3593,7 +3575,7 @@
 ],
 "date": "2025-11-19",
 "venue": "Science Robotics",
-"score": 3.771712158808933,
+"score": 3.753086419753086,
 "why": "50 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3610,7 +3592,7 @@
 ],
 "date": "2026-01-14",
 "venue": "RA-L",
-"score": 3.7671469740634,
+"score": 3.745558739255014,
 "why": "43 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3651,8 +3633,31 @@
 ],
 "date": "2026-01-30",
 "venue": "Science Robotics",
-"score": 3.765558912386707,
+"score": 3.7429429429429426,
 "why": "41 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing",
+"abstract": "Tactile sensing is a crucial capability for Vision-Language-Action (VLA) architectures, as it enables dexterous and safe manipulation in contact-rich tasks. However, reliance on dedicated tactile hardware increases costs and reduces reproducibility across robotic platforms. We argue that tactile-aware manipulation can be learned offline and deployed without direct haptic feedback at inference. To this end, we present HapticVLA, which proceeds in two tightly coupled stages: Safety-Aware Reward-Weighted Flow Matching (SA-RWFM) and Tactile Distillation (TD). SA-RWFM trains a flow-matching action expert that incorporates precomputed, safety-aware tactile rewards, penalizing excessive grasping force and suboptimal grasping trajectories. TD further transfers this tactile-aware capability into a conventional VLA: we distill a compact tactile token from the SA-RWFM teacher and train a student VLA to predict that token from vision and state modalities, enabling tactile-aware action generation at inference without requiring on-board tactile sensors. This design preserves contact-rich tactile-aware reasoning within VLA while removing the need for on-board tactile sensors during deployment. In real-world experiments, HapticVLA achieves a mean success rate of 86.7%, consistently outperforming baseline VLAs — including versions provided with direct tactile feedback at inference. All code, models, datasets, and a digital twin of our setup are available on the Project website.",
+"arxiv": "2603.15257",
+"doi": "10.1109/IROS61738.2026.11777360",
+"link": "https://www.semanticscholar.org/paper/aebc2bcbedea71482322f8ce5fa69a558a71d1e6",
+"authors": [
+"Konstantin Gubernatorov",
+"Mikhail Sannikov",
+"Ilya Mikhalchuk",
+"Egor Kuznetsov",
+"Makar Artemov",
+"Ogunwoye Faith Oluwatobi",
+"Marcelino Julio Fernando",
+"Artem Asanov",
+"Ziang Guo",
+"D. Tsetserukou"
+],
+"date": "2026-03-16",
+"venue": "IROS",
+"score": 3.694444444444444,
+"why": "35 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "MAP-VLA: Memory-Augmented Prompting for Vision-Language-Action Model in Robotic Manipulation",
@@ -3672,8 +3677,28 @@
 ],
 "date": "2025-11-12",
 "venue": "ICRA",
-"score": 3.7073170731707314,
+"score": 3.6893203883495143,
 "why": "50 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations",
+"abstract": "Learning robot control policies from demonstrations typically requires action-labeled expert data, which is expensive to collect through teleoperation. We study a more practical setting in which expert demonstrations are available only as observation sequences without action labels, and only task-agnostic play data contains actions. We introduce continuous latent action models (CLAM), a framework that infers continuous latent actions between consecutive observations using self-supervised dynamics prediction. To ground these latent actions into executable motor commands, CLAM jointly trains an action decoder using a small amount of task-agnostic play data. We show that continuous latent actions combined with this joint training are essential for high-dimensional continuous control. Across DMControl locomotion, MetaWorld manipulation, and real-world WidowX robot tasks, CLAM improves average task success rates by 2−3× over prior latentaction baselines and approaches behavior cloning trained with privileged expert action labels. Our results demonstrate that effective robot policies can be learned from unlabeled demonstrations and deployed on real hardware without collecting expert action-labeled data. Videos and code are available at clamrobot.github.io.",
+"arxiv": "2505.04999",
+"doi": "10.1109/IROS61738.2026.11776116",
+"link": "https://www.semanticscholar.org/paper/b44a7e1ffbe48e62c20d75ccac11e62764680f9d",
+"authors": [
+"Anthony Liang",
+"Pavel Czempin",
+"Matthew K. Hong",
+"Yu-Tai Zhou",
+"Jing-Zhen Wang",
+"Erdem Biyik",
+"Stephen Tu"
+],
+"date": "2025-05-08",
+"venue": "IROS",
+"score": 3.648,
+"why": "72 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Dexora: Open-source VLA for High-DoF Bimanual Dexterity",
@@ -3710,28 +3735,8 @@
 ],
 "date": "2026-05-18",
 "venue": "ICRA",
-"score": 3.6807174887892375,
+"score": 3.6479999999999997,
 "why": "27 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "CLAM: Continuous Latent Action Models for Robot Learning from Unlabeled Demonstrations",
-"abstract": "Learning robot control policies from demonstrations typically requires action-labeled expert data, which is expensive to collect through teleoperation. We study a more practical setting in which expert demonstrations are available only as observation sequences without action labels, and only task-agnostic play data contains actions. We introduce continuous latent action models (CLAM), a framework that infers continuous latent actions between consecutive observations using self-supervised dynamics prediction. To ground these latent actions into executable motor commands, CLAM jointly trains an action decoder using a small amount of task-agnostic play data. We show that continuous latent actions combined with this joint training are essential for high-dimensional continuous control. Across DMControl locomotion, MetaWorld manipulation, and real-world WidowX robot tasks, CLAM improves average task success rates by 2−3× over prior latentaction baselines and approaches behavior cloning trained with privileged expert action labels. Our results demonstrate that effective robot policies can be learned from unlabeled demonstrations and deployed on real hardware without collecting expert action-labeled data. Videos and code are available at clamrobot.github.io.",
-"arxiv": "2505.04999",
-"doi": "10.1109/IROS61738.2026.11776116",
-"link": "https://www.semanticscholar.org/paper/b44a7e1ffbe48e62c20d75ccac11e62764680f9d",
-"authors": [
-"Anthony Liang",
-"Pavel Czempin",
-"Matthew K. Hong",
-"Yu-Tai Zhou",
-"Jing-Zhen Wang",
-"Erdem Biyik",
-"Stephen Tu"
-],
-"date": "2025-05-08",
-"venue": "IROS",
-"score": 3.6602006688963207,
-"why": "72 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ULTRA: Unified Multimodal Control for Autonomous Humanoid Whole-Body Loco-Manipulation",
@@ -3750,7 +3755,7 @@
 ],
 "date": "2026-03-03",
 "venue": "IROS",
-"score": 3.6602006688963207,
+"score": 3.635880398671096,
 "why": "36 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3769,7 +3774,7 @@
 ],
 "date": "2025-01-08",
 "venue": "ICRA",
-"score": 3.641225626740947,
+"score": 3.6311111111111107,
 "why": "86 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3789,7 +3794,7 @@
 ],
 "date": "2025-05-13",
 "venue": "CoRL",
-"score": 3.6397976391231026,
+"score": 3.6275630252100837,
 "why": "71 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3808,7 +3813,7 @@
 ],
 "date": "2025-05-13",
 "venue": "CoRL",
-"score": 3.6397976391231026,
+"score": 3.6275630252100837,
 "why": "71 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3831,7 +3836,7 @@
 ],
 "date": "2025-09-23",
 "venue": "RA-L",
-"score": 3.634782608695652,
+"score": 3.619047619047619,
 "why": "55 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3850,31 +3855,8 @@
 ],
 "date": "2025-02-23",
 "venue": "CoRL",
-"score": 3.619047619047619,
+"score": 3.608308605341246,
 "why": "80 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "HapticVLA: Contact-Rich Manipulation via Vision-Language-Action Model without Inference-Time Tactile Sensing",
-"abstract": "Tactile sensing is a crucial capability for Vision-Language-Action (VLA) architectures, as it enables dexterous and safe manipulation in contact-rich tasks. However, reliance on dedicated tactile hardware increases costs and reduces reproducibility across robotic platforms. We argue that tactile-aware manipulation can be learned offline and deployed without direct haptic feedback at inference. To this end, we present HapticVLA, which proceeds in two tightly coupled stages: Safety-Aware Reward-Weighted Flow Matching (SA-RWFM) and Tactile Distillation (TD). SA-RWFM trains a flow-matching action expert that incorporates precomputed, safety-aware tactile rewards, penalizing excessive grasping force and suboptimal grasping trajectories. TD further transfers this tactile-aware capability into a conventional VLA: we distill a compact tactile token from the SA-RWFM teacher and train a student VLA to predict that token from vision and state modalities, enabling tactile-aware action generation at inference without requiring on-board tactile sensors. This design preserves contact-rich tactile-aware reasoning within VLA while removing the need for on-board tactile sensors during deployment. In real-world experiments, HapticVLA achieves a mean success rate of 86.7%, consistently outperforming baseline VLAs — including versions provided with direct tactile feedback at inference. All code, models, datasets, and a digital twin of our setup are available on the Project website.",
-"arxiv": "2603.15257",
-"doi": "10.1109/IROS61738.2026.11777360",
-"link": "https://www.semanticscholar.org/paper/aebc2bcbedea71482322f8ce5fa69a558a71d1e6",
-"authors": [
-"Konstantin Gubernatorov",
-"Mikhail Sannikov",
-"Ilya Mikhalchuk",
-"Egor Kuznetsov",
-"Makar Artemov",
-"Ogunwoye Faith Oluwatobi",
-"Marcelino Julio Fernando",
-"Artem Asanov",
-"Ziang Guo",
-"D. Tsetserukou"
-],
-"date": "2026-03-16",
-"venue": "IROS",
-"score": 3.613986013986014,
-"why": "34 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Shortcut Learning in Generalist Robot Policies: The Role of Dataset Diversity and Fragmentation",
@@ -3892,7 +3874,7 @@
 ],
 "date": "2025-08-08",
 "venue": "CoRL",
-"score": 3.6047430830039526,
+"score": 3.5905511811023616,
 "why": "60 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3913,7 +3895,7 @@
 ],
 "date": "2025-06-23",
 "venue": "CoRL",
-"score": 3.579710144927536,
+"score": 3.5667870036101084,
 "why": "65 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3935,7 +3917,7 @@
 ],
 "date": "2025-06-20",
 "venue": "RSS",
-"score": 3.5603603603603604,
+"score": 3.5475763016157984,
 "why": "65 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3952,7 +3934,7 @@
 ],
 "date": "2025-10-16",
 "venue": "ICRA",
-"score": 3.5478260869565217,
+"score": 3.5316628701594532,
 "why": "51 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -3974,8 +3956,87 @@
 ],
 "date": "2025-10-23",
 "venue": "ICRA",
-"score": 3.5348837209302326,
+"score": 3.518518518518518,
 "why": "50 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Learning Getting-Up Policies for Real-World Humanoid Robots",
+"abstract": "Automatic fall recovery is a crucial prerequisite before humanoid robots can be reliably deployed. Hand-designing controllers for getting up is difficult because of the varied configurations a humanoid can end up in after a fall and the challenging terrains humanoid robots are expected to operate on. This paper develops a learning framework to produce controllers that enable humanoid robots to get up from varying configurations on varying terrains. Unlike previous successful applications of learning to humanoid locomotion, the getting-up task involves complex contact patterns (which necessitates accurately modeling of the collision geometry) and sparser rewards. We address these challenges through a two-phase approach that induces a curriculum. The first stage focuses on discovering a good getting-up trajectory under minimal constraints on smoothness or speed / torque limits. The second stage then refines the discovered motions into deployable (i.e. smooth and slow) motions that are robust to variations in initial configuration and terrains. We find these innovations enable a real-world G1 humanoid robot to get up from two main situations that we considered: a) lying face up and b) lying face down, both tested on flat, deformable, slippery surfaces and slopes (e.g., sloppy grass and snowfield). This is one of the first successful demonstrations of learned getting-up policies for human-sized humanoid robots in the real world.",
+"arxiv": "2502.12152",
+"doi": "10.48550/arXiv.2502.12152",
+"link": "https://www.semanticscholar.org/paper/44b8b319e89011fa59ce42d16107bf1bd7a1f3e1",
+"authors": [
+"Xia-Lin He",
+"Runpei Dong",
+"Zi-Xuan Chen",
+"Saurabh Gupta"
+],
+"date": "2025-02-17",
+"venue": "RSS",
+"score": 3.487058823529412,
+"why": "78 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "CAST: Counterfactual Labels Improve Instruction Following in Vision-Language-Action Models",
+"abstract": "Generalist robots should be able to understand andfollow user instructions. Despite providing a powerful architecture for mapping open-vocabulary language instructions to robot actions, current vision-language-action (VLA) models struggle to follow fine-grained commands. One cause for this is a lack of semantic diversity and language grounding in existing robot datasets and, specifically, a lack of fine-grained task diversity for similar observations. To address this, we present a novel method to augment existing robot datasets by leveraging vision-language models to create counterfactual labels. By augmenting existing datasets with these labels, we increase the diversity and granularity of language grounding for robot datasets, ultimately improving the language-following capabilities of VLAs. We evaluate the resulting model’s ability to follow language instructions, ranging from simple object-centric commands to complex referential tasks, by conducting vision-language navigation experiments in 3 different indoor and outdoor environments. Our experiments show that counterfactual relabeling (without additional data collection) significantly improves instruction-following in VLA policies, outperforming state-of-the-art methods and doubling the success rate compared to VLAs trained on unaugmented data. We also evaluate our method for manipulation VLAs and find a similar gain in performance on tasks with distractors.",
+"arxiv": "2508.13446",
+"doi": "10.1109/LRA.2026.3726383",
+"link": "https://www.semanticscholar.org/paper/03bf2ac9be967451ca140d8650285828e3cd574c",
+"authors": [
+"C. Glossop",
+"William Chen",
+"Arjun Bhorkar",
+"Dhruv Shah",
+"S. Levine"
+],
+"date": "2025-08-19",
+"venue": "RA-L",
+"score": 3.486519114688129,
+"why": "57 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "UAV-VLA: Vision-Language-Action System for Large Scale Aerial Mission Generation",
+"abstract": "The UAV-VLA (Visual-Language-Action) system is a tool designed to facilitate communication with aerial robots. By integrating satellite imagery processing with the Visual Language Model (VLM) and the powerful capabilities of GPT, UAV-VLA enables users to generate general flight paths-and-action plans through simple text requests. This system leverages the rich contextual information provided by satellite images, allowing for enhanced decision-making and mission planning. The combination of visual analysis by VLM and natural language processing by GPT can provide the user with the path-and-action set, making aerial operations more efficient and accessible. The newly developed method showed the difference in the length of the created trajectory in 22% and the mean error in finding the objects of interest on a map in 34.22 m by Euclidean distance in the K-Nearest Neighbors (KNN) approach. Additionally, the UAV-VLA system generates all flight plans in just 5 minutes and 24 seconds, making it 6.5 times faster than an experienced human operator. The code is available here: https://github.com/sautenich/uav-vla",
+"arxiv": "2501.05014",
+"doi": "10.1109/HRI61500.2025.10974117",
+"link": "https://www.semanticscholar.org/paper/d1da580e72e9079d19c00a9f6b2980c94d7696ef",
+"authors": [
+"Oleg Sautenkov",
+"Yasheerah Yaqoot",
+"Artem Lykov",
+"Muhammad Ahsan Mustafa",
+"Grik Tadevosyan",
+"Aibek Akhmetkazy",
+"Miguel Altamirano Cabrera",
+"Mikhail Martynov",
+"S. Karaf",
+"D. Tsetserukou"
+],
+"date": "2025-01-09",
+"venue": "HRI",
+"score": 3.4670375521557717,
+"why": "82 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Articulate AnyMesh: Open-Vocabulary 3D Articulated Objects Modeling",
+"abstract": "3D articulated objects modeling has long been a challenging problem, since it requires to capture both accurate surface geometries and semantically meaningful and spatially precise structures, parts, and joints. Existing methods heavily depend on training data from a limited set of handcrafted articulated object categories (e.g., cabinets and drawers), which restricts their ability to model a wide range of articulated objects in an open-vocabulary context. To address these limitations, we propose Articulate Anymesh, an automated framework that is able to convert any rigid 3D mesh into its articulated counterpart in an open-vocabulary manner. Given a 3D mesh, our framework utilizes advanced Vision-Language Models and visual prompting techniques to extract semantic information, allowing for both the segmentation of object parts and the construction of functional joints. Our experiments show that Articulate Anymesh can generate large-scale, high-quality 3D articulated objects, including tools, toys, mechanical devices, and vehicles, significantly expanding the coverage of existing 3D articulated object datasets. Additionally, we show that these generated assets can facilitate the acquisition of new articulated object manipulation skills in simulation, which can then be transferred to a real robotic system. Our Github website is https://articulate-anymesh.github.io.",
+"arxiv": "2502.02590",
+"doi": "10.48550/arXiv.2502.02590",
+"link": "https://www.semanticscholar.org/paper/373c49b21ff6b68ab4c0ab825fb182802262e5d5",
+"authors": [
+"Xiao-Wen Qiu",
+"Jin-Cheng Yang",
+"Yian Wang",
+"Zhe-Huan Chen",
+"Yu-Fei Wang",
+"T. Wang",
+"Zhou Xian",
+"Chuang Gan"
+],
+"date": "2025-02-04",
+"venue": "CoRL",
+"score": 3.4655122655122654,
+"why": "79 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Evolution of humanoid locomotion control",
@@ -4000,87 +4061,8 @@
 ],
 "date": "2026-08-19",
 "venue": "Science Robotics",
-"score": 3.5076923076923077,
+"score": 3.4545454545454546,
 "why": "15 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "CAST: Counterfactual Labels Improve Instruction Following in Vision-Language-Action Models",
-"abstract": "Generalist robots should be able to understand andfollow user instructions. Despite providing a powerful architecture for mapping open-vocabulary language instructions to robot actions, current vision-language-action (VLA) models struggle to follow fine-grained commands. One cause for this is a lack of semantic diversity and language grounding in existing robot datasets and, specifically, a lack of fine-grained task diversity for similar observations. To address this, we present a novel method to augment existing robot datasets by leveraging vision-language models to create counterfactual labels. By augmenting existing datasets with these labels, we increase the diversity and granularity of language grounding for robot datasets, ultimately improving the language-following capabilities of VLAs. We evaluate the resulting model’s ability to follow language instructions, ranging from simple object-centric commands to complex referential tasks, by conducting vision-language navigation experiments in 3 different indoor and outdoor environments. Our experiments show that counterfactual relabeling (without additional data collection) significantly improves instruction-following in VLA policies, outperforming state-of-the-art methods and doubling the success rate compared to VLAs trained on unaugmented data. We also evaluate our method for manipulation VLAs and find a similar gain in performance on tasks with distractors.",
-"arxiv": "2508.13446",
-"doi": "10.1109/LRA.2026.3726383",
-"link": "https://www.semanticscholar.org/paper/03bf2ac9be967451ca140d8650285828e3cd574c",
-"authors": [
-"C. Glossop",
-"William Chen",
-"Arjun Bhorkar",
-"Dhruv Shah",
-"S. Levine"
-],
-"date": "2025-08-19",
-"venue": "RA-L",
-"score": 3.5006060606060605,
-"why": "57 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Learning Getting-Up Policies for Real-World Humanoid Robots",
-"abstract": "Automatic fall recovery is a crucial prerequisite before humanoid robots can be reliably deployed. Hand-designing controllers for getting up is difficult because of the varied configurations a humanoid can end up in after a fall and the challenging terrains humanoid robots are expected to operate on. This paper develops a learning framework to produce controllers that enable humanoid robots to get up from varying configurations on varying terrains. Unlike previous successful applications of learning to humanoid locomotion, the getting-up task involves complex contact patterns (which necessitates accurately modeling of the collision geometry) and sparser rewards. We address these challenges through a two-phase approach that induces a curriculum. The first stage focuses on discovering a good getting-up trajectory under minimal constraints on smoothness or speed / torque limits. The second stage then refines the discovered motions into deployable (i.e. smooth and slow) motions that are robust to variations in initial configuration and terrains. We find these innovations enable a real-world G1 humanoid robot to get up from two main situations that we considered: a) lying face up and b) lying face down, both tested on flat, deformable, slippery surfaces and slopes (e.g., sloppy grass and snowfield). This is one of the first successful demonstrations of learned getting-up policies for human-sized humanoid robots in the real world.",
-"arxiv": "2502.12152",
-"doi": "10.48550/arXiv.2502.12152",
-"link": "https://www.semanticscholar.org/paper/44b8b319e89011fa59ce42d16107bf1bd7a1f3e1",
-"authors": [
-"Xia-Lin He",
-"Runpei Dong",
-"Zi-Xuan Chen",
-"Saurabh Gupta"
-],
-"date": "2025-02-17",
-"venue": "RSS",
-"score": 3.4973451327433627,
-"why": "78 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "UAV-VLA: Vision-Language-Action System for Large Scale Aerial Mission Generation",
-"abstract": "The UAV-VLA (Visual-Language-Action) system is a tool designed to facilitate communication with aerial robots. By integrating satellite imagery processing with the Visual Language Model (VLM) and the powerful capabilities of GPT, UAV-VLA enables users to generate general flight paths-and-action plans through simple text requests. This system leverages the rich contextual information provided by satellite images, allowing for enhanced decision-making and mission planning. The combination of visual analysis by VLM and natural language processing by GPT can provide the user with the path-and-action set, making aerial operations more efficient and accessible. The newly developed method showed the difference in the length of the created trajectory in 22% and the mean error in finding the objects of interest on a map in 34.22 m by Euclidean distance in the K-Nearest Neighbors (KNN) approach. Additionally, the UAV-VLA system generates all flight plans in just 5 minutes and 24 seconds, making it 6.5 times faster than an experienced human operator. The code is available here: https://github.com/sautenich/uav-vla",
-"arxiv": "2501.05014",
-"doi": "10.1109/HRI61500.2025.10974117",
-"link": "https://www.semanticscholar.org/paper/d1da580e72e9079d19c00a9f6b2980c94d7696ef",
-"authors": [
-"Oleg Sautenkov",
-"Yasheerah Yaqoot",
-"Artem Lykov",
-"Muhammad Ahsan Mustafa",
-"Grik Tadevosyan",
-"Aibek Akhmetkazy",
-"Miguel Altamirano Cabrera",
-"Mikhail Martynov",
-"S. Karaf",
-"D. Tsetserukou"
-],
-"date": "2025-01-09",
-"venue": "HRI",
-"score": 3.4767085076708506,
-"why": "82 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Articulate AnyMesh: Open-Vocabulary 3D Articulated Objects Modeling",
-"abstract": "3D articulated objects modeling has long been a challenging problem, since it requires to capture both accurate surface geometries and semantically meaningful and spatially precise structures, parts, and joints. Existing methods heavily depend on training data from a limited set of handcrafted articulated object categories (e.g., cabinets and drawers), which restricts their ability to model a wide range of articulated objects in an open-vocabulary context. To address these limitations, we propose Articulate Anymesh, an automated framework that is able to convert any rigid 3D mesh into its articulated counterpart in an open-vocabulary manner. Given a 3D mesh, our framework utilizes advanced Vision-Language Models and visual prompting techniques to extract semantic information, allowing for both the segmentation of object parts and the construction of functional joints. Our experiments show that Articulate Anymesh can generate large-scale, high-quality 3D articulated objects, including tools, toys, mechanical devices, and vehicles, significantly expanding the coverage of existing 3D articulated object datasets. Additionally, we show that these generated assets can facilitate the acquisition of new articulated object manipulation skills in simulation, which can then be transferred to a real robotic system. Our Github website is https://articulate-anymesh.github.io.",
-"arxiv": "2502.02590",
-"doi": "10.48550/arXiv.2502.02590",
-"link": "https://www.semanticscholar.org/paper/373c49b21ff6b68ab4c0ab825fb182802262e5d5",
-"authors": [
-"Xiao-Wen Qiu",
-"Jin-Cheng Yang",
-"Yian Wang",
-"Zhe-Huan Chen",
-"Yu-Fei Wang",
-"T. Wang",
-"Zhou Xian",
-"Chuang Gan"
-],
-"date": "2025-02-04",
-"venue": "CoRL",
-"score": 3.4755426917510857,
-"why": "79 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Visual-tactile pretraining and online multitask learning for humanlike manipulation dexterity",
@@ -4102,7 +4084,7 @@
 ],
 "date": "2026-01-28",
 "venue": "Science Robotics",
-"score": 3.469069069069069,
+"score": 3.4483582089552236,
 "why": "38 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4121,8 +4103,26 @@
 ],
 "date": "2026-02-04",
 "venue": "RSS",
-"score": 3.4503067484662573,
+"score": 3.4292682926829263,
 "why": "37 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "DexForce: Extracting Force-Informed Actions From Kinesthetic Demonstrations for Dexterous Manipulation",
+"abstract": "Imitation learning requires high-quality demonstrations consisting of sequences of state-action pairs. For contact-rich dexterous manipulation tasks that require dexterity, the actions in these state-action pairs must produce the right forces. Current widely-used methods for collecting dexterous manipulation demonstrations are difficult to use for demonstrating contact-rich tasks due to unintuitive human-to-robot motion retargeting and the lack of direct haptic feedback. Motivated by these concerns, we propose DexForce. DexForce leverages contact forces, measured during kinesthetic demonstrations, to compute force-informed actions for policy learning. We collect demonstrations for six tasks and show that policies trained on our force-informed actions achieve an average success rate of 76% across all tasks. In contrast, policies trained directly on actions that do not account for contact forces have near-zero success rates. We also conduct a study ablating the inclusion of force data in policy observations. We find that while using force data never hurts policy performance, it helps most for tasks that require advanced levels of precision and coordination, like opening an AirPods case and unscrewing a nut.",
+"arxiv": "2501.10356",
+"doi": "10.1109/LRA.2025.3568318",
+"link": "https://www.semanticscholar.org/paper/a50d39814913d8dd9db23932922f759678842b66",
+"authors": [
+"Claire Chen",
+"Zhongchun Yu",
+"Hojung Choi",
+"M. Cutkosky",
+"Jeannette Bohg"
+],
+"date": "2025-01-17",
+"venue": "RA-L",
+"score": 3.420534458509142,
+"why": "80 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "ImplicitRDP: An End-to-End Visual-Force Diffusion Policy With Structural Slow-Fast Learning",
@@ -4143,26 +4143,8 @@
 ],
 "date": "2025-12-11",
 "venue": "RA-L",
-"score": 3.4309711286089235,
+"score": 3.413054830287206,
 "why": "43 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "DexForce: Extracting Force-Informed Actions From Kinesthetic Demonstrations for Dexterous Manipulation",
-"abstract": "Imitation learning requires high-quality demonstrations consisting of sequences of state-action pairs. For contact-rich dexterous manipulation tasks that require dexterity, the actions in these state-action pairs must produce the right forces. Current widely-used methods for collecting dexterous manipulation demonstrations are difficult to use for demonstrating contact-rich tasks due to unintuitive human-to-robot motion retargeting and the lack of direct haptic feedback. Motivated by these concerns, we propose DexForce. DexForce leverages contact forces, measured during kinesthetic demonstrations, to compute force-informed actions for policy learning. We collect demonstrations for six tasks and show that policies trained on our force-informed actions achieve an average success rate of 76% across all tasks. In contrast, policies trained directly on actions that do not account for contact forces have near-zero success rates. We also conduct a study ablating the inclusion of force data in policy observations. We find that while using force data never hurts policy performance, it helps most for tasks that require advanced levels of precision and coordination, like opening an AirPods case and unscrewing a nut.",
-"arxiv": "2501.10356",
-"doi": "10.1109/LRA.2025.3568318",
-"link": "https://www.semanticscholar.org/paper/a50d39814913d8dd9db23932922f759678842b66",
-"authors": [
-"Claire Chen",
-"Zhongchun Yu",
-"Hojung Choi",
-"M. Cutkosky",
-"Jeannette Bohg"
-],
-"date": "2025-01-17",
-"venue": "RA-L",
-"score": 3.43018335684062,
-"why": "80 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "KungfuBot2: Learning Versatile Motion Skills for Humanoid Whole-Body Control",
@@ -4181,7 +4163,7 @@
 ],
 "date": "2025-09-20",
 "venue": "ICRA",
-"score": 3.4142548596112308,
+"score": 3.399569892473118,
 "why": "52 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4208,8 +4190,24 @@
 ],
 "date": "2025-07-01",
 "venue": "ICRA",
-"score": 3.4088235294117646,
+"score": 3.396336996336996,
 "why": "61 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Uncertainty-aware Latent Safety Filters for Avoiding Out-of-Distribution Failures",
+"abstract": "Recent advances in generative world models have enabled classical safe control methods, such as Hamilton-Jacobi (HJ) reachability, to generalize to complex robotic systems operating directly from high-dimensional sensor observations. However, obtaining comprehensive coverage of all safety-critical scenarios during world model training is extremely challenging. As a result, latent safety filters built on top of these models may miss novel hazards and even fail to prevent known ones, overconfidently misclassifying risky out-of-distribution (OOD) situations as safe. To address this, we introduce an uncertainty-aware latent safety filter that proactively steers robots away from both known and unseen failures. Our key idea is to use the world model's epistemic uncertainty as a proxy for identifying unseen potential hazards. We propose a principled method to detect OOD world model predictions by calibrating an uncertainty threshold via conformal prediction. By performing reachability analysis in an augmented state space-spanning both the latent representation and the epistemic uncertainty-we synthesize a latent safety filter that can reliably safeguard arbitrary policies from both known and unseen safety hazards. In simulation and hardware experiments on vision-based control tasks with a Franka manipulator, we show that our uncertainty-aware safety filter preemptively detects potential unsafe scenarios and reliably proposes safe, in-distribution actions. Video results can be found on the project website at https://cmu-intentlab.github.io/UNISafe",
+"arxiv": "2505.00779",
+"doi": "10.48550/arXiv.2505.00779",
+"link": "https://www.semanticscholar.org/paper/459c0fa2605be2c3e4febc7f95b6178d9760809a",
+"authors": [
+"Junwon Seo",
+"Kensuke Nakamura",
+"A. Bajcsy"
+],
+"date": "2025-05-01",
+"venue": "CoRL",
+"score": 3.3555189456342664,
+"why": "67 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "CRAB-EDM: A Multi-Modal Underwater Crab-Inspired Robot With Temporally Sequenced Electro-Discharge Modulation",
@@ -4228,24 +4226,8 @@
 ],
 "date": "2026-04-01",
 "venue": "RA-L",
-"score": 3.3777777777777778,
+"score": 3.3529411764705883,
 "why": "30 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Uncertainty-aware Latent Safety Filters for Avoiding Out-of-Distribution Failures",
-"abstract": "Recent advances in generative world models have enabled classical safe control methods, such as Hamilton-Jacobi (HJ) reachability, to generalize to complex robotic systems operating directly from high-dimensional sensor observations. However, obtaining comprehensive coverage of all safety-critical scenarios during world model training is extremely challenging. As a result, latent safety filters built on top of these models may miss novel hazards and even fail to prevent known ones, overconfidently misclassifying risky out-of-distribution (OOD) situations as safe. To address this, we introduce an uncertainty-aware latent safety filter that proactively steers robots away from both known and unseen failures. Our key idea is to use the world model's epistemic uncertainty as a proxy for identifying unseen potential hazards. We propose a principled method to detect OOD world model predictions by calibrating an uncertainty threshold via conformal prediction. By performing reachability analysis in an augmented state space-spanning both the latent representation and the epistemic uncertainty-we synthesize a latent safety filter that can reliably safeguard arbitrary policies from both known and unseen safety hazards. In simulation and hardware experiments on vision-based control tasks with a Franka manipulator, we show that our uncertainty-aware safety filter preemptively detects potential unsafe scenarios and reliably proposes safe, in-distribution actions. Video results can be found on the project website at https://cmu-intentlab.github.io/UNISafe",
-"arxiv": "2505.00779",
-"doi": "10.48550/arXiv.2505.00779",
-"link": "https://www.semanticscholar.org/paper/459c0fa2605be2c3e4febc7f95b6178d9760809a",
-"authors": [
-"Junwon Seo",
-"Kensuke Nakamura",
-"A. Bajcsy"
-],
-"date": "2025-05-01",
-"venue": "CoRL",
-"score": 3.3666115702479336,
-"why": "67 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "EMMA: Scaling Mobile Manipulation via Egocentric Human Data",
@@ -4265,7 +4247,7 @@
 ],
 "date": "2025-09-04",
 "venue": "RA-L",
-"score": 3.3636743215031313,
+"score": 3.3496881496881494,
 "why": "53 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4282,7 +4264,7 @@
 ],
 "date": "2025-05-14",
 "venue": "CoRL",
-"score": 3.337837837837838,
+"score": 3.3265993265993266,
 "why": "65 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4300,62 +4282,8 @@
 ],
 "date": "2025-03-11",
 "venue": "CoRL",
-"score": 3.3365853658536584,
+"score": 3.3264437689969606,
 "why": "72 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding",
-"abstract": "Achieving agile and generalized legged locomotion across terrains requires tight integration of perception and control, especially under occlusions and sparse footholds. Existing methods have demonstrated agility on parkour courses but often rely on end-to-end sensorimotor models with limited generalization and interpretability. By contrast, methods targeting generalized locomotion typically exhibit limited agility and struggle with visual occlusions. We introduce a unified reinforcement learning (RL) framework for agile and generalized locomotion that incorporates a novel attention-based map encoder in the control policy. This encoder extracts local and global mapping features and uses attention mechanisms to focus on salient regions, producing an interpretable and generalized embedding for RL-based control. We further propose a learning-based mapping pipeline that provides fast, uncertainty-aware terrain representations robust to noise and occlusions, serving as policy inputs. It uses neural networks to convert depth observations into local elevations with uncertainties, and fuses them with odometry. The pipeline also integrates with parallel simulation so that we can train controllers with online mapping, aiding sim-to-real transfer. We validate our framework with the proposed mapping pipeline on a quadruped and a biped robot, and the resulting controllers demonstrate strong agility and generalization to unseen terrains in simulation and in real-world experiments.",
-"arxiv": "2601.08485",
-"doi": "10.1109/TRO.2026.3742243",
-"link": "https://www.semanticscholar.org/paper/72d2f8ffebec663243392ea26229b56c5900df79",
-"authors": [
-"Chong Zhang",
-"Victor Klemm",
-"Fan Yang",
-"Marco Hutter"
-],
-"date": "2026-01-13",
-"venue": "T-RO",
-"score": 3.3195402298850576,
-"why": "38 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "SoftMimic: Learning Compliant Whole-body Control from Examples",
-"abstract": "We introduce SoftMimic, a framework for learning compliant whole-body control policies for humanoid robots from example motions. Imitating human motions with reinforcement learning allows humanoids to quickly learn new skills, but existing methods incentivize stiff control that aggressively corrects deviations from a reference motion, leading to brittle and unsafe behavior when the robot encounters unexpected contacts. In contrast, SoftMimic enables robots to respond compliantly to external forces while maintaining balance and posture. Our approach leverages an inverse kinematics solver to generate an augmented dataset of feasible compliant motions, which we use to train a reinforcement learning policy. By rewarding the policy for matching compliant responses rather than rigidly tracking the reference motion, SoftMimic learns to absorb disturbances and generalize to varied tasks from a single motion clip. We validate our method through simulations and real-world experiments, demonstrating safe and effective interaction with the environment.",
-"arxiv": "2510.17792",
-"doi": "10.1109/ICRA57385.2026.11696338",
-"link": "https://www.semanticscholar.org/paper/459b4746d95f6fdf6fae6510389259c4c97b75bf",
-"authors": [
-"G. Margolis",
-"Michelle Wang",
-"Nolan Fey",
-"Pulkit Agrawal"
-],
-"date": "2025-10-20",
-"venue": "ICRA",
-"score": 3.299769053117783,
-"why": "47 citations, among the most cited recent papers at the main robotics venues"
-},
-{
-"title": "X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real",
-"abstract": "Human videos offer a scalable way to train robot manipulation policies, but lack the action labels needed by standard imitation learning algorithms. Existing cross-embodiment approaches try to map human motion to robot actions, but often fail when the embodiments differ significantly. We propose X-Sim, a real-to-sim-to-real framework that uses object motion as a dense and transferable signal for learning robot policies. X-Sim starts by reconstructing a photorealistic simulation from an RGBD human video and tracking object trajectories to define object-centric rewards. These rewards are used to train a reinforcement learning (RL) policy in simulation. The learned policy is then distilled into an image-conditioned diffusion policy using synthetic rollouts rendered with varied viewpoints and lighting. To transfer to the real world, X-Sim introduces an online domain adaptation technique that aligns real and simulated observations during deployment. Importantly, X-Sim does not require any robot teleoperation data. We evaluate it across 5 manipulation tasks in 2 environments and show that it: (1) improves task progress by 30% on average over hand-tracking and sim-to-real baselines, (2) matches behavior cloning with 10x less data collection time, and (3) generalizes to new camera viewpoints and test-time changes. Code and videos are available at https://portal-cornell.github.io/X-Sim/.",
-"arxiv": "2505.07096",
-"doi": "10.48550/arXiv.2505.07096",
-"link": "https://www.semanticscholar.org/paper/1e8333cf85e6052f1718f27760d2d9d3e411acc9",
-"authors": [
-"Prithwish Dan",
-"K. Kedia",
-"Angela Chao",
-"Edward Weiyi Duan",
-"Maximus Adrian Pace",
-"Wei-Chiu Ma",
-"Sanjiban Choudhury"
-],
-"date": "2025-05-11",
-"venue": "CoRL",
-"score": 3.2699159663865545,
-"why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "Tactile Beyond Pixels: Multisensory Touch Representations for Robot Manipulation",
@@ -4378,8 +4306,62 @@
 ],
 "date": "2025-06-17",
 "venue": "CoRL",
-"score": 3.2688172043010755,
-"why": "60 citations, among the most cited recent papers at the main robotics venues"
+"score": 3.3114285714285714,
+"why": "61 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "Agile and Generalized Legged Locomotion via Attention-Based Neural Map Encoding",
+"abstract": "Achieving agile and generalized legged locomotion across terrains requires tight integration of perception and control, especially under occlusions and sparse footholds. Existing methods have demonstrated agility on parkour courses but often rely on end-to-end sensorimotor models with limited generalization and interpretability. By contrast, methods targeting generalized locomotion typically exhibit limited agility and struggle with visual occlusions. We introduce a unified reinforcement learning (RL) framework for agile and generalized locomotion that incorporates a novel attention-based map encoder in the control policy. This encoder extracts local and global mapping features and uses attention mechanisms to focus on salient regions, producing an interpretable and generalized embedding for RL-based control. We further propose a learning-based mapping pipeline that provides fast, uncertainty-aware terrain representations robust to noise and occlusions, serving as policy inputs. It uses neural networks to convert depth observations into local elevations with uncertainties, and fuses them with odometry. The pipeline also integrates with parallel simulation so that we can train controllers with online mapping, aiding sim-to-real transfer. We validate our framework with the proposed mapping pipeline on a quadruped and a biped robot, and the resulting controllers demonstrate strong agility and generalization to unseen terrains in simulation and in real-world experiments.",
+"arxiv": "2601.08485",
+"doi": "10.1109/TRO.2026.3742243",
+"link": "https://www.semanticscholar.org/paper/72d2f8ffebec663243392ea26229b56c5900df79",
+"authors": [
+"Chong Zhang",
+"Victor Klemm",
+"Fan Yang",
+"Marco Hutter"
+],
+"date": "2026-01-13",
+"venue": "T-RO",
+"score": 3.3005714285714283,
+"why": "38 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "SoftMimic: Learning Compliant Whole-body Control from Examples",
+"abstract": "We introduce SoftMimic, a framework for learning compliant whole-body control policies for humanoid robots from example motions. Imitating human motions with reinforcement learning allows humanoids to quickly learn new skills, but existing methods incentivize stiff control that aggressively corrects deviations from a reference motion, leading to brittle and unsafe behavior when the robot encounters unexpected contacts. In contrast, SoftMimic enables robots to respond compliantly to external forces while maintaining balance and posture. Our approach leverages an inverse kinematics solver to generate an augmented dataset of feasible compliant motions, which we use to train a reinforcement learning policy. By rewarding the policy for matching compliant responses rather than rigidly tracking the reference motion, SoftMimic learns to absorb disturbances and generalize to varied tasks from a single motion clip. We validate our method through simulations and real-world experiments, demonstrating safe and effective interaction with the environment.",
+"arxiv": "2510.17792",
+"doi": "10.1109/ICRA57385.2026.11696338",
+"link": "https://www.semanticscholar.org/paper/459b4746d95f6fdf6fae6510389259c4c97b75bf",
+"authors": [
+"G. Margolis",
+"Michelle Wang",
+"Nolan Fey",
+"Pulkit Agrawal"
+],
+"date": "2025-10-20",
+"venue": "ICRA",
+"score": 3.2845977011494254,
+"why": "47 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "X-Sim: Cross-Embodiment Learning via Real-to-Sim-to-Real",
+"abstract": "Human videos offer a scalable way to train robot manipulation policies, but lack the action labels needed by standard imitation learning algorithms. Existing cross-embodiment approaches try to map human motion to robot actions, but often fail when the embodiments differ significantly. We propose X-Sim, a real-to-sim-to-real framework that uses object motion as a dense and transferable signal for learning robot policies. X-Sim starts by reconstructing a photorealistic simulation from an RGBD human video and tracking object trajectories to define object-centric rewards. These rewards are used to train a reinforcement learning (RL) policy in simulation. The learned policy is then distilled into an image-conditioned diffusion policy using synthetic rollouts rendered with varied viewpoints and lighting. To transfer to the real world, X-Sim introduces an online domain adaptation technique that aligns real and simulated observations during deployment. Importantly, X-Sim does not require any robot teleoperation data. We evaluate it across 5 manipulation tasks in 2 environments and show that it: (1) improves task progress by 30% on average over hand-tracking and sim-to-real baselines, (2) matches behavior cloning with 10x less data collection time, and (3) generalizes to new camera viewpoints and test-time changes. Code and videos are available at https://portal-cornell.github.io/X-Sim/.",
+"arxiv": "2505.07096",
+"doi": "10.48550/arXiv.2505.07096",
+"link": "https://www.semanticscholar.org/paper/1e8333cf85e6052f1718f27760d2d9d3e411acc9",
+"authors": [
+"Prithwish Dan",
+"K. Kedia",
+"Angela Chao",
+"Edward Weiyi Duan",
+"Maximus Adrian Pace",
+"Wei-Chiu Ma",
+"Sanjiban Choudhury"
+],
+"date": "2025-05-11",
+"venue": "CoRL",
+"score": 3.258961474036851,
+"why": "64 citations, among the most cited recent papers at the main robotics venues"
 },
 {
 "title": "OKVIS2-X: Open Keyframe-Based Visual-Inertial SLAM Configurable With Dense Depth or LiDAR, and GNSS",
@@ -4395,7 +4377,7 @@
 ],
 "date": "2025-10-06",
 "venue": "T-RO",
-"score": 3.264429530201342,
+"score": 3.2498886414253896,
 "why": "48 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4413,7 +4395,7 @@
 ],
 "date": "2025-01-15",
 "venue": "Science Robotics",
-"score": 3.249507735583685,
+"score": 3.24039270687237,
 "why": "76 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4432,7 +4414,7 @@
 ],
 "date": "2025-03-24",
 "venue": "IROS",
-"score": 3.2149300155520995,
+"score": 3.204961240310077,
 "why": "68 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4456,7 +4438,7 @@
 ],
 "date": "2025-06-13",
 "venue": "CoRL",
-"score": 3.191459074733096,
+"score": 3.180141843971631,
 "why": "59 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4481,7 +4463,7 @@
 ],
 "date": "2026-02-25",
 "venue": "RSS",
-"score": 3.1895081967213113,
+"score": 3.168729641693811,
 "why": "32 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4501,7 +4483,7 @@
 ],
 "date": "2025-09-03",
 "venue": "Science Robotics",
-"score": 3.1666666666666665,
+"score": 3.1535269709543567,
 "why": "50 citations, among the most cited recent papers at the main robotics venues"
 },
 {
@@ -4518,8 +4500,28 @@
 ],
 "date": "2025-03-11",
 "venue": "IROS",
-"score": 3.1512195121951216,
+"score": 3.141641337386018,
 "why": "68 citations, among the most cited recent papers at the main robotics venues"
+},
+{
+"title": "FD-VLA: Force-Distilled Vision-Language-Action Model for Contact-Rich Manipulation",
+"abstract": "Force sensing is a crucial modality for Vision-Language-Action (VLA) frameworks, as it enables fine-grained perception and dexterous manipulation in contact-rich tasks. We present Force-Distilled VLA (FD-VLA), a novel framework that integrates force awareness into contact-rich manipulation without relying on physical force sensors. The core of our approach is a Force Distillation Module (FDM), which distills force by mapping a learnable query token, conditioned on visual observations and robot states, into a predicted force token aligned with the latent representation of actual force signals. During inference, this distilled force token is injected into the pretrained VLM, enabling force-aware reasoning while preserving the integrity of its vision-language semantics. This design provides two key benefits: first, it allows practical deployment across a wide range of robots that lack expensive or fragile force-torque sensors, thereby reducing hardware cost and complexity; second, the FDM introduces an additional force-vision-state fusion prior to the VLM, which improves cross-modal alignment and enhances perception-action robustness in contact-rich scenarios. Surprisingly, our physical experiments show that the distilled force token outperforms direct sensor force measurements as well as other baselines, which highlights the effectiveness of this force-distilled VLA approach.",
+"arxiv": "2602.02142",
+"doi": "10.1109/ICRA57385.2026.11695889",
+"link": "https://www.semanticscholar.org/paper/84496e9c36fa5b863f5702abb1dbc5560ee7db5b",
+"authors": [
+"Rui-Teng Zhao",
+"Wen-Shuo Wang",
+"Yi-Chen Ma",
+"Xiao-Cong Li",
+"F. E. Tay",
+"Marcelo H. Ang",
+"Hai-Yue Zhu"
+],
+"date": "2026-02-02",
+"venue": "ICRA",
+"score": 3.132121212121212,
+"why": "34 citations, among the most cited recent papers at the main robotics venues"
 }
 ]
 }

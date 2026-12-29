@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-29",
+ "built": "2026-12-29T00:58+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
+   "url": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
+   "source": "New Atlas",
+   "date": "2026-12-28",
+   "summary": "A Cambridge study found first-time wearers of a robotic extra thumb could feel what it touched, and after a week their brains treated it more like a real finger. This suggests the brain readily accepts robotic body parts without implants."
+  },
+  {
+   "title": "Robotics roadmaps from around the world spotlight of the month: European Union",
+   "url": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+   "source": "Robohub",
+   "date": "2026-12-28",
+   "summary": "The article reviews EU robotics roadmaps, noting strong research output and industrial leaders but slower development than China and the US. Security, tech sovereignty and aging workforces are pushing the EU to accelerate."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2503.00200",
+   "title": "Unified Video Action Model",
+   "url": "https://arxiv.org/abs/2503.00200",
+   "authors": [
+    "Shuang Li",
+    "Yi-Huai Gao",
+    "Dorsa Sadigh",
+    "Shu-Ran Song"
+   ],
+   "date": "2025-02-28",
+   "venue": "RSS",
+   "why": "396 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Video-generation policies for robots were less accurate and slower than direct policy learning, so combining video and action models did not pay off."
+    },
+    {
+     "label": "Idea",
+     "text": "Learn one shared video-action latent, then decode actions and video with separate lightweight diffusion heads, skipping video generation at inference."
+    },
+    {
+     "label": "Result",
+     "text": "Matches task-specific methods on policy learning, forward and inverse dynamics, and video prediction, with faster action inference; no exact figures given."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robotics researchers wanting one general model for several tasks instead of separate specialized systems."
+    }
+   ]
+  },
+  {
+   "id": "2612.37610",
+   "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+   "url": "https://arxiv.org/abs/2612.37610",
+   "authors": [
+    "Geyi Fan",
+    "Yuji Wang",
+    "Yi Su",
+    "Tong Zhang",
+    "Shilin Ma",
+    "Mu Lin",
+    "Peilang Zou",
+    "Yansong Tang"
+   ],
+   "date": "2026-12-23",
+   "venue": "arXiv",
+   "why": "30 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robots given spoken task revisions could not switch tasks without resetting, and existing vision-language-action systems ignored interaction history and physical limits."
+    },
+    {
+     "label": "Idea",
+     "text": "SHINE wraps a vision-language-action executor with wording, planning, verification and recovery agents sharing time-indexed scene memory, plus self-improvement from failures."
+    },
+    {
+     "label": "Result",
+     "text": "Instruction success rose 63.83 points over the base policy on LIBERO-Goal-Switch; interaction success rose 41.19 points over an ASR plus agent baseline."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Teams building voice-controlled robots that must handle changing user requests mid-task."
+    }
+   ]
+  },
+  {
+   "id": "2604.07607",
+   "title": "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World",
+   "url": "https://arxiv.org/abs/2604.07607",
+   "authors": [
+    "Ryan Punamiya",
+    "Simar Kareer",
+    "Ze-Yi Liu",
+    "Joshua Citron",
+    "Ri-Zhao Qiu",
+    "Xiongyi Cai",
+    "Alexey Gavryushin",
+    "Jia-Qi Chen",
+    "Davide Liconti",
+    "Lawrence Y. Zhu",
+    "Patcharapong Aphiwetsa",
+    "Baoyu Li"
+   ],
+   "date": "2026-04-08",
+   "venue": "RSS",
+   "why": "148 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robot data is costly to collect, and existing human demonstration datasets are small, hard to extend, and split across institutions."
+    },
+    {
+     "label": "Idea",
+     "text": "A shared platform unifies collection, processing and access to egocentric human manipulation data, with standard formats and annotations."
+    },
+    {
+     "label": "Result",
+     "text": "1,362 hours, 80k episodes, 1,965 tasks, 240 scenes and 2,087 demonstrators; policy performance generally rises with more human data when aligned to robot objectives."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Labs and companies that want to train robot policies from human video instead of teleoperation."
+    }
+   ]
+  },
+  {
+   "id": "2612.31345",
+   "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+   "url": "https://arxiv.org/abs/2612.31345",
+   "authors": [
+    "Rui Li",
+    "Zexin He",
+    "Chengkai Jin",
+    "Zhi Hou",
+    "Xingang Pan"
+   ],
+   "date": "2026-12-18",
+   "venue": "arXiv",
+   "why": "21 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "There was no clear recipe for training open-source vision-language models into strong robot-use agents matching proprietary models."
+    },
+    {
+     "label": "Idea",
+     "text": "A simple tool harness plus reflective fine-tuning, which resumes exploration at the failure point and uses an audit agent's reflections to guide recovery."
+    },
+    {
+     "label": "Result",
+     "text": "80.9% success across four LIBERO-PRO suites, better ManiSkill3 generalization, and 5 to 50 times faster execution than prior reasoning-heavy methods."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Researchers seeking open-source robot agents that transfer from simulation to real arms."
+    }
+   ]
+  },
+  {
+   "id": "2505.12705",
+   "title": "DreamGen: Unlocking Generalization in Robot Learning through Video World Models",
+   "url": "https://arxiv.org/abs/2505.12705",
+   "authors": [
+    "Joel Jang",
+    "Seonghyeon Ye",
+    "Zongyu Lin",
+    "Jian-Nan Xiang",
+    "Johan Bjorck",
+    "Yu Fang",
+    "Feng-Yuan Hu",
+    "Spencer Huang",
+    "Kaushil Kundalia",
+    "Yen-Chen Lin",
+    "Loic Magne",
+    "Ajay Mandlekar"
+   ],
+   "date": "2025-05-19",
+   "venue": "CoRL",
+   "why": "313 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robot policies generalize poorly across new behaviors and environments because teleoperation data is limited to few tasks and scenes."
+    },
+    {
+     "label": "Idea",
+     "text": "Use image-to-video world models adapted to the robot to generate synthetic videos, then recover pseudo-actions with a latent action or inverse dynamics model."
+    },
+    {
+     "label": "Result",
+     "text": "A humanoid learned 22 new behaviors in seen and unseen environments from one pick-and-place task; DreamGen Bench video scores correlate with policy success."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning teams wanting to scale data beyond manual collection."
+    }
+   ]
+  }
+ ]
+}

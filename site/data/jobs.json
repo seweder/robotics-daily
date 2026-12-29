@@ -1,6 +1,51 @@
 {
-"date": "2026-12-27",
+"date": "2026-12-29",
 "jobs": [
+{
+"title": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8517664",
+"company": "Waymo",
+"place": "Mountain View, California, USA",
+"region": "us",
+"type": "job",
+"date": "2026-12-28"
+},
+{
+"title": "Staff ML Accelerator Architect",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8517668",
+"company": "Waymo",
+"place": "Mountain View, CA, USA; New York, New York, USA",
+"region": "us",
+"type": "job",
+"date": "2026-12-28"
+},
+{
+"title": "Staff Systems Engineer, Vehicle Security",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8518007",
+"company": "Waymo",
+"place": "Mountain View, CA, USA",
+"region": "us",
+"type": "job",
+"date": "2026-12-28"
+},
+{
+"title": "Director - Strategic Sourcing and Engineering",
+"url": "https://jobs.ashbyhq.com/1x/0b25e97c-d3a8-40f2-b9e6-4ae9beb97194",
+"company": "1X",
+"place": "San Carlos, CA",
+"region": "us",
+"type": "job",
+"date": "2026-12-28"
+},
+{
+"title": "Cell and Battery Test Engineer",
+"url": "https://jobs.ashbyhq.com/1x/84b2334e-7e8d-49bd-8816-df202a575460",
+"company": "1X",
+"place": "San Carlos, CA",
+"region": "us",
+"type": "job",
+"date": "2026-12-28"
+},
 {
 "title": "Senior Robotics Integration Engineer",
 "url": "https://jobs.ashbyhq.com/humanoid/ea1fd79f-3293-44ce-ba20-b5c0e7051349",
@@ -4710,15 +4755,6 @@
 "date": "2026-11-07"
 },
 {
-"title": "2027 Summer Intern, BS/MS, Software Engineer, Multiverse",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8350832",
-"company": "Waymo",
-"place": "San Francisco, California, USA",
-"region": "us",
-"type": "intern",
-"date": "2026-11-06"
-},
-{
 "title": "2027 Summer Intern, PhD, Machine Learning - Generative World Models & Controllable Simulation",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8351210",
 "company": "Waymo",
@@ -6420,15 +6456,6 @@
 "date": "2026-10-05"
 },
 {
-"title": "Senior Manager Quality Engineering",
-"url": "https://jobs.ashbyhq.com/1x/cb73fb94-2975-4685-a350-ed41d6ca21c4",
-"company": "1X",
-"place": "Hayward, CA",
-"region": "us",
-"type": "job",
-"date": "2026-10-05"
-},
-{
 "title": "Tech Lead - Remote Assist, Robotaxi",
 "url": "https://jobs.ashbyhq.com/wayve/bdf6686e-52e9-45b6-9cf3-3de9645a9b04",
 "company": "Wayve",
@@ -6938,15 +6965,6 @@
 "company": "Waymo",
 "place": "Hyderabad, India",
 "region": "other",
-"type": "job",
-"date": "2026-09-22"
-},
-{
-"title": "Proving Ground Technician Manager",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8205611",
-"company": "Waymo",
-"place": "Tempe, AZ, USA",
-"region": "us",
 "type": "job",
 "date": "2026-09-22"
 },
@@ -7473,15 +7491,6 @@
 "date": "2026-08-11"
 },
 {
-"title": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8116188",
-"company": "Waymo",
-"place": "Mountain View, California, USA",
-"region": "us",
-"type": "job",
-"date": "2026-08-10"
-},
-{
 "title": "Senior Vehicle Interior Engineer",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8110214",
 "company": "Waymo",
@@ -7716,15 +7725,6 @@
 "date": "2026-07-28"
 },
 {
-"title": "Staff Engineer — Loads & Dynamics",
-"url": "https://jobs.ashbyhq.com/1x/fb9e6beb-e4b8-4b1a-bc0a-beab5b9f86b8",
-"company": "1X",
-"place": "San Carlos, CA",
-"region": "us",
-"type": "job",
-"date": "2026-07-27"
-},
-{
 "title": "Robot Integration and Test Technician",
 "url": "https://jobs.ashbyhq.com/physicalintelligence/a32cf6ed-b81c-4ee6-8785-d5895cf39ffb",
 "company": "Physical Intelligence",
@@ -7811,15 +7811,6 @@
 "company": "Waymo",
 "place": "Mountain View, California, USA",
 "region": "us",
-"type": "job",
-"date": "2026-07-21"
-},
-{
-"title": "Firmware Integration Engineer, Asia",
-"url": "https://job-boards.greenhouse.io/figureai/jobs/4698860006",
-"company": "Figure",
-"place": "Asia",
-"region": "other",
 "type": "job",
 "date": "2026-07-21"
 },
@@ -7984,15 +7975,6 @@
 "region": "us",
 "type": "job",
 "date": "2026-07-14"
-},
-{
-"title": "Staff Machine Learning Engineer, Simulation",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8056720",
-"company": "Waymo",
-"place": "Mountain View, CA, USA; New York, NY, USA",
-"region": "us",
-"type": "job",
-"date": "2026-07-13"
 },
 {
 "title": "Senior/Staff Software Engineer - Data Platform",
@@ -9039,15 +9021,6 @@
 "date": "2026-02-09"
 },
 {
-"title": "Staff Machine Learning Engineer – VLM/LLM",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=7595124",
-"company": "Waymo",
-"place": "Mountain View, CA, USA; San Francisco, CA, USA; New York City, NY, USA",
-"region": "us",
-"type": "job",
-"date": "2026-02-06"
-},
-{
 "title": "Internship Hardware (m/f/d)",
 "url": "https://jobs.ashbyhq.com/sereact/5649e368-88e0-4c0f-b263-a007b53b4694",
 "company": "Sereact",
@@ -9217,15 +9190,6 @@
 "region": "us",
 "type": "job",
 "date": "2025-12-19"
-},
-{
-"title": "Senior Software Engineer, Quantitative Evaluations",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=7477172",
-"company": "Waymo",
-"place": "Mountain View, CA, USA; San Francisco, CA, USA",
-"region": "us",
-"type": "job",
-"date": "2025-12-18"
 },
 {
 "title": "Data Scientist",

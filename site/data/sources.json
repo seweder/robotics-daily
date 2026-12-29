@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-29",
  "news": [
   {
    "name": "IEEE Spectrum",
@@ -11,19 +11,20 @@
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 4
+   "recent": 3
   },
   {
    "name": "New Atlas",
    "url": "https://newatlas.com/robotics/index.rss",
    "ok": true,
-   "recent": 0
+   "recent": 1
   },
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
-   "ok": true,
-   "recent": 1
+   "ok": false,
+   "why": "it sent a normal web page instead of its feed. This is often temporary",
+   "since": "2026-12-29"
   },
   {
    "name": "TechCrunch",
@@ -41,7 +42,7 @@
    "name": "Robohub",
    "url": "https://robohub.org/feed/",
    "ok": true,
-   "recent": 3
+   "recent": 4
   },
   {
    "name": "ScienceDaily",
@@ -60,7 +61,7 @@
   {
    "name": "ICRA",
    "ok": true,
-   "recent": 227,
+   "recent": 226,
    "why": "no papers found, check the full name"
   },
   {
@@ -72,7 +73,7 @@
   {
    "name": "RSS",
    "ok": true,
-   "recent": 149,
+   "recent": 150,
    "why": "no papers found, check the full name"
   },
   {
@@ -84,13 +85,13 @@
   {
    "name": "T-RO",
    "ok": true,
-   "recent": 108,
+   "recent": 107,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 205,
+   "recent": 206,
    "why": "no papers found, check the full name"
   },
   {
@@ -219,7 +220,7 @@
    "name": "Figure",
    "url": "https://boards.greenhouse.io/figureai",
    "ok": true,
-   "recent": 66
+   "recent": 65
   },
   {
    "name": "Physical Intelligence",
@@ -267,7 +268,7 @@
    "name": "Waymo",
    "url": "https://boards.greenhouse.io/waymo",
    "ok": true,
-   "recent": 172
+   "recent": 169
   }
  ],
  "theses": [
