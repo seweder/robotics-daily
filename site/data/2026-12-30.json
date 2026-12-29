@@ -1,0 +1,219 @@
+{
+ "date": "2026-12-30",
+ "built": "2026-12-29T22:40+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "Anyware Robotics and Saddle Creek introduce multi-purpose warehouse robot fleet",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/anyware-robotics-and-saddle-creek-introduce-multi-purpose-warehouse-robot-fleet/109495/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-29",
+   "summary": "Anyware Robotics and Saddle Creek are testing two identical Pixmo mobile manipulators at a Modesto, California warehouse. The robots unload trailers and containers and stack pallets, showing one fleet can replace task-specific machinery."
+  },
+  {
+   "title": "Robbyant raises $840 million to develop embodied AI foundation models",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/robbyant-raises-840-million-to-develop-embodied-ai-foundation-models/109490/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-29",
+   "summary": "Robbyant raised RMB 6 billion, about $840 million, in a Series A round with over 20 investors. The Shanghai company will use the funds to develop embodied AI foundation models and expand commercial robot applications."
+  },
+  {
+   "title": "Robots can now pinpoint their location without GPS – just by looking around",
+   "url": "https://newatlas.com/robotics/meridian-gps-free-navigation-system-robots/",
+   "source": "New Atlas",
+   "date": "2026-12-29",
+   "summary": "Scientists have given robots the ability to determine their location without GPS by visually matching their surroundings to an aerial map. The MIT work could enable navigation in places where satellite positioning is unavailable."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.40964",
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "url": "https://arxiv.org/abs/2612.40964",
+   "authors": [
+    "Ye Fang",
+    "Shuai Yang",
+    "Xin Ma",
+    "Yixuan Li",
+    "Dongzhou Cheng",
+    "Gengxiong Zhuang",
+    "Weizhi Xue",
+    "Taoran Yi",
+    "Owen Cheng",
+    "Xingwu Zhang",
+    "Maoke Yang",
+    "Weizhi Chen"
+   ],
+   "date": "2026-12-24",
+   "venue": "arXiv",
+   "why": "21 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Real-robot trials are slow and costly because hardware and scene resets limit parallel data collection and evaluation."
+    },
+    {
+     "label": "Idea",
+     "text": "A hybrid neural simulator uses video generation plus 3D guidance to render head and wrist views, trained on 5,000+ hours of manipulation video."
+    },
+    {
+     "label": "Result",
+     "text": "Mean real-robot success rose from 18% baseline to 66% on three tabletop and two mobile tasks; live VR teleoperation runs at 24 fps."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers and labs needing scalable simulated data for policy training and closed-loop evaluation."
+    }
+   ]
+  },
+  {
+   "id": "2503.02881",
+   "title": "Reactive Diffusion Policy: Slow-Fast Visual-Tactile Policy Learning for Contact-Rich Manipulation",
+   "url": "https://arxiv.org/abs/2503.02881",
+   "authors": [
+    "Han Xue",
+    "Jie-Ji Ren",
+    "Wen-Di Chen",
+    "Gu Zhang",
+    "Yuan Fang",
+    "Guo-Ying Gu",
+    "Hua-Zhe Xu",
+    "Ce-Wu Lu"
+   ],
+   "date": "2025-03-04",
+   "venue": "RSS",
+   "why": "354 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Action-chunking imitation policies cannot react instantly to tactile feedback mid-chunk, and teleoperation rarely gives fine force feedback."
+    },
+    {
+     "label": "Idea",
+     "text": "TactAR gives AR tactile feedback during teleoperation; RDP uses a slow latent diffusion policy for action chunks plus a fast tactile tokenizer for reactive control."
+    },
+    {
+     "label": "Result",
+     "text": "RDP significantly outperforms state-of-the-art visual imitation baselines on three contact-rich tasks and works with different tactile and force sensors."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Researchers and engineers working on contact-rich manipulation, tactile sensing, and teleoperation systems."
+    }
+   ]
+  },
+  {
+   "id": "2612.35146",
+   "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.35146",
+   "authors": [
+    "Chubin Zhang",
+    "Zhibin Wang",
+    "He Zhu",
+    "Xingrui Yu",
+    "Yikai Zhao",
+    "Yuhan Chen",
+    "Bo An",
+    "Lingkai Kong"
+   ],
+   "date": "2026-12-21",
+   "venue": "arXiv",
+   "why": "17 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Online reinforcement learning for robot-use agents fails from a cold start: a 4B model succeeded in only 4 of 1,952 LIBERO attempts."
+    },
+    {
+     "label": "Idea",
+     "text": "Datum uses simulator state to script demonstrations for supervised fine-tuning of reasoning and actions, with augmentation for action representations and error recovery."
+    },
+    {
+     "label": "Result",
+     "text": "Datum-4B matched PEAR-27B on LIBERO (74.3% vs 74.4%) at about 1/880 the compute; online RL raised success to 80.6%."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Teams post-training open-weight vision-language models as robot agents without human demos or stronger teachers."
+    }
+   ]
+  },
+  {
+   "id": "2603.02115",
+   "title": "Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons",
+   "url": "https://arxiv.org/abs/2603.02115",
+   "authors": [
+    "Anthony Liang",
+    "Yigit Korkmaz",
+    "Jia-Hui Zhang",
+    "Minyoung Hwang",
+    "Abrar Anwar",
+    "Sid Kaushik",
+    "Adit Shah",
+    "Alex Huang",
+    "Luke S. Zettlemoyer",
+    "D. Fox",
+    "Yu Xiang",
+    "An-Qi Li"
+   ],
+   "date": "2026-03-02",
+   "venue": "RSS",
+   "why": "157 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Reward models trained only on frame-level progress from expert demos scale poorly when failed and suboptimal trajectories dominate real data."
+    },
+    {
+     "label": "Idea",
+     "text": "Robometer combines a frame-level progress loss on expert data with a trajectory-comparison preference loss that orders trajectories of the same task."
+    },
+    {
+     "label": "Result",
+     "text": "Trained on RBM-1M, over one million trajectories, Robometer learns more generalizable rewards and improves downstream robot learning across benchmarks and real-world tests."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers and practitioners who need scalable reward models for training and evaluating policies."
+    }
+   ]
+  },
+  {
+   "id": "2612.41454",
+   "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+   "url": "https://arxiv.org/abs/2612.41454",
+   "authors": [
+    "Ying Wu",
+    "Boxuan Dong",
+    "Heshuai Li",
+    "Xuanchen Liu",
+    "Yuanhao Guo",
+    "Junyi Hu",
+    "Weijia Wu",
+    "Zhenxiong Tan",
+    "Weihao Yu"
+   ],
+   "date": "2026-12-24",
+   "venue": "arXiv",
+   "why": "16 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Prior VLA versus WAM comparisons mix differences in backbones, action experts, and training data, so the source of gains is unclear."
+    },
+    {
+     "label": "Idea",
+     "text": "A controlled comparison pairs two comparable-scale pretrained backbones with identical 638M flow-matching action experts, trained on the same demos and schedules."
+    },
+    {
+     "label": "Result",
+     "text": "W-WAM wins 62 of 114 tasks with 20 ties and higher overall success on all three benchmarks; real-world completion is 78% vs 72%, and 40% vs 26.67% with distractors."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot policy researchers deciding between vision-language-action and world-action architectures, and teams scaling demonstration data."
+    }
+   ]
+  }
+ ]
+}

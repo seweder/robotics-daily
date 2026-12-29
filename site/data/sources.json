@@ -17,20 +17,19 @@
    "name": "New Atlas",
    "url": "https://newatlas.com/robotics/index.rss",
    "ok": true,
-   "recent": 1
+   "recent": 2
   },
   {
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
-   "ok": false,
-   "why": "it sent a normal web page instead of its feed. This is often temporary",
-   "since": "2026-12-29"
+   "ok": true,
+   "recent": 0
   },
   {
    "name": "TechCrunch",
    "url": "https://techcrunch.com/category/robotics/feed/",
    "ok": true,
-   "recent": 0
+   "recent": 1
   },
   {
    "name": "MIT News",
@@ -54,38 +53,38 @@
    "name": "Robotics & Automation News",
    "url": "https://roboticsandautomationnews.com/feed/",
    "ok": true,
-   "recent": 7
+   "recent": 14
   }
  ],
  "papers": [
   {
    "name": "ICRA",
    "ok": true,
-   "recent": 226,
+   "recent": 225,
    "why": "no papers found, check the full name"
   },
   {
    "name": "IROS",
    "ok": true,
-   "recent": 148,
+   "recent": 149,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RSS",
    "ok": true,
-   "recent": 150,
+   "recent": 149,
    "why": "no papers found, check the full name"
   },
   {
    "name": "CoRL",
    "ok": true,
-   "recent": 77,
+   "recent": 2,
    "why": "no papers found, check the full name"
   },
   {
    "name": "T-RO",
    "ok": true,
-   "recent": 107,
+   "recent": 108,
    "why": "no papers found, check the full name"
   },
   {
@@ -172,7 +171,7 @@
    "name": "Flyability",
    "url": "https://apply.workable.com/flyability",
    "ok": true,
-   "recent": 4
+   "recent": 5
   },
   {
    "name": "Gravis Robotics",

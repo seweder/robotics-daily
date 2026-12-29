@@ -2,6 +2,33 @@
 "date": "2026-12-29",
 "jobs": [
 {
+"title": "Senior Mechanical Engineer, High Voltage Infrastructure Design",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8512457",
+"company": "Waymo",
+"place": "Mountain View, CA, US",
+"region": "us",
+"type": "job",
+"date": "2026-12-29"
+},
+{
+"title": "Staff Hardware Engineer, Energy Controls & Site EMS",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8512480",
+"company": "Waymo",
+"place": "Mountain View, CA, US; San Francisco, CA, US",
+"region": "us",
+"type": "job",
+"date": "2026-12-29"
+},
+{
+"title": "Mechatronics Engineer",
+"url": "https://apply.workable.com/j/418451CF17",
+"company": "Flyability",
+"place": "Paudex, Switzerland",
+"region": "ch",
+"type": "job",
+"date": "2026-12-29"
+},
+{
 "title": "Lead Noise, Vibration, and Harshness (NVH) Engineer",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8517664",
 "company": "Waymo",
@@ -3495,7 +3522,7 @@
 "date": "2026-12-07"
 },
 {
-"title": "Hardware Technician US (m/f/d)",
+"title": "Hardware Technician US",
 "url": "https://jobs.ashbyhq.com/sereact/a1605a0c-11ab-404f-b426-8ba11ff32266",
 "company": "Sereact",
 "place": "Boston, Massachusetts",
@@ -5839,15 +5866,6 @@
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8248373",
 "company": "Waymo",
 "place": "Mountain View, CA, USA",
-"region": "us",
-"type": "job",
-"date": "2026-10-14"
-},
-{
-"title": "Senior SDS Component Homologation Engineer",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8275507",
-"company": "Waymo",
-"place": "Mountain View, CA, USA; Novi, MI,USA",
 "region": "us",
 "type": "job",
 "date": "2026-10-14"
@@ -8506,15 +8524,6 @@
 "region": "ch",
 "type": "job",
 "date": "2026-05-26"
-},
-{
-"title": "Safety Case Research - Product Development Lead",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=7884982",
-"company": "Waymo",
-"place": "Mountain View, CA, USA; San Francisco, CA, USA",
-"region": "us",
-"type": "job",
-"date": "2026-05-22"
 },
 {
 "title": "Regulatory Engineer",
