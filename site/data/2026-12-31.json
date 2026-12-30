@@ -1,0 +1,218 @@
+{
+ "date": "2026-12-31",
+ "built": "2026-12-30T23:46+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "Robotic lab sets up and runs optics experiments on demand",
+   "url": "https://robohub.org/robotic-lab-sets-up-and-runs-optics-experiments-on-demand/",
+   "source": "Robohub",
+   "date": "2026-12-30",
+   "summary": "MIT engineers built a robotic optics lab that autonomously assembles, tunes, and dismantles laser setups, including a working laser cavity. It points toward fully automated labs that could cut months of tedious alignment work."
+  },
+  {
+   "title": "1X Begins Home Deliveries of NEO Humanoid Robot",
+   "url": "https://humanoidroboticstechnology.com/industry-news/1x-begins-home-deliveries-of-neo-humanoid-robot/",
+   "source": "Humanoid Robotics Technology",
+   "date": "2026-12-30",
+   "summary": "1X has delivered its NEO humanoid to Friends & Family users in the Bay Area, with developer deliveries planned from 2027. NEO now runs autonomously on onboard computing, though task success still varies."
+  },
+  {
+   "title": "What a mobile robot platform has to survive before it reaches an inspection site",
+   "url": "https://roboticsandautomationnews.com/2026/12/30/what-a-mobile-robot-platform-has-to-survive-before-it-reaches-an-inspection-site/109572/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-30",
+   "summary": "An inspection robot ran for six months on an unmanned Shell platform 175 km offshore, logging 1,997 inspection points and 9.33 km with no on-site servicing. About 80% of missions needed no intervention."
+  },
+  {
+   "title": "Foundry Robotics secures $40 million in debt financing to expand autonomous manufacturing",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/foundry-robotics-secures-40-million-in-debt-financing-to-expand-autonomous-manufacturing/109493/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-29",
+   "summary": "Foundry Robotics raised $40 million in debt financing from Erebor Bank to expand its autonomous assembly factory in Emeryville and grow its workforce. It follows a $100 million Series A equity round in October."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2604.09860",
+   "title": "RoboLab: A High-Fidelity Simulation Benchmark for Analysis of Task Generalist Policies",
+   "url": "https://arxiv.org/abs/2604.09860",
+   "authors": [
+    "Xu-Ning Yang",
+    "Rishit Dagli",
+    "Alexander E. Zook",
+    "Hugo Hadfield",
+    "Ankit Goyal",
+    "Stanley T. Birchfield",
+    "Fabio Ramos",
+    "Jonathan Tremblay"
+   ],
+   "date": "2026-04-10",
+   "venue": "RSS",
+   "why": "137 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Existing robot simulation benchmarks saturate quickly and overlap training with evaluation, so high success rates hide weak generalization and robustness."
+    },
+    {
+     "label": "Idea",
+     "text": "A robot- and policy-agnostic simulation framework generates scenes and tasks, plus a 120-task benchmark across visual, procedural, and relational skills at three difficulty levels."
+    },
+    {
+     "label": "Result",
+     "text": "Controlled perturbation analysis exposes a significant performance gap in current state-of-the-art task-generalist policies; the abstract gives no numeric scores."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robotics researchers and benchmark designers who need granular, scalable tests of whether generalist policies truly generalize."
+    }
+   ]
+  },
+  {
+   "id": "2612.45387",
+   "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+   "url": "https://arxiv.org/abs/2612.45387",
+   "authors": [
+    "Yu-Yang Sheng",
+    "Chang-Hsun Wu",
+    "Kuei-Chun Wang",
+    "Hung-Kai Chung",
+    "Sheng-Yu Huang",
+    "Chi-Pin Huang",
+    "Yu-Chiang Frank Wang"
+   ],
+   "date": "2026-12-28",
+   "venue": "arXiv",
+   "why": "36 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Decentralized multi-robot policies keep modular controllers but lack global coordination, while centralized policies couple coordination tightly to joint action generation."
+    },
+    {
+     "label": "Idea",
+     "text": "A shared predictive Brain forecasts the collaborative future from all robots' observations and language, then guides frozen, independently adapted single-robot Action Experts."
+    },
+    {
+     "label": "Result",
+     "text": "86.8% average success on RoboFactory and 73.5% on RoboTwin 2.0 bimanual tasks, beating decentralized and centralized baselines while keeping experts swappable."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Teams building multi-robot or bimanual manipulation systems that want coordination without retraining every controller."
+    }
+   ]
+  },
+  {
+   "id": "2505.18719",
+   "title": "VLA-RL: Towards Masterful and General Robotic Manipulation with Scalable Reinforcement Learning",
+   "url": "https://arxiv.org/abs/2505.18719",
+   "authors": [
+    "Guan-Xing Lu",
+    "Wen-Kai Guo",
+    "Chu-Bin Zhang",
+    "Yu-Heng Zhou",
+    "Hao Jiang",
+    "Zi-Feng Gao",
+    "Yan-Song Tang",
+    "Zi-Wei Wang"
+   ],
+   "date": "2025-05-24",
+   "venue": "IROS",
+   "why": "275 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Vision-language-action models trained by imitation fail outside their offline data coverage, and test-time exploration is needed to fix this."
+    },
+    {
+     "label": "Idea",
+     "text": "Online reinforcement learning for autoregressive VLAs, treating trajectories as multi-turn conversations, with a learned process reward model and stability tricks like curriculum and critic warmup."
+    },
+    {
+     "label": "Result",
+     "text": "OpenVLA-7B beats the strongest finetuned baseline by 4.5% on 40 LIBERO tasks, and real-world success rises from 60% to 90% within 3k interaction steps."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Researchers and engineers who want to improve pretrained manipulation policies with online RL rather than more demonstrations."
+    }
+   ]
+  },
+  {
+   "id": "2612.38446",
+   "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+   "url": "https://arxiv.org/abs/2612.38446",
+   "authors": [
+    "Tianshan Zhang",
+    "Arsh Chawla",
+    "Akira Zhao",
+    "Yue Yang",
+    "Hao Tang",
+    "Zeyu Zhang"
+   ],
+   "date": "2026-12-23",
+   "venue": "arXiv",
+   "why": "16 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robot-use agents that reason for thousands of tokens before each move take seconds per round, too slow for practical control."
+    },
+    {
+     "label": "Idea",
+     "text": "A text-free decision model answers eight multiple-choice questions about the next arm keyframe in one forward pass, then a motion planner executes it; trained with supervised keyframes plus simulation RL."
+    },
+    {
+     "label": "Result",
+     "text": "59.1% success on RLBench-18 at 0.331 s per round on one A800, and 100 of 120 real-robot trials with no real-robot training data."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Practitioners deploying vision-language agents on real robots who need fast, low-latency decisions."
+    }
+   ]
+  },
+  {
+   "id": "2507.12440",
+   "title": "EgoVLA: Learning Vision-Language-Action Models from Egocentric Human Videos",
+   "url": "https://arxiv.org/abs/2507.12440",
+   "authors": [
+    "Ruihan Yang",
+    "Qin-Xi Yu",
+    "Ye-Cheng Wu",
+    "Rui Yan",
+    "Bo-Rui Li",
+    "An-Chieh Cheng",
+    "Xue-Yan Zou",
+    "Yun-Hao Fang",
+    "Xu-Xin Cheng",
+    "Ri-Zhao Qiu",
+    "Hongxu Yin",
+    "Si-Fei Liu"
+   ],
+   "date": "2025-07-16",
+   "venue": "IROS",
+   "why": "247 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Imitation learning for manipulation is limited by the need for robot hardware, which caps how much data and scene diversity can be collected."
+    },
+    {
+     "label": "Idea",
+     "text": "Train a VLA on egocentric human videos predicting wrist and hand actions, retarget them to robot actions via inverse kinematics, then fine-tune with a few robot demonstrations."
+    },
+    {
+     "label": "Result",
+     "text": "EgoVLA shows significant improvements over baselines on the new Ego Humanoid Manipulation Benchmark, and ablations confirm the value of human data; no numbers given."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning groups that lack large robot datasets but can leverage abundant human video."
+    }
+   ]
+  }
+ ]
+}

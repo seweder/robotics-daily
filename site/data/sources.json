@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "news": [
   {
    "name": "IEEE Spectrum",
@@ -11,7 +11,7 @@
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 3
+   "recent": 2
   },
   {
    "name": "New Atlas",
@@ -23,7 +23,7 @@
    "name": "Humanoid Robotics Technology",
    "url": "https://humanoidroboticstechnology.com/feed/",
    "ok": true,
-   "recent": 0
+   "recent": 1
   },
   {
    "name": "TechCrunch",
@@ -53,7 +53,7 @@
    "name": "Robotics & Automation News",
    "url": "https://roboticsandautomationnews.com/feed/",
    "ok": true,
-   "recent": 14
+   "recent": 11
   }
  ],
  "papers": [
@@ -90,13 +90,13 @@
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 206,
+   "recent": 204,
    "why": "no papers found, check the full name"
   },
   {
    "name": "Science Robotics",
    "ok": true,
-   "recent": 76,
+   "recent": 78,
    "why": "no papers found, check the full name"
   },
   {
@@ -249,7 +249,7 @@
    "name": "Agility Robotics",
    "url": "https://boards.greenhouse.io/agilityrobotics",
    "ok": true,
-   "recent": 36
+   "recent": 35
   },
   {
    "name": "Apptronik",
@@ -261,7 +261,7 @@
    "name": "Neuralink",
    "url": "https://boards.greenhouse.io/neuralink",
    "ok": true,
-   "recent": 57
+   "recent": 56
   },
   {
    "name": "Waymo",

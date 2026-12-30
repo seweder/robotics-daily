@@ -1,6 +1,15 @@
 {
-"date": "2026-12-29",
+"date": "2026-12-30",
 "jobs": [
+{
+"title": "Senior Staff Software Engineer, Machine Learning, Post Training",
+"url": "https://careers.withwaymo.com/jobs?gh_jid=8495501",
+"company": "Waymo",
+"place": "Mountain View, California",
+"region": "us",
+"type": "job",
+"date": "2026-12-30"
+},
 {
 "title": "Senior Mechanical Engineer, High Voltage Infrastructure Design",
 "url": "https://careers.withwaymo.com/jobs?gh_jid=8512457",
@@ -7806,15 +7815,6 @@
 "date": "2026-07-22"
 },
 {
-"title": "Electrical Engineer, Robotics",
-"url": "https://boards.greenhouse.io/neuralink/jobs/7813024003?gh_jid=7813024003",
-"company": "Neuralink",
-"place": "Austin, Texas, United States; South San Francisco, California, United States",
-"region": "us",
-"type": "job",
-"date": "2026-07-22"
-},
-{
 "title": "Staff Systems Integration Engineer",
 "url": "https://www.agilityrobotics.com/about/job-post?gh_jid=6083311004",
 "company": "Agility Robotics",
@@ -8218,15 +8218,6 @@
 "region": "ch",
 "type": "job",
 "date": "2026-06-24"
-},
-{
-"title": "Senior Staff Machine Learning Engineer, LLM/VLM Model Architecture & Optimization",
-"url": "https://careers.withwaymo.com/jobs?gh_jid=8022298",
-"company": "Waymo",
-"place": "Mountain View, CA, USA; San Francisco, CA, USA;",
-"region": "us",
-"type": "job",
-"date": "2026-06-22"
 },
 {
 "title": "Software Engineer, Privacy & Data Governance",
@@ -9053,15 +9044,6 @@
 "company": "Auterion",
 "place": "Munich, Germany",
 "region": "eu",
-"type": "job",
-"date": "2026-01-29"
-},
-{
-"title": "Senior Director, AI",
-"url": "https://www.agilityrobotics.com/about/job-post?gh_jid=5786075004",
-"company": "Agility Robotics",
-"place": "Remote",
-"region": "other",
 "type": "job",
 "date": "2026-01-29"
 },
