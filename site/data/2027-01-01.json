@@ -1,0 +1,201 @@
+{
+ "date": "2027-01-01",
+ "built": "2026-12-31T22:37+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "FF EAI Robotics begins pilot production at California factory",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/ff-eai-robotics-begins-pilot-production-at-california-factory/109497/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-29",
+   "summary": "FF EAI Robotics Ecosystem has started pilot production at its new San Bernardino, California factory, which is designed for eventual annual capacity of 10,000 robots. The move supports its plans to expand domestic robot manufacturing."
+  },
+  {
+   "title": "Doosan Robotics develops AI-powered autonomous sanding system",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/doosan-robotics-develops-ai-powered-autonomous-sanding-system/109491/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-29",
+   "summary": "Doosan Robotics has built an AI-powered sanding system that identifies workpieces, sets finishing parameters, inspects results and re-sands where needed. It will show the system, Agentic Sanding, at CES 2027 using its M0617 collaborative robot."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2612.43752",
+   "title": "One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering",
+   "url": "https://arxiv.org/abs/2612.43752",
+   "authors": [
+    "Yuzhuo Chen",
+    "Xinyu Wang",
+    "Huafeng Shi",
+    "Haoqin Hong",
+    "Jiahang Tu",
+    "Yucheng Wang",
+    "Shujuan Li",
+    "Zhiyuan Song",
+    "Teng Xi",
+    "Guoxin Zhang",
+    "Zehua Ma",
+    "Weiming Zhang"
+   ],
+   "date": "2026-12-27",
+   "venue": "arXiv",
+   "why": "21 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Robot video data is scarce, and generative edits of recordings can show objects moving in ways that contradict the recorded actions."
+    },
+    {
+     "label": "Idea",
+     "text": "Keep recorded actions as labels, then screen edited videos by checking the edit took effect and comparing robot and object tracks at matching times."
+    },
+    {
+     "label": "Result",
+     "text": "Human audit cut action-incompatible videos from 23.9% to 3.3%; RoboTwin success rose from 29.2% to 38.3%; 80,894 pairs released."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning teams that want to multiply demonstration data with video generators without corrupting action labels."
+    }
+   ]
+  },
+  {
+   "id": "2505.02833",
+   "title": "TWIST: Teleoperated Whole-Body Imitation System",
+   "url": "https://arxiv.org/abs/2505.02833",
+   "authors": [
+    "Yanjie Ze",
+    "Zi-Xuan Chen",
+    "J. P. Araújo",
+    "Zi-Ang Cao",
+    "Xue-Bin Peng",
+    "Jia-Jun Wu",
+    "C. K. Liu"
+   ],
+   "date": "2025-05-05",
+   "venue": "CoRL",
+   "why": "319 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Existing humanoid teleoperation systems handle only isolated locomotion or manipulation, not coordinated whole-body behavior."
+    },
+    {
+     "label": "Idea",
+     "text": "Retarget human motion capture to the robot, then train one neural whole-body controller with reinforcement learning plus behavior cloning."
+    },
+    {
+     "label": "Result",
+     "text": "A single unified controller enables whole-body manipulation, legged manipulation, locomotion, and expressive movement on real humanoids."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid researchers and operators who need a general teleoperation interface covering all degrees of freedom."
+    }
+   ]
+  },
+  {
+   "id": "2612.44265",
+   "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+   "url": "https://arxiv.org/abs/2612.44265",
+   "authors": [
+    "Jiakun Zheng",
+    "Zehao Yu",
+    "Feng Jian",
+    "Jiyuan Shi",
+    "Chenjia Bai",
+    "Xuelong Li"
+   ],
+   "date": "2026-12-28",
+   "venue": "arXiv",
+   "why": "11 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Humanoid whole-body loco-manipulation is hard to learn because large-scale whole-body demonstrations are expensive to collect."
+    },
+    {
+     "label": "Idea",
+     "text": "Learn interaction priors from egocentric human video, then use a three-level model: intent prediction, whole-body motion generation, and a high-frequency controller."
+    },
+    {
+     "label": "Result",
+     "text": "Trained on over 11,000 hours of egocentric demonstrations; competitive on LocoManiLab and HumanoidArena and beats all baselines on a real robot."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid teams seeking to reuse cheap human video instead of costly robot demonstrations for coordinated tasks."
+    }
+   ]
+  },
+  {
+   "id": "2502.05855",
+   "title": "DexVLA: Vision-Language Model with Plug-In Diffusion Expert for General Robot Control",
+   "url": "https://arxiv.org/abs/2502.05855",
+   "authors": [
+    "Jun-Jie Wen",
+    "Yi-Chen Zhu",
+    "Jin-Ming Li",
+    "Zhi-Bin Tang",
+    "Chao-Min Shen",
+    "Fei-Fei Feng"
+   ],
+   "date": "2025-02-09",
+   "venue": "CoRL",
+   "why": "312 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Vision-language-action models scale the language-vision side but leave action representation a bottleneck, limiting generalization and training efficiency."
+    },
+    {
+     "label": "Idea",
+     "text": "Add a one-billion-parameter diffusion action expert trained separately across embodiments, then align the vision-language model and post-train per task."
+    },
+    {
+     "label": "Result",
+     "text": "Works on single-arm, bimanual, and dexterous hand robots, including long-horizon laundry folding, and outperforms Octo, OpenVLA, and Diffusion Policy."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning groups building generalist policies that must transfer across embodiments and adapt quickly to new tasks."
+    }
+   ]
+  },
+  {
+   "id": "2612.27445",
+   "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+   "url": "https://arxiv.org/abs/2612.27445",
+   "authors": [
+    "Dwip Dalal",
+    "Chahit Jain",
+    "Aditya Potnis",
+    "Paul Pamichev",
+    "Yanlin Chen",
+    "Svetlana Lazebnik",
+    "Unnat Jain"
+   ],
+   "date": "2026-12-22",
+   "venue": "arXiv",
+   "why": "11 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Generalist robot policies often repeat actions from training scenes even when the current observation differs."
+    },
+    {
+     "label": "Idea",
+     "text": "At test time, mask the visual tokens the policy already attends to, then amplify the difference in predicted motion with and without them during action generation."
+    },
+    {
+     "label": "Result",
+     "text": "Improves π0.5 and Cosmos3 on LIBERO-PRO and 120 RoboLab tasks, helps five models in real manipulation, and halves action variance."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Practitioners deploying existing vision-language-action policies who want better out-of-distribution behavior without retraining."
+    }
+   ]
+  }
+ ]
+}

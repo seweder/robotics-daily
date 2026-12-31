@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "news": [
   {
    "name": "IEEE Spectrum",
@@ -11,7 +11,7 @@
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 2
+   "recent": 1
   },
   {
    "name": "New Atlas",
@@ -41,7 +41,7 @@
    "name": "Robohub",
    "url": "https://robohub.org/feed/",
    "ok": true,
-   "recent": 4
+   "recent": 3
   },
   {
    "name": "ScienceDaily",
@@ -66,37 +66,37 @@
   {
    "name": "IROS",
    "ok": true,
-   "recent": 149,
+   "recent": 150,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RSS",
    "ok": true,
-   "recent": 149,
+   "recent": 148,
    "why": "no papers found, check the full name"
   },
   {
    "name": "CoRL",
    "ok": true,
-   "recent": 2,
+   "recent": 76,
    "why": "no papers found, check the full name"
   },
   {
    "name": "T-RO",
    "ok": true,
-   "recent": 108,
+   "recent": 107,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 204,
+   "recent": 205,
    "why": "no papers found, check the full name"
   },
   {
    "name": "Science Robotics",
    "ok": true,
-   "recent": 78,
+   "recent": 77,
    "why": "no papers found, check the full name"
   },
   {
@@ -120,7 +120,7 @@
   {
    "name": "HRI",
    "ok": true,
-   "recent": 26,
+   "recent": 25,
    "why": "no papers found, check the full name"
   },
   {
@@ -132,7 +132,7 @@
   {
    "name": "Nature Machine Intelligence",
    "ok": true,
-   "recent": 12,
+   "recent": 14,
    "why": "no papers found, check the full name"
   }
  ],
