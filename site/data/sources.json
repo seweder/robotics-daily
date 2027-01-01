@@ -1,17 +1,17 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "news": [
   {
    "name": "IEEE Spectrum",
    "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
    "ok": true,
-   "recent": 3
+   "recent": 2
   },
   {
    "name": "Tech Xplore",
    "url": "https://techxplore.com/rss-feed/robotics-news/",
    "ok": true,
-   "recent": 1
+   "recent": 0
   },
   {
    "name": "New Atlas",
@@ -29,7 +29,7 @@
    "name": "TechCrunch",
    "url": "https://techcrunch.com/category/robotics/feed/",
    "ok": true,
-   "recent": 1
+   "recent": 2
   },
   {
    "name": "MIT News",
@@ -41,7 +41,7 @@
    "name": "Robohub",
    "url": "https://robohub.org/feed/",
    "ok": true,
-   "recent": 3
+   "recent": 2
   },
   {
    "name": "ScienceDaily",
@@ -60,7 +60,7 @@
   {
    "name": "ICRA",
    "ok": true,
-   "recent": 225,
+   "recent": 224,
    "why": "no papers found, check the full name"
   },
   {
@@ -78,19 +78,19 @@
   {
    "name": "CoRL",
    "ok": true,
-   "recent": 76,
+   "recent": 138,
    "why": "no papers found, check the full name"
   },
   {
    "name": "T-RO",
    "ok": true,
-   "recent": 107,
+   "recent": 106,
    "why": "no papers found, check the full name"
   },
   {
    "name": "RA-L",
    "ok": true,
-   "recent": 205,
+   "recent": 207,
    "why": "no papers found, check the full name"
   },
   {
@@ -201,7 +201,7 @@
    "name": "Humanoid",
    "url": "https://jobs.ashbyhq.com/humanoid",
    "ok": true,
-   "recent": 57
+   "recent": 58
   },
   {
    "name": "Wayve",

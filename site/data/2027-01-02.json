@@ -1,0 +1,218 @@
+{
+ "date": "2027-01-02",
+ "built": "2027-01-01T22:39+00:00",
+ "ai": true,
+ "news": [
+  {
+   "title": "Agibot’s NORA humanoid explores a new business for robots: Entertainment",
+   "url": "https://roboticsandautomationnews.com/2026/12/30/agibots-nora-humanoid-explores-a-new-business-for-robots-entertainment/109603/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-30",
+   "summary": "Agibot unveiled NORA, a human-sized humanoid robot, in Shanghai on December 29. It targets entertainment, a departure from the usual focus on robots doing physical or repetitive work."
+  },
+  {
+   "title": "Archon Robotics develops whole-body teleoperation and wearable robot training system",
+   "url": "https://roboticsandautomationnews.com/2026/12/29/archon-robotics-develops-whole-body-teleoperation-and-wearable-robot-training-system/109494/",
+   "source": "Robotics & Automation News",
+   "date": "2026-12-29",
+   "summary": "Archon Robotics will show two humanoid development tools at CES 2027: Horizon, a whole-body teleoperation system, and Capture, a wearable system for collecting human demonstration data to train robots on physical tasks."
+  }
+ ],
+ "papers": [
+  {
+   "id": "2602.15922",
+   "title": "World Action Models are Zero-shot Policies",
+   "url": "https://arxiv.org/abs/2602.15922",
+   "authors": [
+    "Seonghyeon Ye",
+    "Yun-Hao Ge",
+    "Kai-Yuan Zheng",
+    "Shen-Yuan Gao",
+    "Sihyun Yu",
+    "George Kurian",
+    "Suneel Indupuru",
+    "You Tan",
+    "Chu-Ning Zhu",
+    "Jian-Nan Xiang",
+    "A. Malik",
+    "Kyung-Min Lee"
+   ],
+   "date": "2026-02-17",
+   "venue": "CoRL",
+   "why": "1031 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Vision-Language-Action models generalize semantically but fail at unseen physical motions in new environments."
+    },
+    {
+     "label": "Idea",
+     "text": "DreamZero predicts future video and actions jointly, learning physical dynamics from a pretrained video diffusion backbone."
+    },
+    {
+     "label": "Result",
+     "text": "Over 2x better generalization than leading VLAs; 14B model runs closed-loop control at 7Hz; 42% gain from 10-20 minutes of video-only demos."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robot learning researchers and teams needing policies that transfer across tasks, environments, and robot bodies."
+    }
+   ]
+  },
+  {
+   "id": "2612.47164",
+   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+   "url": "https://arxiv.org/abs/2612.47164",
+   "authors": [
+    "Suhwan Choi",
+    "Jaeyoon Jung",
+    "Seonghu Jeon",
+    "Woojin Cheong",
+    "MinSeo Kim",
+    "Tongmin Kim",
+    "Jin Hyeon Kim",
+    "Junsu Kim",
+    "Kyochul Jang",
+    "Junhyeok Choi",
+    "Hyunkoo Lee",
+    "Seungryong Kim"
+   ],
+   "date": "2026-12-29",
+   "venue": "arXiv",
+   "why": "119 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Open-weight robot control VLMs score only 2.6-18.5% zero-shot on RoboMME, far behind frontier models at 92.1%."
+    },
+    {
+     "label": "Idea",
+     "text": "WoRV-0 is a 9B VLM trained in simulation to remember, reason, and act via Adaptive Keypose, a text-based action format."
+    },
+    {
+     "label": "Result",
+     "text": "93.1% on RoboMME, 33.8 on Mind2Act World Clean, 71.5% on LIBERO-PRO, using 401 H200 GPU-hours and 1/82 the training compute of PEAR."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Researchers and developers wanting compact, open robot control models with memory and reasoning."
+    }
+   ]
+  },
+  {
+   "id": "2610.28480",
+   "title": "SuperMimic: Scaling Humanoid Whole-Body Control with One Differentiable World Model",
+   "url": "https://arxiv.org/abs/2610.28480",
+   "authors": [
+    "Qia-Yuan Liao",
+    "Yi-Yang Shao",
+    "Junfeng Long",
+    "Kevin Zakka",
+    "R. Horowitz",
+    "Pieter Abbeel",
+    "Koushil Sreenath"
+   ],
+   "date": "2026-10-20",
+   "venue": "CoRL",
+   "why": "156 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Humanoid motion tracking is expensive: per-motion RL specialists need lossy distillation or cluster-scale compute."
+    },
+    {
+     "label": "Idea",
+     "text": "One differentiable world model of shared dynamics is fit from simulator logs; policy gradients come from short imagined rollouts."
+    },
+    {
+     "label": "Result",
+     "text": "Beats a 7-day, 128-GPU baseline in 3 hours on one GPU; 25 failures vs 179 of 129,514 motions; zero failures after 9.8 hours on two GPUs."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Humanoid robotics labs and anyone scaling motion-tracking policies or studying scaling laws."
+    }
+   ]
+  },
+  {
+   "id": "2612.48731",
+   "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+   "url": "https://arxiv.org/abs/2612.48731",
+   "authors": [
+    "Hongcheng Gao",
+    "Zelin Zheng",
+    "Alex Zhou",
+    "Jay Zhu",
+    "Shijia Ge",
+    "Yazhe Wang",
+    "Xiping Li",
+    "Jianshu Zeng",
+    "Di Wu",
+    "Lingyu He",
+    "Sihang Wu",
+    "Xiao He"
+   ],
+   "date": "2026-12-30",
+   "venue": "arXiv",
+   "why": "15 upvotes on Hugging Face Papers this week",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Physical QA training lacks interaction, while robot agent training is tied to specific embodiments and scenes."
+    },
+    {
+     "label": "Idea",
+     "text": "An MLLM reconstructs a 3D object from video as an executable simulation program, verified in a physics engine."
+    },
+    {
+     "label": "Result",
+     "text": "37% lower Chamfer distance on 3DHarnessBench, 3.4 and 2.5 point spatial QA gains, up to 5.2 points on manipulation, 43% fewer reasoning tokens."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Multimodal model builders and robot learning teams seeking scalable physical understanding without robot data."
+    }
+   ]
+  },
+  {
+   "id": "2606.19980",
+   "title": "ENPIRE: Agentic Robot Policy Self-Improvement in the Real World",
+   "url": "https://arxiv.org/abs/2606.19980",
+   "authors": [
+    "Wenli Xiao",
+    "Jia Xie",
+    "Tong-He Zhang",
+    "Hao-Tian Lin",
+    "Le-Tian Fu",
+    "Hao-Ru Xue",
+    "Jalen Lu",
+    "Yi Yang",
+    "Cun-Xi Dai",
+    "Zi Wang",
+    "Jimmy Wu",
+    "Guanzhi Wang"
+   ],
+   "date": "2026-06-18",
+   "venue": "CoRL",
+   "why": "164 citations, among the most cited recent papers at the main robotics venues",
+   "bullets": [
+    {
+     "label": "Problem",
+     "text": "Real-world dexterous manipulation depends on human supervision and algorithm engineering, which limits progress."
+    },
+    {
+     "label": "Idea",
+     "text": "ENPIRE gives coding agents a physical loop: reset the scene, run a policy, verify the outcome, and refine."
+    },
+    {
+     "label": "Result",
+     "text": "Frontier coding agents autonomously train policies reaching 99% success on tasks like pin box organization, zip tie fastening, and tool use."
+    },
+    {
+     "label": "Why it matters",
+     "text": "Robotics researchers and labs wanting to automate policy improvement and fair ablations on real robots."
+    }
+   ]
+  }
+ ]
+}
